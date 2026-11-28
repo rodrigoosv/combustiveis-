@@ -799,3 +799,12 @@ data_hora,posto,combustivel,preco_anterior,preco_novo,variacao_cent,direcao,mini
 2026-11-28 02:42,REPSOL E.S. MAR. GRANDE - ROTUNDA (Marinha Grande),Gasóleo especial,2.234,2.239,+0.5,subiu,2.219,2026-11-18 13:25,2.409,2026-11-02 00:00
 2026-11-28 02:42,REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva),Gasóleo simples,2.164,2.169,+0.5,subiu,2.149,2026-11-18 09:30,2.339,2026-11-02 09:30
 2026-11-28 02:42,REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva),Gasóleo especial,2.234,2.239,+0.5,subiu,2.219,2026-11-18 09:30,2.409,2026-11-02 09:30
+2026-11-28 20:06,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (1) (Embra)",Gasóleo simples,2.159,2.119,-4.0,desceu,2.119,2026-11-28 19:00,2.329,2026-11-02 20:05
+2026-11-28 20:06,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (1) (Embra)",Gasóleo especial,2.209,2.169,-4.0,desceu,2.169,2026-11-28 19:00,2.379,2026-11-02 20:05
+2026-11-28 20:06,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (1) (Embra)",Gasolina simples 95,1.954,1.914,-4.0,desceu,1.914,2026-11-28 19:00,2.195,2026-10-12 18:00
+2026-11-28 20:06,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (1) (Embra)",Gasolina especial 95,2.004,1.964,-4.0,desceu,1.964,2026-11-28 19:00,2.245,2026-10-12 18:00
+2026-11-28 20:06,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",Gasóleo simples,2.159,2.119,-4.0,desceu,2.119,2026-11-28 19:00,2.329,2026-11-02 20:05
+2026-11-28 20:06,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",Gasóleo especial,2.209,2.169,-4.0,desceu,2.169,2026-11-28 19:00,2.379,2026-11-02 20:05
+2026-11-28 20:06,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",Gasolina simples 95,1.954,1.914,-4.0,desceu,1.914,2026-11-28 19:00,2.195,2026-10-12 18:00
+2026-11-28 20:06,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",Gasolina especial 95,2.004,1.964,-4.0,desceu,1.964,2026-11-28 19:00,2.245,2026-10-12 18:00
+2026-11-28 20:06,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",Gasolina especial 98,2.184,2.144,-4.0,desceu,2.144,2026-11-28 19:00,2.425,2026-10-12 18:00

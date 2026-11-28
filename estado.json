@@ -245,20 +245,20 @@
   "aviso": "GALP (Embra)",
   "precos": {
    "Gasóleo simples": [
-    "2,159 €/litro",
-    "24-11-2026 10:25"
+    "2,119 €/litro",
+    "28-11-2026 19:00"
    ],
    "Gasóleo especial": [
-    "2,209 €/litro",
-    "24-11-2026 10:25"
+    "2,169 €/litro",
+    "28-11-2026 19:00"
    ],
    "Gasolina simples 95": [
-    "1,954 €/litro",
-    "24-11-2026 10:25"
+    "1,914 €/litro",
+    "28-11-2026 19:00"
    ],
    "Gasolina especial 95": [
-    "2,004 €/litro",
-    "24-11-2026 10:25"
+    "1,964 €/litro",
+    "28-11-2026 19:00"
    ]
   },
   "lat": 39.74782,
@@ -270,24 +270,24 @@
   "aviso": "GALP (Marinha Grande)",
   "precos": {
    "Gasóleo simples": [
-    "2,159 €/litro",
-    "24-11-2026 10:25"
+    "2,119 €/litro",
+    "28-11-2026 19:00"
    ],
    "Gasóleo especial": [
-    "2,209 €/litro",
-    "24-11-2026 10:25"
+    "2,169 €/litro",
+    "28-11-2026 19:00"
    ],
    "Gasolina simples 95": [
-    "1,954 €/litro",
-    "24-11-2026 10:25"
+    "1,914 €/litro",
+    "28-11-2026 19:00"
    ],
    "Gasolina especial 95": [
-    "2,004 €/litro",
-    "24-11-2026 10:25"
+    "1,964 €/litro",
+    "28-11-2026 19:00"
    ],
    "Gasolina especial 98": [
-    "2,184 €/litro",
-    "24-11-2026 10:25"
+    "2,144 €/litro",
+    "28-11-2026 19:00"
    ]
   },
   "lat": 39.74892,
@@ -443,7 +443,8 @@
    "atualizacao isp | preco dos combustiveis na proxima semana (16 a 22 de novembro)",
    "preco dos combustiveis na proxima semana (23 a 29 de novembro)",
    "atualizacao isp | preco dos combustiveis na proxima semana (23 a 29 de novembro)",
-   "preco dos combustiveis na proxima semana (30 de novembro a 6 de dezembro)"
+   "preco dos combustiveis na proxima semana (30 de novembro a 6 de dezembro)",
+   "atualizacao isp | preco dos combustiveis na proxima semana (30 de novembro a 6 de dezembro)"
   ],
   "extremos_desde": "2026-10-09",
   "extremos": {
@@ -816,8 +817,8 @@
    "65416": {
     "Gasóleo simples": {
      "min": [
-      2.156,
-      "2026-11-23 15:55"
+      2.119,
+      "2026-11-28 19:00"
      ],
      "max": [
       2.329,
@@ -826,8 +827,8 @@
     },
     "Gasóleo especial": {
      "min": [
-      2.206,
-      "2026-11-23 15:55"
+      2.169,
+      "2026-11-28 19:00"
      ],
      "max": [
       2.379,
@@ -836,8 +837,8 @@
     },
     "Gasolina simples 95": {
      "min": [
-      1.947,
-      "2026-11-21 18:45"
+      1.914,
+      "2026-11-28 19:00"
      ],
      "max": [
       2.195,
@@ -846,8 +847,8 @@
     },
     "Gasolina especial 95": {
      "min": [
-      1.997,
-      "2026-11-21 18:45"
+      1.964,
+      "2026-11-28 19:00"
      ],
      "max": [
       2.245,
@@ -856,8 +857,8 @@
     },
     "Gasolina especial 98": {
      "min": [
-      2.177,
-      "2026-11-21 18:45"
+      2.144,
+      "2026-11-28 19:00"
      ],
      "max": [
       2.425,
@@ -868,8 +869,8 @@
    "65415": {
     "Gasóleo simples": {
      "min": [
-      2.156,
-      "2026-11-23 16:00"
+      2.119,
+      "2026-11-28 19:00"
      ],
      "max": [
       2.329,
@@ -878,8 +879,8 @@
     },
     "Gasóleo especial": {
      "min": [
-      2.206,
-      "2026-11-23 16:00"
+      2.169,
+      "2026-11-28 19:00"
      ],
      "max": [
       2.379,
@@ -888,8 +889,8 @@
     },
     "Gasolina simples 95": {
      "min": [
-      1.947,
-      "2026-11-21 18:50"
+      1.914,
+      "2026-11-28 19:00"
      ],
      "max": [
       2.195,
@@ -898,8 +899,8 @@
     },
     "Gasolina especial 95": {
      "min": [
-      1.997,
-      "2026-11-21 18:50"
+      1.964,
+      "2026-11-28 19:00"
      ],
      "max": [
       2.245,
@@ -1180,6 +1181,7 @@
     }
    }
   },
-  "pagina_versao": "70f070d5"
+  "pagina_versao": "70f070d5",
+  "ultimo_grafico": "2026-11-28"
  }
 }
