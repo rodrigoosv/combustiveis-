@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30 01:25",
+ "atualizado": "2026-11-30 11:38",
  "grupos": {
   "Gasóleo simples": {
    "mais_barato": {
@@ -7,7 +7,7 @@
     "preco": 1.851,
     "preco_texto": "1,851"
    },
-   "media": 2.049,
+   "media": 2.044,
    "postos": [
     {
      "posto": "TRANSOGÁS",
@@ -55,6 +55,11 @@
      "preco_texto": "2,104"
     },
     {
+     "posto": "REPSOL (R. Mc)",
+     "preco": 2.109,
+     "preco_texto": "2,109"
+    },
+    {
      "posto": "REPSOL (R. Videiro)",
      "preco": 2.109,
      "preco_texto": "2,109"
@@ -73,11 +78,6 @@
      "posto": "GALP (Marinha Grande)",
      "preco": 2.119,
      "preco_texto": "2,119"
-    },
-    {
-     "posto": "REPSOL (R. Mc)",
-     "preco": 2.169,
-     "preco_texto": "2,169"
     }
    ]
   },
@@ -87,7 +87,7 @@
     "preco": 1.891,
     "preco_texto": "1,891"
    },
-   "media": 2.114,
+   "media": 2.107,
    "postos": [
     {
      "posto": "TRANSOGÁS",
@@ -100,6 +100,11 @@
      "preco_texto": "1,919"
     },
     {
+     "posto": "PRIO (Leiria)",
+     "preco": 1.989,
+     "preco_texto": "1,989"
+    },
+    {
      "posto": "INTERMARCHÉ",
      "preco": 2.029,
      "preco_texto": "2,029"
@@ -108,11 +113,6 @@
      "posto": "PRIO (Marinha Grande)",
      "preco": 2.029,
      "preco_texto": "2,029"
-    },
-    {
-     "posto": "PRIO (Leiria)",
-     "preco": 2.039,
-     "preco_texto": "2,039"
     },
     {
      "posto": "OZ Energia",
@@ -140,6 +140,11 @@
      "preco_texto": "2,174"
     },
     {
+     "posto": "REPSOL (R. Mc)",
+     "preco": 2.179,
+     "preco_texto": "2,179"
+    },
+    {
      "posto": "REPSOL (R. Videiro)",
      "preco": 2.179,
      "preco_texto": "2,179"
@@ -155,11 +160,6 @@
      "preco_texto": "2,234"
     },
     {
-     "posto": "REPSOL (R. Mc)",
-     "preco": 2.239,
-     "preco_texto": "2,239"
-    },
-    {
      "posto": "PINGO DOCE",
      "preco": 2.299,
      "preco_texto": "2,299"
@@ -172,7 +172,7 @@
     "preco": 1.679,
     "preco_texto": "1,679"
    },
-   "media": 1.869,
+   "media": 1.865,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -200,14 +200,14 @@
      "preco_texto": "1,819"
     },
     {
+     "posto": "PRIO (Leiria)",
+     "preco": 1.874,
+     "preco_texto": "1,874"
+    },
+    {
      "posto": "INPAR ENERGY",
      "preco": 1.879,
      "preco_texto": "1,879"
-    },
-    {
-     "posto": "PRIO (Leiria)",
-     "preco": 1.899,
-     "preco_texto": "1,899"
     },
     {
      "posto": "PRIO (Marinha Grande)",
@@ -245,14 +245,14 @@
      "preco_texto": "1,934"
     },
     {
-     "posto": "REPSOL (R. Videiro)",
+     "posto": "REPSOL (R. Mc)",
      "preco": 1.934,
      "preco_texto": "1,934"
     },
     {
-     "posto": "REPSOL (R. Mc)",
-     "preco": 1.974,
-     "preco_texto": "1,974"
+     "posto": "REPSOL (R. Videiro)",
+     "preco": 1.934,
+     "preco_texto": "1,934"
     }
    ]
   },
@@ -262,7 +262,7 @@
     "preco": 1.729,
     "preco_texto": "1,729"
    },
-   "media": 1.925,
+   "media": 1.917,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -271,8 +271,8 @@
     },
     {
      "posto": "PRIO (Leiria)",
-     "preco": 1.834,
-     "preco_texto": "1,834"
+     "preco": 1.809,
+     "preco_texto": "1,809"
     },
     {
      "posto": "PRIO (Marinha Grande)",
@@ -295,14 +295,14 @@
      "preco_texto": "2,004"
     },
     {
-     "posto": "REPSOL (R. Videiro)",
+     "posto": "REPSOL (R. Mc)",
      "preco": 2.004,
      "preco_texto": "2,004"
     },
     {
-     "posto": "REPSOL (R. Mc)",
-     "preco": 2.044,
-     "preco_texto": "2,044"
+     "posto": "REPSOL (R. Videiro)",
+     "preco": 2.004,
+     "preco_texto": "2,004"
     }
    ]
   },
