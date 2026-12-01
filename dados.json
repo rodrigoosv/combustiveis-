@@ -1,18 +1,18 @@
 {
- "atualizado": "2026-12-01 02:08",
+ "atualizado": "2026-12-01 19:20",
  "grupos": {
   "Gasóleo simples": {
    "mais_barato": {
     "posto": "PLENERGY",
-    "preco": 1.835,
-    "preco_texto": "1,835"
+    "preco": 1.795,
+    "preco_texto": "1,795"
    },
-   "media": 2.038,
+   "media": 2.033,
    "postos": [
     {
      "posto": "PLENERGY",
-     "preco": 1.835,
-     "preco_texto": "1,835"
+     "preco": 1.795,
+     "preco_texto": "1,795"
     },
     {
      "posto": "TRANSOGÁS",
@@ -30,14 +30,14 @@
      "preco_texto": "2,000"
     },
     {
-     "posto": "OZ Energia",
+     "posto": "INPAR ENERGY",
      "preco": 2.009,
      "preco_texto": "2,009"
     },
     {
-     "posto": "INPAR ENERGY",
-     "preco": 2.039,
-     "preco_texto": "2,039"
+     "posto": "OZ Energia",
+     "preco": 2.009,
+     "preco_texto": "2,009"
     },
     {
      "posto": "ALVES BANDEIRA",
@@ -84,20 +84,25 @@
   "Gasóleo especial / plus": {
    "mais_barato": {
     "posto": "PLENERGY",
-    "preco": 1.875,
-    "preco_texto": "1,875"
+    "preco": 1.835,
+    "preco_texto": "1,835"
    },
-   "media": 2.103,
+   "media": 2.096,
    "postos": [
     {
      "posto": "PLENERGY",
-     "preco": 1.875,
-     "preco_texto": "1,875"
+     "preco": 1.835,
+     "preco_texto": "1,835"
     },
     {
      "posto": "TRANSOGÁS",
      "preco": 1.891,
      "preco_texto": "1,891"
+    },
+    {
+     "posto": "INPAR ENERGY",
+     "preco": 1.989,
+     "preco_texto": "1,989"
     },
     {
      "posto": "PRIO (Leiria)",
@@ -118,11 +123,6 @@
      "posto": "OZ Energia",
      "preco": 2.049,
      "preco_texto": "2,049"
-    },
-    {
-     "posto": "INPAR ENERGY",
-     "preco": 2.059,
-     "preco_texto": "2,059"
     },
     {
      "posto": "GALP (Embra)",
@@ -172,7 +172,7 @@
     "preco": 1.639,
     "preco_texto": "1,639"
    },
-   "media": 1.862,
+   "media": 1.86,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -200,14 +200,14 @@
      "preco_texto": "1,819"
     },
     {
+     "posto": "INPAR ENERGY",
+     "preco": 1.839,
+     "preco_texto": "1,839"
+    },
+    {
      "posto": "PRIO (Leiria)",
      "preco": 1.874,
      "preco_texto": "1,874"
-    },
-    {
-     "posto": "INPAR ENERGY",
-     "preco": 1.879,
-     "preco_texto": "1,879"
     },
     {
      "posto": "ALVES BANDEIRA",
@@ -308,21 +308,21 @@
   },
   "Gasolina 98": {
    "mais_barato": {
-    "posto": "INTERMARCHÉ",
-    "preco": 1.969,
-    "preco_texto": "1,969"
+    "posto": "INPAR ENERGY",
+    "preco": 1.939,
+    "preco_texto": "1,939"
    },
-   "media": 2.1,
+   "media": 2.096,
    "postos": [
+    {
+     "posto": "INPAR ENERGY",
+     "preco": 1.939,
+     "preco_texto": "1,939"
+    },
     {
      "posto": "INTERMARCHÉ",
      "preco": 1.969,
      "preco_texto": "1,969"
-    },
-    {
-     "posto": "INPAR ENERGY",
-     "preco": 1.979,
-     "preco_texto": "1,979"
     },
     {
      "posto": "ALVES BANDEIRA",
