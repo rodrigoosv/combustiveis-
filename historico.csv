@@ -870,3 +870,7 @@ data_hora,posto,combustivel,preco_anterior,preco_novo,variacao_cent,direcao,mini
 2026-12-01 19:20,INPAR ENERGY PA GARCIA (Garcia),Gasolina 98,1.979,1.939,-4.0,desceu,1.939,2026-12-01 16:00,2.184,2026-11-02 16:10
 2026-12-01 19:20,PLENERGY (Marinha Grande),Gasóleo simples,1.835,1.795,-4.0,desceu,1.795,2026-12-01 19:20,2.089,2026-10-13 17:01
 2026-12-01 19:20,PLENERGY (Marinha Grande),Gasóleo plus,1.875,1.835,-4.0,desceu,1.835,2026-12-01 19:20,2.109,2026-11-03 15:10
+2026-12-02 16:08,PINGO DOCE PD LEIRIA MARRAZES (Marrazes - Rego de Água),Gasóleo simples,2.000,1.968,-3.2,desceu,1.968,2026-12-02 14:15,2.146,2026-11-03 00:00
+2026-12-02 16:08,PINGO DOCE PD LEIRIA MARRAZES (Marrazes - Rego de Água),Gasóleo especial,2.299,2.234,-6.5,desceu,2.234,2026-12-02 14:15,2.459,2026-11-03 00:00
+2026-12-02 16:08,PINGO DOCE PD LEIRIA MARRAZES (Marrazes - Rego de Água),Gasolina simples 95,1.818,1.782,-3.6,desceu,1.782,2026-12-02 14:15,2.096,2026-10-13 11:30
+2026-12-02 16:08,PINGO DOCE PD LEIRIA MARRAZES (Marrazes - Rego de Água),Gasolina especial 98,2.169,2.149,-2.0,desceu,2.149,2026-12-02 14:15,2.459,2026-10-13 11:30

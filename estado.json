@@ -140,30 +140,30 @@
   "lon": -8.953862,
   "morada": "ESTRADA NACIONAL Nº242, km 18"
  },
- "67331": {
-  "nome": "Intermarché da Marinha Grande (Marinha Grande)",
-  "aviso": "INTERMARCHÉ",
+ "78233": {
+  "nome": "PINGO DOCE PD LEIRIA MARRAZES (Marrazes - Rego de Água)",
+  "aviso": "PINGO DOCE",
   "precos": {
    "Gasóleo simples": [
-    "1,989 €/litro",
-    "23-11-2026 21:00"
+    "1,968 €/litro",
+    "02-12-2026 14:15"
    ],
    "Gasóleo especial": [
-    "2,029 €/litro",
-    "23-11-2026 21:00"
+    "2,234 €/litro",
+    "02-12-2026 14:15"
    ],
    "Gasolina simples 95": [
-    "1,789 €/litro",
-    "23-11-2026 21:00"
+    "1,782 €/litro",
+    "02-12-2026 14:15"
    ],
-   "Gasolina 98": [
-    "1,969 €/litro",
-    "23-11-2026 21:00"
+   "Gasolina especial 98": [
+    "2,149 €/litro",
+    "02-12-2026 14:15"
    ]
   },
-  "lat": 39.75694,
-  "lon": -8.93315,
-  "morada": "Av. José Gregório\r\n"
+  "lat": 39.76125,
+  "lon": -8.82138,
+  "morada": "Rua 25 de Abril"
  },
  "91178": {
   "nome": "PRIO Leiria Circular (Leiria)",
@@ -171,49 +171,24 @@
   "precos": {
    "Gasóleo especial": [
     "1,989 €/litro",
-    "01-12-2026 00:30"
+    "02-12-2026 00:30"
    ],
    "Biodiesel B15": [
     "1,959 €/litro",
-    "01-12-2026 00:30"
+    "02-12-2026 00:30"
    ],
    "Gasolina simples 95": [
     "1,874 €/litro",
-    "01-12-2026 00:30"
+    "02-12-2026 00:30"
    ],
    "Gasolina especial 95": [
     "1,809 €/litro",
-    "01-12-2026 00:30"
+    "02-12-2026 00:30"
    ]
   },
   "lat": 39.73963,
   "lon": -8.816806,
   "morada": "R. Dr. João Soares, Fração APorto Moniz"
- },
- "78233": {
-  "nome": "PINGO DOCE PD LEIRIA MARRAZES (Marrazes - Rego de Água)",
-  "aviso": "PINGO DOCE",
-  "precos": {
-   "Gasóleo simples": [
-    "2,000 €/litro",
-    "24-11-2026 00:00"
-   ],
-   "Gasóleo especial": [
-    "2,299 €/litro",
-    "24-11-2026 00:00"
-   ],
-   "Gasolina simples 95": [
-    "1,818 €/litro",
-    "24-11-2026 00:00"
-   ],
-   "Gasolina especial 98": [
-    "2,169 €/litro",
-    "24-11-2026 00:00"
-   ]
-  },
-  "lat": 39.76125,
-  "lon": -8.82138,
-  "morada": "Rua 25 de Abril"
  },
  "95309": {
   "nome": "OZ ENERGIA - MARINHA GRANDE (Amieirinha)",
@@ -300,19 +275,19 @@
   "precos": {
    "Gasóleo simples": [
     "2,104 €/litro",
-    "01-12-2026 00:00"
+    "02-12-2026 00:00"
    ],
    "Gasóleo especial": [
     "2,244 €/litro",
-    "01-12-2026 00:00"
+    "02-12-2026 00:00"
    ],
    "Gasolina simples 95": [
     "1,924 €/litro",
-    "01-12-2026 00:00"
+    "02-12-2026 00:00"
    ],
    "Gasolina especial 98": [
     "2,154 €/litro",
-    "01-12-2026 00:00"
+    "02-12-2026 00:00"
    ]
   },
   "lat": 39.74759,
@@ -325,19 +300,19 @@
   "precos": {
    "Gasóleo simples": [
     "2,104 €/litro",
-    "01-12-2026 00:00"
+    "02-12-2026 00:00"
    ],
    "Gasóleo especial": [
     "2,244 €/litro",
-    "01-12-2026 00:00"
+    "02-12-2026 00:00"
    ],
    "Gasolina simples 95": [
     "1,924 €/litro",
-    "01-12-2026 00:00"
+    "02-12-2026 00:00"
    ],
    "Gasolina especial 98": [
     "2,154 €/litro",
-    "01-12-2026 00:00"
+    "02-12-2026 00:00"
    ]
   },
   "lat": 39.745975,
@@ -424,10 +399,8 @@
   "morada": "Avenida Dr. José Henriques Vareda, nº 32"
  },
  "_meta": {
-  "falhas": {
-   "Contas Poupança (site)": 1
-  },
-  "ultimo_resumo": "2026-12-01",
+  "falhas": {},
+  "ultimo_resumo": "2026-12-02",
   "isp_vistos": [
    "atualizacao isp | preco dos combustiveis na proxima semana (5 a 11 de outubro)",
    "preco dos combustiveis na proxima semana (12 a 18 de outubro)",
@@ -648,48 +621,6 @@
      ]
     }
    },
-   "67331": {
-    "Gasóleo simples": {
-     "min": [
-      1.989,
-      "2026-11-23 21:00"
-     ],
-     "max": [
-      2.159,
-      "2026-11-02 21:05"
-     ]
-    },
-    "Gasóleo especial": {
-     "min": [
-      2.029,
-      "2026-11-23 21:00"
-     ],
-     "max": [
-      2.209,
-      "2026-11-02 21:05"
-     ]
-    },
-    "Gasolina simples 95": {
-     "min": [
-      1.789,
-      "2026-11-23 21:00"
-     ],
-     "max": [
-      2.059,
-      "2026-10-12 21:05"
-     ]
-    },
-    "Gasolina 98": {
-     "min": [
-      1.969,
-      "2026-11-23 21:00"
-     ],
-     "max": [
-      2.239,
-      "2026-10-12 21:05"
-     ]
-    }
-   },
    "91178": {
     "Gasóleo especial": {
      "min": [
@@ -735,8 +666,8 @@
    "78233": {
     "Gasóleo simples": {
      "min": [
-      2.0,
-      "2026-11-24 00:00"
+      1.968,
+      "2026-12-02 14:15"
      ],
      "max": [
       2.146,
@@ -745,8 +676,8 @@
     },
     "Gasóleo especial": {
      "min": [
-      2.299,
-      "2026-11-24 00:00"
+      2.234,
+      "2026-12-02 14:15"
      ],
      "max": [
       2.459,
@@ -755,8 +686,8 @@
     },
     "Gasolina simples 95": {
      "min": [
-      1.818,
-      "2026-11-24 00:00"
+      1.782,
+      "2026-12-02 14:15"
      ],
      "max": [
       2.096,
@@ -765,8 +696,8 @@
     },
     "Gasolina especial 98": {
      "min": [
-      2.169,
-      "2026-11-24 00:00"
+      2.149,
+      "2026-12-02 14:15"
      ],
      "max": [
       2.459,
@@ -1184,6 +1115,6 @@
    }
   },
   "pagina_versao": "70f070d5",
-  "ultimo_grafico": "2026-12-01"
+  "ultimo_grafico": "2026-12-02"
  }
 }

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01 19:20",
+ "atualizado": "2026-12-02 16:08",
  "grupos": {
   "Gasóleo simples": {
    "mais_barato": {
@@ -20,14 +20,9 @@
      "preco_texto": "1,851"
     },
     {
-     "posto": "INTERMARCHÉ",
-     "preco": 1.989,
-     "preco_texto": "1,989"
-    },
-    {
      "posto": "PINGO DOCE",
-     "preco": 2.0,
-     "preco_texto": "2,000"
+     "preco": 1.968,
+     "preco_texto": "1,968"
     },
     {
      "posto": "INPAR ENERGY",
@@ -110,11 +105,6 @@
      "preco_texto": "1,989"
     },
     {
-     "posto": "INTERMARCHÉ",
-     "preco": 2.029,
-     "preco_texto": "2,029"
-    },
-    {
      "posto": "PRIO (Marinha Grande)",
      "preco": 2.029,
      "preco_texto": "2,029"
@@ -150,6 +140,11 @@
      "preco_texto": "2,179"
     },
     {
+     "posto": "PINGO DOCE",
+     "preco": 2.234,
+     "preco_texto": "2,234"
+    },
+    {
      "posto": "BP (Embra)",
      "preco": 2.244,
      "preco_texto": "2,244"
@@ -158,11 +153,6 @@
      "posto": "BP (Marinha Grande)",
      "preco": 2.244,
      "preco_texto": "2,244"
-    },
-    {
-     "posto": "PINGO DOCE",
-     "preco": 2.299,
-     "preco_texto": "2,299"
     }
    ]
   },
@@ -172,7 +162,7 @@
     "preco": 1.639,
     "preco_texto": "1,639"
    },
-   "media": 1.86,
+   "media": 1.862,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -185,14 +175,9 @@
      "preco_texto": "1,681"
     },
     {
-     "posto": "INTERMARCHÉ",
-     "preco": 1.789,
-     "preco_texto": "1,789"
-    },
-    {
      "posto": "PINGO DOCE",
-     "preco": 1.818,
-     "preco_texto": "1,818"
+     "preco": 1.782,
+     "preco_texto": "1,782"
     },
     {
      "posto": "OZ Energia",
@@ -312,17 +297,12 @@
     "preco": 1.939,
     "preco_texto": "1,939"
    },
-   "media": 2.096,
+   "media": 2.108,
    "postos": [
     {
      "posto": "INPAR ENERGY",
      "preco": 1.939,
      "preco_texto": "1,939"
-    },
-    {
-     "posto": "INTERMARCHÉ",
-     "preco": 1.969,
-     "preco_texto": "1,969"
     },
     {
      "posto": "ALVES BANDEIRA",
@@ -333,6 +313,11 @@
      "posto": "OZ Energia",
      "preco": 2.059,
      "preco_texto": "2,059"
+    },
+    {
+     "posto": "PINGO DOCE",
+     "preco": 2.149,
+     "preco_texto": "2,149"
     },
     {
      "posto": "BP (Embra)",
@@ -358,11 +343,6 @@
      "posto": "REPSOL (R. Videiro)",
      "preco": 2.154,
      "preco_texto": "2,154"
-    },
-    {
-     "posto": "PINGO DOCE",
-     "preco": 2.169,
-     "preco_texto": "2,169"
     }
    ]
   },
