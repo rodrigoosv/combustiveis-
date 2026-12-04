@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03 18:11",
+ "atualizado": "2026-12-04 09:42",
  "grupos": {
   "Gasóleo simples": {
    "mais_barato": {
@@ -7,7 +7,7 @@
     "preco": 1.795,
     "preco_texto": "1,795"
    },
-   "media": 2.025,
+   "media": 2.027,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -35,22 +35,12 @@
      "preco_texto": "2,009"
     },
     {
-     "posto": "OZ Energia",
-     "preco": 2.009,
-     "preco_texto": "2,009"
-    },
-    {
      "posto": "ALVES BANDEIRA",
      "preco": 2.061,
      "preco_texto": "2,061"
     },
     {
      "posto": "REPSOL (Albergaria)",
-     "preco": 2.094,
-     "preco_texto": "2,094"
-    },
-    {
-     "posto": "REPSOL (R. Mc)",
      "preco": 2.099,
      "preco_texto": "2,099"
     },
@@ -75,9 +65,14 @@
      "preco_texto": "2,106"
     },
     {
+     "posto": "REPSOL (R. Mc)",
+     "preco": 2.109,
+     "preco_texto": "2,109"
+    },
+    {
      "posto": "REPSOL (R. Videiro)",
-     "preco": 2.119,
-     "preco_texto": "2,119"
+     "preco": 2.109,
+     "preco_texto": "2,109"
     }
    ]
   },
@@ -87,7 +82,7 @@
     "preco": 1.835,
     "preco_texto": "1,835"
    },
-   "media": 2.087,
+   "media": 2.09,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -120,11 +115,6 @@
      "preco_texto": "2,029"
     },
     {
-     "posto": "OZ Energia",
-     "preco": 2.049,
-     "preco_texto": "2,049"
-    },
-    {
      "posto": "GALP (Embra)",
      "preco": 2.156,
      "preco_texto": "2,156"
@@ -136,18 +126,18 @@
     },
     {
      "posto": "REPSOL (Albergaria)",
-     "preco": 2.164,
-     "preco_texto": "2,164"
-    },
-    {
-     "posto": "REPSOL (R. Mc)",
      "preco": 2.169,
      "preco_texto": "2,169"
     },
     {
+     "posto": "REPSOL (R. Mc)",
+     "preco": 2.179,
+     "preco_texto": "2,179"
+    },
+    {
      "posto": "REPSOL (R. Videiro)",
-     "preco": 2.189,
-     "preco_texto": "2,189"
+     "preco": 2.179,
+     "preco_texto": "2,179"
     },
     {
      "posto": "PINGO DOCE",
@@ -172,7 +162,7 @@
     "preco": 1.639,
     "preco_texto": "1,639"
    },
-   "media": 1.854,
+   "media": 1.855,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -195,11 +185,6 @@
      "preco_texto": "1,782"
     },
     {
-     "posto": "OZ Energia",
-     "preco": 1.819,
-     "preco_texto": "1,819"
-    },
-    {
      "posto": "INPAR ENERGY",
      "preco": 1.839,
      "preco_texto": "1,839"
@@ -218,6 +203,16 @@
      "posto": "PRIO (Marinha Grande)",
      "preco": 1.909,
      "preco_texto": "1,909"
+    },
+    {
+     "posto": "REPSOL (R. Mc)",
+     "preco": 1.914,
+     "preco_texto": "1,914"
+    },
+    {
+     "posto": "REPSOL (R. Videiro)",
+     "preco": 1.914,
+     "preco_texto": "1,914"
     },
     {
      "posto": "BP (Embra)",
@@ -243,16 +238,6 @@
      "posto": "REPSOL (Albergaria)",
      "preco": 1.924,
      "preco_texto": "1,924"
-    },
-    {
-     "posto": "REPSOL (R. Mc)",
-     "preco": 1.924,
-     "preco_texto": "1,924"
-    },
-    {
-     "posto": "REPSOL (R. Videiro)",
-     "preco": 1.924,
-     "preco_texto": "1,924"
     }
    ]
   },
@@ -262,7 +247,7 @@
     "preco": 1.679,
     "preco_texto": "1,679"
    },
-   "media": 1.91,
+   "media": 1.902,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -291,18 +276,18 @@
     },
     {
      "posto": "REPSOL (Albergaria)",
-     "preco": 1.994,
-     "preco_texto": "1,994"
+     "preco": 1.974,
+     "preco_texto": "1,974"
     },
     {
      "posto": "REPSOL (R. Mc)",
-     "preco": 1.994,
-     "preco_texto": "1,994"
+     "preco": 1.974,
+     "preco_texto": "1,974"
     },
     {
      "posto": "REPSOL (R. Videiro)",
-     "preco": 1.994,
-     "preco_texto": "1,994"
+     "preco": 1.974,
+     "preco_texto": "1,974"
     }
    ]
   },
@@ -312,7 +297,7 @@
     "preco": 1.939,
     "preco_texto": "1,939"
    },
-   "media": 2.09,
+   "media": 2.092,
    "postos": [
     {
      "posto": "INPAR ENERGY",
@@ -330,17 +315,12 @@
      "preco_texto": "2,059"
     },
     {
-     "posto": "OZ Energia",
-     "preco": 2.059,
-     "preco_texto": "2,059"
+     "posto": "REPSOL (R. Videiro)",
+     "preco": 2.134,
+     "preco_texto": "2,134"
     },
     {
      "posto": "REPSOL (Albergaria)",
-     "preco": 2.144,
-     "preco_texto": "2,144"
-    },
-    {
-     "posto": "REPSOL (R. Videiro)",
      "preco": 2.144,
      "preco_texto": "2,144"
     },
