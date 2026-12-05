@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04 09:42",
+ "atualizado": "2026-12-05 01:49",
  "grupos": {
   "Gasóleo simples": {
    "mais_barato": {
@@ -162,7 +162,7 @@
     "preco": 1.639,
     "preco_texto": "1,639"
    },
-   "media": 1.855,
+   "media": 1.853,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -200,19 +200,19 @@
      "preco_texto": "1,889"
     },
     {
-     "posto": "PRIO (Marinha Grande)",
-     "preco": 1.909,
-     "preco_texto": "1,909"
-    },
-    {
      "posto": "REPSOL (R. Mc)",
-     "preco": 1.914,
-     "preco_texto": "1,914"
+     "preco": 1.904,
+     "preco_texto": "1,904"
     },
     {
      "posto": "REPSOL (R. Videiro)",
-     "preco": 1.914,
-     "preco_texto": "1,914"
+     "preco": 1.904,
+     "preco_texto": "1,904"
+    },
+    {
+     "posto": "PRIO (Marinha Grande)",
+     "preco": 1.909,
+     "preco_texto": "1,909"
     },
     {
      "posto": "BP (Embra)",
@@ -247,7 +247,7 @@
     "preco": 1.679,
     "preco_texto": "1,679"
    },
-   "media": 1.902,
+   "media": 1.9,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -265,6 +265,16 @@
      "preco_texto": "1,859"
     },
     {
+     "posto": "REPSOL (R. Mc)",
+     "preco": 1.964,
+     "preco_texto": "1,964"
+    },
+    {
+     "posto": "REPSOL (R. Videiro)",
+     "preco": 1.964,
+     "preco_texto": "1,964"
+    },
+    {
      "posto": "GALP (Embra)",
      "preco": 1.974,
      "preco_texto": "1,974"
@@ -278,16 +288,6 @@
      "posto": "REPSOL (Albergaria)",
      "preco": 1.974,
      "preco_texto": "1,974"
-    },
-    {
-     "posto": "REPSOL (R. Mc)",
-     "preco": 1.974,
-     "preco_texto": "1,974"
-    },
-    {
-     "posto": "REPSOL (R. Videiro)",
-     "preco": 1.974,
-     "preco_texto": "1,974"
     }
    ]
   },
@@ -297,7 +297,7 @@
     "preco": 1.939,
     "preco_texto": "1,939"
    },
-   "media": 2.092,
+   "media": 2.091,
    "postos": [
     {
      "posto": "INPAR ENERGY",
@@ -316,8 +316,8 @@
     },
     {
      "posto": "REPSOL (R. Videiro)",
-     "preco": 2.134,
-     "preco_texto": "2,134"
+     "preco": 2.124,
+     "preco_texto": "2,124"
     },
     {
      "posto": "REPSOL (Albergaria)",
