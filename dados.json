@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05 01:49",
+ "atualizado": "2026-12-05 19:15",
  "grupos": {
   "Gasóleo simples": {
    "mais_barato": {
@@ -215,6 +215,11 @@
      "preco_texto": "1,909"
     },
     {
+     "posto": "REPSOL (Albergaria)",
+     "preco": 1.914,
+     "preco_texto": "1,914"
+    },
+    {
      "posto": "BP (Embra)",
      "preco": 1.924,
      "preco_texto": "1,924"
@@ -233,11 +238,6 @@
      "posto": "GALP (Marinha Grande)",
      "preco": 1.924,
      "preco_texto": "1,924"
-    },
-    {
-     "posto": "REPSOL (Albergaria)",
-     "preco": 1.924,
-     "preco_texto": "1,924"
     }
    ]
   },
@@ -247,7 +247,7 @@
     "preco": 1.679,
     "preco_texto": "1,679"
    },
-   "media": 1.9,
+   "media": 1.898,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -263,6 +263,11 @@
      "posto": "PRIO (Marinha Grande)",
      "preco": 1.859,
      "preco_texto": "1,859"
+    },
+    {
+     "posto": "REPSOL (Albergaria)",
+     "preco": 1.964,
+     "preco_texto": "1,964"
     },
     {
      "posto": "REPSOL (R. Mc)",
@@ -283,11 +288,6 @@
      "posto": "GALP (Marinha Grande)",
      "preco": 1.974,
      "preco_texto": "1,974"
-    },
-    {
-     "posto": "REPSOL (Albergaria)",
-     "preco": 1.974,
-     "preco_texto": "1,974"
     }
    ]
   },
@@ -297,7 +297,7 @@
     "preco": 1.939,
     "preco_texto": "1,939"
    },
-   "media": 2.091,
+   "media": 2.09,
    "postos": [
     {
      "posto": "INPAR ENERGY",
@@ -321,8 +321,8 @@
     },
     {
      "posto": "REPSOL (Albergaria)",
-     "preco": 2.144,
-     "preco_texto": "2,144"
+     "preco": 2.134,
+     "preco_texto": "2,134"
     },
     {
      "posto": "PINGO DOCE",

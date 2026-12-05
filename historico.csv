@@ -909,3 +909,6 @@ data_hora,posto,combustivel,preco_anterior,preco_novo,variacao_cent,direcao,mini
 2026-12-05 01:49,REPSOL E.S. MAR. GRANDE - ROTUNDA (Marinha Grande),Gasolina simples 95,1.914,1.904,-1.0,desceu,1.904,2026-12-05 00:00,2.224,2026-10-13 00:00
 2026-12-05 01:49,REPSOL E.S. MAR. GRANDE - ROTUNDA (Marinha Grande),Gasolina especial 95,1.974,1.964,-1.0,desceu,1.964,2026-12-05 00:00,2.294,2026-10-13 00:00
 2026-12-05 01:49,REPSOL E.S. MAR. GRANDE - ROTUNDA (Marinha Grande),Gasolina especial 98,2.134,2.124,-1.0,desceu,2.124,2026-12-05 00:00,2.424,2026-10-13 00:00
+2026-12-05 19:15,REPSOL E.S. ALBERGARIA (Albergaria),Gasolina simples 95,1.924,1.914,-1.0,desceu,1.914,2026-12-05 18:40,2.224,2026-10-13 00:00
+2026-12-05 19:15,REPSOL E.S. ALBERGARIA (Albergaria),Gasolina especial 95,1.974,1.964,-1.0,desceu,1.964,2026-12-05 18:40,2.294,2026-10-13 00:00
+2026-12-05 19:15,REPSOL E.S. ALBERGARIA (Albergaria),Gasolina especial 98,2.144,2.134,-1.0,desceu,2.134,2026-12-05 18:40,2.424,2026-10-13 00:00
