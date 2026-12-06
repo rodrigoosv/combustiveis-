@@ -912,3 +912,12 @@ data_hora,posto,combustivel,preco_anterior,preco_novo,variacao_cent,direcao,mini
 2026-12-05 19:15,REPSOL E.S. ALBERGARIA (Albergaria),Gasolina simples 95,1.924,1.914,-1.0,desceu,1.914,2026-12-05 18:40,2.224,2026-10-13 00:00
 2026-12-05 19:15,REPSOL E.S. ALBERGARIA (Albergaria),Gasolina especial 95,1.974,1.964,-1.0,desceu,1.964,2026-12-05 18:40,2.294,2026-10-13 00:00
 2026-12-05 19:15,REPSOL E.S. ALBERGARIA (Albergaria),Gasolina especial 98,2.144,2.134,-1.0,desceu,2.134,2026-12-05 18:40,2.424,2026-10-13 00:00
+2026-12-06 01:00,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (1) (Embra)",Gasóleo simples,2.106,2.066,-4.0,desceu,2.066,2026-12-05 19:40,2.329,2026-11-02 20:05
+2026-12-06 01:00,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (1) (Embra)",Gasóleo especial,2.156,2.116,-4.0,desceu,2.116,2026-12-05 19:40,2.379,2026-11-02 20:05
+2026-12-06 01:00,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (1) (Embra)",Gasolina simples 95,1.924,1.884,-4.0,desceu,1.884,2026-12-05 19:40,2.195,2026-10-12 18:00
+2026-12-06 01:00,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (1) (Embra)",Gasolina especial 95,1.974,1.934,-4.0,desceu,1.934,2026-12-05 19:40,2.245,2026-10-12 18:00
+2026-12-06 01:00,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",Gasóleo simples,2.106,2.066,-4.0,desceu,2.066,2026-12-05 19:40,2.329,2026-11-02 20:05
+2026-12-06 01:00,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",Gasóleo especial,2.156,2.116,-4.0,desceu,2.116,2026-12-05 19:40,2.379,2026-11-02 20:05
+2026-12-06 01:00,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",Gasolina simples 95,1.924,1.884,-4.0,desceu,1.884,2026-12-05 19:40,2.195,2026-10-12 18:00
+2026-12-06 01:00,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",Gasolina especial 95,1.974,1.934,-4.0,desceu,1.934,2026-12-05 19:40,2.245,2026-10-12 18:00
+2026-12-06 01:00,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",Gasolina especial 98,2.154,2.114,-4.0,desceu,2.114,2026-12-05 19:40,2.425,2026-10-12 18:00
