@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07 00:15",
+ "atualizado": "2026-12-07 08:32",
  "grupos": {
   "Gasóleo simples": {
    "mais_barato": {
@@ -105,17 +105,17 @@
      "preco_texto": "1,969"
     },
     {
-     "posto": "PRIO (Leiria)",
-     "preco": 1.984,
-     "preco_texto": "1,984"
-    },
-    {
      "posto": "INPAR ENERGY",
      "preco": 1.989,
      "preco_texto": "1,989"
     },
     {
      "posto": "OZ Energia",
+     "preco": 1.989,
+     "preco_texto": "1,989"
+    },
+    {
+     "posto": "PRIO (Leiria)",
      "preco": 1.989,
      "preco_texto": "1,989"
     },
@@ -172,7 +172,7 @@
     "preco": 1.639,
     "preco_texto": "1,639"
    },
-   "media": 1.859,
+   "media": 1.857,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -205,6 +205,11 @@
      "preco_texto": "1,839"
     },
     {
+     "posto": "PRIO (Leiria)",
+     "preco": 1.874,
+     "preco_texto": "1,874"
+    },
+    {
      "posto": "GALP (Embra)",
      "preco": 1.884,
      "preco_texto": "1,884"
@@ -218,11 +223,6 @@
      "posto": "ALVES BANDEIRA",
      "preco": 1.889,
      "preco_texto": "1,889"
-    },
-    {
-     "posto": "PRIO (Leiria)",
-     "preco": 1.899,
-     "preco_texto": "1,899"
     },
     {
      "posto": "PRIO (Marinha Grande)",
@@ -262,7 +262,7 @@
     "preco": 1.679,
     "preco_texto": "1,679"
    },
-   "media": 1.908,
+   "media": 1.905,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -271,8 +271,8 @@
     },
     {
      "posto": "PRIO (Leiria)",
-     "preco": 1.834,
-     "preco_texto": "1,834"
+     "preco": 1.809,
+     "preco_texto": "1,809"
     },
     {
      "posto": "PRIO (Marinha Grande)",

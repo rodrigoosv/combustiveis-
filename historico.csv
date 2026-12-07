@@ -949,3 +949,7 @@ data_hora,posto,combustivel,preco_anterior,preco_novo,variacao_cent,direcao,mini
 2026-12-07 00:15,BP Marinha Grande (Marinha Grande),Gasolina especial 98,2.154,2.184,+3.0,subiu,2.149,2026-11-30 00:00,2.459,2026-10-12 00:00
 2026-12-07 00:15,BP Embra (Marinha Grande) (Embra),Gasolina simples 95,1.924,1.954,+3.0,subiu,1.919,2026-11-30 00:00,2.229,2026-10-12 00:00
 2026-12-07 00:15,BP Embra (Marinha Grande) (Embra),Gasolina especial 98,2.154,2.184,+3.0,subiu,2.149,2026-11-30 00:00,2.459,2026-10-12 00:00
+2026-12-07 08:32,PRIO Leiria Circular (Leiria),Gasóleo especial,1.984,1.989,+0.5,subiu,1.984,2026-12-07 00:05,2.209,2026-11-02 10:25
+2026-12-07 08:32,PRIO Leiria Circular (Leiria),Biodiesel B15,1.954,1.959,+0.5,subiu,1.954,2026-12-07 00:05,2.179,2026-11-02 10:25
+2026-12-07 08:32,PRIO Leiria Circular (Leiria),Gasolina simples 95,1.899,1.874,-2.5,desceu,1.874,2026-11-30 09:00,2.154,2026-10-12 00:30
+2026-12-07 08:32,PRIO Leiria Circular (Leiria),Gasolina especial 95,1.834,1.809,-2.5,desceu,1.809,2026-11-30 09:00,2.089,2026-10-12 00:30
