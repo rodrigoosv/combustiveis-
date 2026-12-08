@@ -140,31 +140,6 @@
   "lon": -8.953862,
   "morada": "ESTRADA NACIONAL Nº242, km 18"
  },
- "78233": {
-  "nome": "PINGO DOCE PD LEIRIA MARRAZES (Marrazes - Rego de Água)",
-  "aviso": "PINGO DOCE",
-  "precos": {
-   "Gasóleo simples": [
-    "1,968 €/litro",
-    "02-12-2026 14:15"
-   ],
-   "Gasóleo especial": [
-    "2,234 €/litro",
-    "02-12-2026 14:15"
-   ],
-   "Gasolina simples 95": [
-    "1,782 €/litro",
-    "02-12-2026 14:15"
-   ],
-   "Gasolina especial 98": [
-    "2,149 €/litro",
-    "02-12-2026 14:15"
-   ]
-  },
-  "lat": 39.76125,
-  "lon": -8.82138,
-  "morada": "Rua 25 de Abril"
- },
  "67331": {
   "nome": "Intermarché da Marinha Grande (Marinha Grande)",
   "aviso": "INTERMARCHÉ",
@@ -214,6 +189,31 @@
   "lat": 39.72187,
   "lon": -8.926169,
   "morada": "Estrada do Guilherme"
+ },
+ "78233": {
+  "nome": "PINGO DOCE PD LEIRIA MARRAZES (Marrazes - Rego de Água)",
+  "aviso": "PINGO DOCE",
+  "precos": {
+   "Gasóleo simples": [
+    "1,963 €/litro",
+    "08-12-2026 18:15"
+   ],
+   "Gasóleo especial": [
+    "2,244 €/litro",
+    "08-12-2026 18:15"
+   ],
+   "Gasolina simples 95": [
+    "1,809 €/litro",
+    "08-12-2026 18:15"
+   ],
+   "Gasolina especial 98": [
+    "2,184 €/litro",
+    "08-12-2026 18:15"
+   ]
+  },
+  "lat": 39.76125,
+  "lon": -8.82138,
+  "morada": "Rua 25 de Abril"
  },
  "91178": {
   "nome": "PRIO Leiria Circular (Leiria)",
@@ -693,8 +693,8 @@
    "78233": {
     "Gasóleo simples": {
      "min": [
-      1.968,
-      "2026-12-02 14:15"
+      1.963,
+      "2026-12-08 18:15"
      ],
      "max": [
       2.146,
