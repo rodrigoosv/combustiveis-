@@ -59,27 +59,27 @@
   "precos": {
    "GPL Auto": [
     "1,129 €/litro",
-    "09-12-2026 20:35"
+    "10-12-2026 00:00"
    ],
    "Gasóleo simples": [
     "2,104 €/litro",
-    "09-12-2026 20:35"
+    "10-12-2026 00:00"
    ],
    "Gasóleo especial": [
     "2,174 €/litro",
-    "09-12-2026 20:35"
+    "10-12-2026 00:00"
    ],
    "Gasolina simples 95": [
-    "1,944 €/litro",
-    "09-12-2026 20:35"
+    "1,994 €/litro",
+    "10-12-2026 00:00"
    ],
    "Gasolina especial 95": [
     "1,994 €/litro",
-    "09-12-2026 20:35"
+    "10-12-2026 00:00"
    ],
    "Gasolina especial 98": [
     "2,164 €/litro",
-    "09-12-2026 20:35"
+    "10-12-2026 00:00"
    ]
   },
   "lat": 39.7454,
@@ -221,19 +221,19 @@
   "precos": {
    "Gasóleo especial": [
     "1,984 €/litro",
-    "09-12-2026 00:30"
+    "10-12-2026 00:30"
    ],
    "Biodiesel B15": [
     "1,954 €/litro",
-    "09-12-2026 00:30"
+    "10-12-2026 00:30"
    ],
    "Gasolina simples 95": [
     "1,899 €/litro",
-    "09-12-2026 00:30"
+    "10-12-2026 00:30"
    ],
    "Gasolina especial 95": [
     "1,834 €/litro",
-    "09-12-2026 00:30"
+    "10-12-2026 00:30"
    ]
   },
   "lat": 39.73963,
@@ -245,20 +245,20 @@
   "aviso": "REPSOL (R. Mc)",
   "precos": {
    "Gasóleo simples": [
-    "2,104 €/litro",
-    "07-12-2026 09:00"
+    "2,114 €/litro",
+    "10-12-2026 00:00"
    ],
    "Gasóleo especial": [
-    "2,174 €/litro",
-    "07-12-2026 09:00"
+    "2,184 €/litro",
+    "10-12-2026 00:00"
    ],
    "Gasolina simples 95": [
-    "1,939 €/litro",
-    "07-12-2026 09:00"
+    "1,934 €/litro",
+    "10-12-2026 00:00"
    ],
    "Gasolina especial 95": [
-    "1,999 €/litro",
-    "07-12-2026 09:00"
+    "1,984 €/litro",
+    "10-12-2026 00:00"
    ]
   },
   "lat": 39.73495,
@@ -270,24 +270,24 @@
   "aviso": "REPSOL (R. Videiro)",
   "precos": {
    "Gasóleo simples": [
-    "2,104 €/litro",
-    "08-12-2026 00:00"
+    "2,114 €/litro",
+    "10-12-2026 00:00"
    ],
    "Gasóleo especial": [
-    "2,174 €/litro",
-    "08-12-2026 00:00"
+    "2,184 €/litro",
+    "10-12-2026 00:00"
    ],
    "Gasolina simples 95": [
-    "1,939 €/litro",
-    "08-12-2026 00:00"
+    "1,934 €/litro",
+    "10-12-2026 00:00"
    ],
    "Gasolina especial 95": [
-    "1,999 €/litro",
-    "08-12-2026 00:00"
+    "1,984 €/litro",
+    "10-12-2026 00:00"
    ],
    "Gasolina especial 98": [
-    "2,159 €/litro",
-    "08-12-2026 00:00"
+    "2,154 €/litro",
+    "10-12-2026 00:00"
    ]
   },
   "lat": 39.74714,
@@ -354,19 +354,19 @@
   "precos": {
    "Gasóleo simples": [
     "2,104 €/litro",
-    "09-12-2026 00:00"
+    "10-12-2026 00:00"
    ],
    "Gasóleo especial": [
     "2,244 €/litro",
-    "09-12-2026 00:00"
+    "10-12-2026 00:00"
    ],
    "Gasolina simples 95": [
     "1,954 €/litro",
-    "09-12-2026 00:00"
+    "10-12-2026 00:00"
    ],
    "Gasolina especial 98": [
     "2,184 €/litro",
-    "09-12-2026 00:00"
+    "10-12-2026 00:00"
    ]
   },
   "lat": 39.745975,
@@ -379,19 +379,19 @@
   "precos": {
    "Gasóleo simples": [
     "2,104 €/litro",
-    "09-12-2026 00:00"
+    "10-12-2026 00:00"
    ],
    "Gasóleo especial": [
     "2,244 €/litro",
-    "09-12-2026 00:00"
+    "10-12-2026 00:00"
    ],
    "Gasolina simples 95": [
     "1,954 €/litro",
-    "09-12-2026 00:00"
+    "10-12-2026 00:00"
    ],
    "Gasolina especial 98": [
     "2,184 €/litro",
-    "09-12-2026 00:00"
+    "10-12-2026 00:00"
    ]
   },
   "lat": 39.74759,
@@ -425,7 +425,7 @@
  },
  "_meta": {
   "falhas": {},
-  "ultimo_resumo": "2026-12-09",
+  "ultimo_resumo": "2026-12-10",
   "isp_vistos": [
    "atualizacao isp | preco dos combustiveis na proxima semana (5 a 11 de outubro)",
    "preco dos combustiveis na proxima semana (12 a 18 de outubro)",
@@ -1184,6 +1184,6 @@
    }
   },
   "pagina_versao": "70f070d5",
-  "ultimo_grafico": "2026-12-09"
+  "ultimo_grafico": "2026-12-10"
  }
 }
