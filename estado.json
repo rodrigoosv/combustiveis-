@@ -221,49 +221,24 @@
   "precos": {
    "Gasóleo especial": [
     "1,984 €/litro",
-    "10-12-2026 00:30"
+    "11-12-2026 00:30"
    ],
    "Biodiesel B15": [
     "1,954 €/litro",
-    "10-12-2026 00:30"
+    "11-12-2026 00:30"
    ],
    "Gasolina simples 95": [
     "1,899 €/litro",
-    "10-12-2026 00:30"
+    "11-12-2026 00:30"
    ],
    "Gasolina especial 95": [
     "1,834 €/litro",
-    "10-12-2026 00:30"
+    "11-12-2026 00:30"
    ]
   },
   "lat": 39.73963,
   "lon": -8.816806,
   "morada": "R. Dr. João Soares, Fração APorto Moniz"
- },
- "66596": {
-  "nome": "REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva)",
-  "aviso": "REPSOL (R. Mc)",
-  "precos": {
-   "Gasóleo simples": [
-    "2,114 €/litro",
-    "10-12-2026 00:00"
-   ],
-   "Gasóleo especial": [
-    "2,184 €/litro",
-    "10-12-2026 00:00"
-   ],
-   "Gasolina simples 95": [
-    "1,934 €/litro",
-    "10-12-2026 00:00"
-   ],
-   "Gasolina especial 95": [
-    "1,984 €/litro",
-    "10-12-2026 00:00"
-   ]
-  },
-  "lat": 39.73495,
-  "lon": -8.93242,
-  "morada": "EN 242 Km 13,7"
  },
  "66582": {
   "nome": "REPSOL E.S. MAR. GRANDE - ROTUNDA (Marinha Grande)",
@@ -293,6 +268,31 @@
   "lat": 39.74714,
   "lon": -8.93429,
   "morada": "Praceta do Vidreiro nº 12"
+ },
+ "66596": {
+  "nome": "REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva)",
+  "aviso": "REPSOL (R. Mc)",
+  "precos": {
+   "Gasóleo simples": [
+    "2,114 €/litro",
+    "10-12-2026 00:00"
+   ],
+   "Gasóleo especial": [
+    "2,184 €/litro",
+    "10-12-2026 00:00"
+   ],
+   "Gasolina simples 95": [
+    "1,934 €/litro",
+    "10-12-2026 00:00"
+   ],
+   "Gasolina especial 95": [
+    "1,984 €/litro",
+    "10-12-2026 00:00"
+   ]
+  },
+  "lat": 39.73495,
+  "lon": -8.93242,
+  "morada": "EN 242 Km 13,7"
  },
  "65416": {
   "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",
@@ -354,19 +354,19 @@
   "precos": {
    "Gasóleo simples": [
     "2,104 €/litro",
-    "10-12-2026 00:00"
+    "11-12-2026 00:00"
    ],
    "Gasóleo especial": [
     "2,244 €/litro",
-    "10-12-2026 00:00"
+    "11-12-2026 00:00"
    ],
    "Gasolina simples 95": [
     "1,954 €/litro",
-    "10-12-2026 00:00"
+    "11-12-2026 00:00"
    ],
    "Gasolina especial 98": [
     "2,184 €/litro",
-    "10-12-2026 00:00"
+    "11-12-2026 00:00"
    ]
   },
   "lat": 39.745975,
@@ -379,19 +379,19 @@
   "precos": {
    "Gasóleo simples": [
     "2,104 €/litro",
-    "10-12-2026 00:00"
+    "11-12-2026 00:00"
    ],
    "Gasóleo especial": [
     "2,244 €/litro",
-    "10-12-2026 00:00"
+    "11-12-2026 00:00"
    ],
    "Gasolina simples 95": [
     "1,954 €/litro",
-    "10-12-2026 00:00"
+    "11-12-2026 00:00"
    ],
    "Gasolina especial 98": [
     "2,184 €/litro",
-    "10-12-2026 00:00"
+    "11-12-2026 00:00"
    ]
   },
   "lat": 39.74759,
@@ -1184,6 +1184,6 @@
    }
   },
   "pagina_versao": "70f070d5",
-  "ultimo_grafico": "2026-12-10"
+  "ultimo_grafico": "2026-12-11"
  }
 }
