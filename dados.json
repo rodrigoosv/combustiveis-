@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11 03:31",
+ "atualizado": "2026-12-11 20:56",
  "grupos": {
   "Gasóleo simples": {
    "mais_barato": {
@@ -168,21 +168,21 @@
   },
   "Gasolina 95 simples": {
    "mais_barato": {
-    "posto": "TRANSOGÁS",
-    "preco": 1.621,
-    "preco_texto": "1,621"
+    "posto": "PLENERGY",
+    "preco": 1.639,
+    "preco_texto": "1,639"
    },
-   "media": 1.873,
+   "media": 1.874,
    "postos": [
-    {
-     "posto": "TRANSOGÁS",
-     "preco": 1.621,
-     "preco_texto": "1,621"
-    },
     {
      "posto": "PLENERGY",
      "preco": 1.639,
      "preco_texto": "1,639"
+    },
+    {
+     "posto": "TRANSOGÁS",
+     "preco": 1.651,
+     "preco_texto": "1,651"
     },
     {
      "posto": "INTERMARCHÉ",

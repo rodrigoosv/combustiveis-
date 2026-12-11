@@ -5,19 +5,19 @@
   "precos": {
    "GPL Auto": [
     "0,930 €/litro",
-    "07-12-2026 10:20"
+    "11-12-2026 19:30"
    ],
    "Gasóleo simples": [
     "1,791 €/litro",
-    "07-12-2026 10:20"
+    "11-12-2026 19:30"
    ],
    "Gasóleo especial": [
     "1,831 €/litro",
-    "07-12-2026 10:20"
+    "11-12-2026 19:30"
    ],
    "Gasolina simples 95": [
-    "1,621 €/litro",
-    "07-12-2026 10:20"
+    "1,651 €/litro",
+    "11-12-2026 19:30"
    ]
   },
   "lat": 39.750379,
@@ -425,7 +425,7 @@
  },
  "_meta": {
   "falhas": {},
-  "ultimo_resumo": "2026-12-10",
+  "ultimo_resumo": "2026-12-11",
   "isp_vistos": [
    "atualizacao isp | preco dos combustiveis na proxima semana (5 a 11 de outubro)",
    "preco dos combustiveis na proxima semana (12 a 18 de outubro)",
@@ -446,7 +446,8 @@
    "preco dos combustiveis na proxima semana (30 de novembro a 6 de dezembro)",
    "atualizacao isp | preco dos combustiveis na proxima semana (30 de novembro a 6 de dezembro)",
    "preco dos combustiveis na proxima semana (7 a 13 de dezembro)",
-   "atualizacao isp | preco dos combustiveis na proxima semana (7 a 13 de dezembro)"
+   "atualizacao isp | preco dos combustiveis na proxima semana (7 a 13 de dezembro)",
+   "preco dos combustiveis na proxima semana (14 a 20 de dezembro)"
   ],
   "extremos_desde": "2026-10-09",
   "extremos": {
