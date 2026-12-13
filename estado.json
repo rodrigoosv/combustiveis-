@@ -425,7 +425,7 @@
  },
  "_meta": {
   "falhas": {},
-  "ultimo_resumo": "2026-12-12",
+  "ultimo_resumo": "2026-12-13",
   "isp_vistos": [
    "atualizacao isp | preco dos combustiveis na proxima semana (5 a 11 de outubro)",
    "preco dos combustiveis na proxima semana (12 a 18 de outubro)",
@@ -447,7 +447,8 @@
    "atualizacao isp | preco dos combustiveis na proxima semana (30 de novembro a 6 de dezembro)",
    "preco dos combustiveis na proxima semana (7 a 13 de dezembro)",
    "atualizacao isp | preco dos combustiveis na proxima semana (7 a 13 de dezembro)",
-   "preco dos combustiveis na proxima semana (14 a 20 de dezembro)"
+   "preco dos combustiveis na proxima semana (14 a 20 de dezembro)",
+   "atualizacao isp | preco dos combustiveis na proxima semana (14 a 20 de dezembro)"
   ],
   "extremos_desde": "2026-10-09",
   "extremos": {
@@ -1184,7 +1185,6 @@
     }
    }
   },
-  "pagina_versao": "70f070d5",
-  "ultimo_grafico": "2026-12-13"
+  "pagina_versao": "70f070d5"
  }
 }
