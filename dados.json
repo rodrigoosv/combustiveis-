@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13 02:57",
+ "atualizado": "2026-12-14 07:57",
  "grupos": {
   "Gasóleo simples": {
    "mais_barato": {
@@ -7,7 +7,7 @@
     "preco": 1.791,
     "preco_texto": "1,791"
    },
-   "media": 2.012,
+   "media": 1.992,
    "postos": [
     {
      "posto": "TRANSOGÁS",
@@ -20,14 +20,14 @@
      "preco_texto": "1,795"
     },
     {
+     "posto": "OZ Energia",
+     "preco": 1.874,
+     "preco_texto": "1,874"
+    },
+    {
      "posto": "INTERMARCHÉ",
      "preco": 1.929,
      "preco_texto": "1,929"
-    },
-    {
-     "posto": "OZ Energia",
-     "preco": 1.949,
-     "preco_texto": "1,949"
     },
     {
      "posto": "PINGO DOCE",
@@ -38,6 +38,21 @@
      "posto": "INPAR ENERGY",
      "preco": 2.009,
      "preco_texto": "2,009"
+    },
+    {
+     "posto": "BP (Embra)",
+     "preco": 2.034,
+     "preco_texto": "2,034"
+    },
+    {
+     "posto": "BP (Marinha Grande)",
+     "preco": 2.034,
+     "preco_texto": "2,034"
+    },
+    {
+     "posto": "REPSOL (Albergaria)",
+     "preco": 2.039,
+     "preco_texto": "2,039"
     },
     {
      "posto": "ALVES BANDEIRA",
@@ -53,21 +68,6 @@
      "posto": "GALP (Marinha Grande)",
      "preco": 2.064,
      "preco_texto": "2,064"
-    },
-    {
-     "posto": "BP (Embra)",
-     "preco": 2.104,
-     "preco_texto": "2,104"
-    },
-    {
-     "posto": "BP (Marinha Grande)",
-     "preco": 2.104,
-     "preco_texto": "2,104"
-    },
-    {
-     "posto": "REPSOL (Albergaria)",
-     "preco": 2.114,
-     "preco_texto": "2,114"
     },
     {
      "posto": "REPSOL (R. Mc)",
@@ -87,7 +87,7 @@
     "preco": 1.831,
     "preco_texto": "1,831"
    },
-   "media": 2.076,
+   "media": 2.053,
    "postos": [
     {
      "posto": "TRANSOGÁS",
@@ -100,7 +100,17 @@
      "preco_texto": "1,835"
     },
     {
+     "posto": "OZ Energia",
+     "preco": 1.914,
+     "preco_texto": "1,914"
+    },
+    {
      "posto": "INTERMARCHÉ",
+     "preco": 1.969,
+     "preco_texto": "1,969"
+    },
+    {
+     "posto": "PRIO (Marinha Grande)",
      "preco": 1.969,
      "preco_texto": "1,969"
     },
@@ -115,14 +125,9 @@
      "preco_texto": "1,989"
     },
     {
-     "posto": "OZ Energia",
-     "preco": 1.989,
-     "preco_texto": "1,989"
-    },
-    {
-     "posto": "PRIO (Marinha Grande)",
-     "preco": 2.029,
-     "preco_texto": "2,029"
+     "posto": "REPSOL (Albergaria)",
+     "preco": 2.109,
+     "preco_texto": "2,109"
     },
     {
      "posto": "GALP (Embra)",
@@ -135,9 +140,14 @@
      "preco_texto": "2,114"
     },
     {
-     "posto": "REPSOL (Albergaria)",
-     "preco": 2.184,
-     "preco_texto": "2,184"
+     "posto": "BP (Embra)",
+     "preco": 2.174,
+     "preco_texto": "2,174"
+    },
+    {
+     "posto": "BP (Marinha Grande)",
+     "preco": 2.174,
+     "preco_texto": "2,174"
     },
     {
      "posto": "REPSOL (R. Mc)",
@@ -148,16 +158,6 @@
      "posto": "REPSOL (R. Videiro)",
      "preco": 2.184,
      "preco_texto": "2,184"
-    },
-    {
-     "posto": "BP (Embra)",
-     "preco": 2.244,
-     "preco_texto": "2,244"
-    },
-    {
-     "posto": "BP (Marinha Grande)",
-     "preco": 2.244,
-     "preco_texto": "2,244"
     },
     {
      "posto": "PINGO DOCE",
@@ -172,7 +172,7 @@
     "preco": 1.639,
     "preco_texto": "1,639"
    },
-   "media": 1.866,
+   "media": 1.861,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -191,8 +191,8 @@
     },
     {
      "posto": "OZ Energia",
-     "preco": 1.809,
-     "preco_texto": "1,809"
+     "preco": 1.794,
+     "preco_texto": "1,794"
     },
     {
      "posto": "PINGO DOCE",
@@ -225,6 +225,16 @@
      "preco_texto": "1,919"
     },
     {
+     "posto": "PRIO (Marinha Grande)",
+     "preco": 1.919,
+     "preco_texto": "1,919"
+    },
+    {
+     "posto": "REPSOL (Albergaria)",
+     "preco": 1.929,
+     "preco_texto": "1,929"
+    },
+    {
      "posto": "REPSOL (R. Mc)",
      "preco": 1.934,
      "preco_texto": "1,934"
@@ -235,24 +245,14 @@
      "preco_texto": "1,934"
     },
     {
-     "posto": "PRIO (Marinha Grande)",
+     "posto": "BP (Embra)",
      "preco": 1.939,
      "preco_texto": "1,939"
     },
     {
-     "posto": "REPSOL (Albergaria)",
-     "preco": 1.944,
-     "preco_texto": "1,944"
-    },
-    {
-     "posto": "BP (Embra)",
-     "preco": 1.954,
-     "preco_texto": "1,954"
-    },
-    {
      "posto": "BP (Marinha Grande)",
-     "preco": 1.954,
-     "preco_texto": "1,954"
+     "preco": 1.939,
+     "preco_texto": "1,939"
     }
    ]
   },
@@ -262,7 +262,7 @@
     "preco": 1.679,
     "preco_texto": "1,679"
    },
-   "media": 1.911,
+   "media": 1.907,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -276,8 +276,8 @@
     },
     {
      "posto": "PRIO (Marinha Grande)",
-     "preco": 1.889,
-     "preco_texto": "1,889"
+     "preco": 1.869,
+     "preco_texto": "1,869"
     },
     {
      "posto": "GALP (Embra)",
@@ -290,6 +290,11 @@
      "preco_texto": "1,964"
     },
     {
+     "posto": "REPSOL (Albergaria)",
+     "preco": 1.979,
+     "preco_texto": "1,979"
+    },
+    {
      "posto": "REPSOL (R. Mc)",
      "preco": 1.984,
      "preco_texto": "1,984"
@@ -298,11 +303,6 @@
      "posto": "REPSOL (R. Videiro)",
      "preco": 1.984,
      "preco_texto": "1,984"
-    },
-    {
-     "posto": "REPSOL (Albergaria)",
-     "preco": 1.994,
-     "preco_texto": "1,994"
     }
    ]
   },
@@ -312,7 +312,7 @@
     "preco": 1.959,
     "preco_texto": "1,959"
    },
-   "media": 2.108,
+   "media": 2.102,
    "postos": [
     {
      "posto": "INPAR ENERGY",
@@ -326,8 +326,8 @@
     },
     {
      "posto": "OZ Energia",
-     "preco": 2.049,
-     "preco_texto": "2,049"
+     "preco": 2.034,
+     "preco_texto": "2,034"
     },
     {
      "posto": "ALVES BANDEIRA",
@@ -340,24 +340,24 @@
      "preco_texto": "2,144"
     },
     {
+     "posto": "REPSOL (Albergaria)",
+     "preco": 2.149,
+     "preco_texto": "2,149"
+    },
+    {
      "posto": "REPSOL (R. Videiro)",
      "preco": 2.154,
      "preco_texto": "2,154"
     },
     {
-     "posto": "REPSOL (Albergaria)",
-     "preco": 2.164,
-     "preco_texto": "2,164"
-    },
-    {
      "posto": "BP (Embra)",
-     "preco": 2.184,
-     "preco_texto": "2,184"
+     "preco": 2.169,
+     "preco_texto": "2,169"
     },
     {
      "posto": "BP (Marinha Grande)",
-     "preco": 2.184,
-     "preco_texto": "2,184"
+     "preco": 2.169,
+     "preco_texto": "2,169"
     },
     {
      "posto": "PINGO DOCE",
