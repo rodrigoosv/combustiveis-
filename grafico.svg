@@ -1,632 +1,651 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 736" width="940" height="736" font-family="Segoe UI, Arial, sans-serif">
 <rect width="940" height="736" fill="#ffffff"/>
 <text x="64" y="30" font-size="20" font-weight="bold" fill="#222">Preço dos combustíveis</text>
-<text x="64" y="48" font-size="12" fill="#666">Atualizado em 14/12/2026 07:57</text>
+<text x="64" y="48" font-size="12" fill="#666">Atualizado em 15/12/2026 05:12</text>
 <text x="64" y="80" font-size="16" font-weight="bold" fill="#222">Gasóleo simples (€/litro)</text>
-<text x="64" y="98" font-size="12" fill="#666">Mais baixo: 1,791 € (TRANSOGÁS, 07/12) · Mais alto: 2,339 € (BP (Embra), 02/11)</text>
+<text x="64" y="98" font-size="12" fill="#666">Mais baixo: 1,719 € (PLENERGY, 15/12) · Mais alto: 2,339 € (BP (Embra), 02/11)</text>
 <line x1="64" y1="352.0" x2="680" y2="352.0" stroke="#e5e5e5"/>
-<text x="56" y="356.0" font-size="11" fill="#666" text-anchor="end">1,725</text>
+<text x="56" y="356.0" font-size="11" fill="#666" text-anchor="end">1,645</text>
 <line x1="64" y1="293.5" x2="680" y2="293.5" stroke="#e5e5e5"/>
-<text x="56" y="297.5" font-size="11" fill="#666" text-anchor="end">1,895</text>
+<text x="56" y="297.5" font-size="11" fill="#666" text-anchor="end">1,837</text>
 <line x1="64" y1="235.0" x2="680" y2="235.0" stroke="#e5e5e5"/>
-<text x="56" y="239.0" font-size="11" fill="#666" text-anchor="end">2,065</text>
+<text x="56" y="239.0" font-size="11" fill="#666" text-anchor="end">2,029</text>
 <line x1="64" y1="176.5" x2="680" y2="176.5" stroke="#e5e5e5"/>
-<text x="56" y="180.5" font-size="11" fill="#666" text-anchor="end">2,235</text>
+<text x="56" y="180.5" font-size="11" fill="#666" text-anchor="end">2,221</text>
 <line x1="64" y1="118.0" x2="680" y2="118.0" stroke="#e5e5e5"/>
-<text x="56" y="122.0" font-size="11" fill="#666" text-anchor="end">2,405</text>
+<text x="56" y="122.0" font-size="11" fill="#666" text-anchor="end">2,413</text>
 <line x1="64.0" y1="118" x2="64.0" y2="352" stroke="#f0f0f0"/>
 <text x="64.0" y="370" font-size="11" fill="#666" text-anchor="middle">08/10</text>
 <line x1="218.0" y1="118" x2="218.0" y2="352" stroke="#f0f0f0"/>
-<text x="218.0" y="370" font-size="11" fill="#666" text-anchor="middle">24/10</text>
+<text x="218.0" y="370" font-size="11" fill="#666" text-anchor="middle">25/10</text>
 <line x1="372.0" y1="118" x2="372.0" y2="352" stroke="#f0f0f0"/>
-<text x="372.0" y="370" font-size="11" fill="#666" text-anchor="middle">10/11</text>
+<text x="372.0" y="370" font-size="11" fill="#666" text-anchor="middle">11/11</text>
 <line x1="526.0" y1="118" x2="526.0" y2="352" stroke="#f0f0f0"/>
-<text x="526.0" y="370" font-size="11" fill="#666" text-anchor="middle">27/11</text>
+<text x="526.0" y="370" font-size="11" fill="#666" text-anchor="middle">28/11</text>
 <line x1="680.0" y1="118" x2="680.0" y2="352" stroke="#f0f0f0"/>
-<text x="680.0" y="370" font-size="11" fill="#666" text-anchor="middle">14/12</text>
+<text x="680.0" y="370" font-size="11" fill="#666" text-anchor="middle">15/12</text>
 <rect x="64" y="118" width="616" height="234" fill="none" stroke="#bbb"/>
-<path d="M64.0,219.8 H64.0 V254.3 H316.8 V271.5 H335.4 V281.8 H528.7 V308.7 H621.5 V329.4 H680.0 V329.4" fill="none" stroke="#e6194b" stroke-width="2"/>
-<circle cx="64.0" cy="254.3" r="3" fill="#e6194b"/>
-<circle cx="316.8" cy="271.5" r="3" fill="#e6194b"/>
-<circle cx="335.4" cy="281.8" r="3" fill="#e6194b"/>
-<circle cx="528.7" cy="308.7" r="3" fill="#e6194b"/>
-<circle cx="621.5" cy="329.4" r="3" fill="#e6194b"/>
+<path d="M64.0,177.2 H64.0 V238.0 H114.3 V216.7 H121.8 V222.8 H130.1 V228.9 H176.0 V235.0 H184.5 V241.1 H195.4 V247.2 H202.5 V250.2 H230.9 V238.0 H239.5 V232.0 H303.6 V225.9 H375.7 V235.0 H383.6 V244.1 H441.9 V250.2 H447.7 V256.3 H459.7 V262.4 H513.2 V274.6 H519.2 V283.7 H552.1 V294.0 H558.6 V306.2 H680.0 V329.4 H680.0 V329.4" fill="none" stroke="#e6194b" stroke-width="2"/>
+<circle cx="64.0" cy="238.0" r="3" fill="#e6194b"/>
+<circle cx="114.3" cy="216.7" r="3" fill="#e6194b"/>
+<circle cx="121.8" cy="222.8" r="3" fill="#e6194b"/>
+<circle cx="130.1" cy="228.9" r="3" fill="#e6194b"/>
+<circle cx="176.0" cy="235.0" r="3" fill="#e6194b"/>
+<circle cx="184.5" cy="241.1" r="3" fill="#e6194b"/>
+<circle cx="195.4" cy="247.2" r="3" fill="#e6194b"/>
+<circle cx="202.5" cy="250.2" r="3" fill="#e6194b"/>
+<circle cx="230.9" cy="238.0" r="3" fill="#e6194b"/>
+<circle cx="239.5" cy="232.0" r="3" fill="#e6194b"/>
+<circle cx="303.6" cy="225.9" r="3" fill="#e6194b"/>
+<circle cx="375.7" cy="235.0" r="3" fill="#e6194b"/>
+<circle cx="383.6" cy="244.1" r="3" fill="#e6194b"/>
+<circle cx="441.9" cy="250.2" r="3" fill="#e6194b"/>
+<circle cx="447.7" cy="256.3" r="3" fill="#e6194b"/>
+<circle cx="459.7" cy="262.4" r="3" fill="#e6194b"/>
+<circle cx="513.2" cy="274.6" r="3" fill="#e6194b"/>
+<circle cx="519.2" cy="283.7" r="3" fill="#e6194b"/>
+<circle cx="552.1" cy="294.0" r="3" fill="#e6194b"/>
+<circle cx="558.6" cy="306.2" r="3" fill="#e6194b"/>
+<circle cx="680.0" cy="329.4" r="3" fill="#e6194b"/>
 <circle cx="680.0" cy="329.4" r="4" fill="#e6194b" stroke="#fff"/>
 <line x1="696" y1="126" x2="716" y2="126" stroke="#e6194b" stroke-width="3"/>
-<text x="722" y="130" font-size="12" fill="#222">TRANSOGÁS</text>
-<text x="932" y="130" font-size="12" fill="#222" text-anchor="end">1,791</text>
-<path d="M64.0,182.0 H64.0 V250.8 H114.9 V226.7 H122.5 V233.6 H130.9 V240.5 H177.4 V247.4 H186.0 V254.3 H197.2 V261.2 H204.3 V264.6 H233.1 V250.8 H241.8 V244.0 H306.8 V237.1 H379.8 V247.4 H387.8 V257.7 H446.9 V264.6 H452.8 V271.5 H464.9 V278.4 H519.2 V292.2 H525.2 V302.5 H558.6 V314.2 H565.1 V328.0 H680.0 V328.0" fill="none" stroke="#3cb44b" stroke-width="2"/>
-<circle cx="64.0" cy="250.8" r="3" fill="#3cb44b"/>
-<circle cx="114.9" cy="226.7" r="3" fill="#3cb44b"/>
-<circle cx="122.5" cy="233.6" r="3" fill="#3cb44b"/>
-<circle cx="130.9" cy="240.5" r="3" fill="#3cb44b"/>
-<circle cx="177.4" cy="247.4" r="3" fill="#3cb44b"/>
-<circle cx="186.0" cy="254.3" r="3" fill="#3cb44b"/>
-<circle cx="197.2" cy="261.2" r="3" fill="#3cb44b"/>
-<circle cx="204.3" cy="264.6" r="3" fill="#3cb44b"/>
-<circle cx="233.1" cy="250.8" r="3" fill="#3cb44b"/>
-<circle cx="241.8" cy="244.0" r="3" fill="#3cb44b"/>
-<circle cx="306.8" cy="237.1" r="3" fill="#3cb44b"/>
-<circle cx="379.8" cy="247.4" r="3" fill="#3cb44b"/>
-<circle cx="387.8" cy="257.7" r="3" fill="#3cb44b"/>
-<circle cx="446.9" cy="264.6" r="3" fill="#3cb44b"/>
-<circle cx="452.8" cy="271.5" r="3" fill="#3cb44b"/>
-<circle cx="464.9" cy="278.4" r="3" fill="#3cb44b"/>
-<circle cx="519.2" cy="292.2" r="3" fill="#3cb44b"/>
-<circle cx="525.2" cy="302.5" r="3" fill="#3cb44b"/>
-<circle cx="558.6" cy="314.2" r="3" fill="#3cb44b"/>
-<circle cx="565.1" cy="328.0" r="3" fill="#3cb44b"/>
-<circle cx="680.0" cy="328.0" r="4" fill="#3cb44b" stroke="#fff"/>
+<text x="722" y="130" font-size="12" fill="#222">PLENERGY</text>
+<text x="932" y="130" font-size="12" fill="#222" text-anchor="end">1,719</text>
+<path d="M64.0,210.7 H64.0 V241.1 H313.5 V256.3 H331.8 V265.4 H522.7 V289.2 H614.3 V307.4 H680.0 V307.4" fill="none" stroke="#3cb44b" stroke-width="2"/>
+<circle cx="64.0" cy="241.1" r="3" fill="#3cb44b"/>
+<circle cx="313.5" cy="256.3" r="3" fill="#3cb44b"/>
+<circle cx="331.8" cy="265.4" r="3" fill="#3cb44b"/>
+<circle cx="522.7" cy="289.2" r="3" fill="#3cb44b"/>
+<circle cx="614.3" cy="307.4" r="3" fill="#3cb44b"/>
+<circle cx="680.0" cy="307.4" r="4" fill="#3cb44b" stroke="#fff"/>
 <line x1="696" y1="145" x2="716" y2="145" stroke="#3cb44b" stroke-width="3"/>
-<text x="722" y="149" font-size="12" fill="#222">PLENERGY</text>
-<text x="932" y="149" font-size="12" fill="#222" text-anchor="end">1,795</text>
-<path d="M64.0,197.5 H99.8 V200.9 H163.5 V188.9 H228.1 V187.1 H261.3 V194.0 H294.2 V188.9 H358.5 V218.1 H421.2 V226.7 H446.9 V238.8 H497.7 V254.3 H612.9 V274.9 H680.0 V300.8 H680.0 V300.8" fill="none" stroke="#4363d8" stroke-width="2"/>
-<circle cx="99.8" cy="200.9" r="3" fill="#4363d8"/>
-<circle cx="163.5" cy="188.9" r="3" fill="#4363d8"/>
-<circle cx="228.1" cy="187.1" r="3" fill="#4363d8"/>
-<circle cx="261.3" cy="194.0" r="3" fill="#4363d8"/>
-<circle cx="294.2" cy="188.9" r="3" fill="#4363d8"/>
-<circle cx="358.5" cy="218.1" r="3" fill="#4363d8"/>
-<circle cx="421.2" cy="226.7" r="3" fill="#4363d8"/>
-<circle cx="446.9" cy="238.8" r="3" fill="#4363d8"/>
-<circle cx="497.7" cy="254.3" r="3" fill="#4363d8"/>
-<circle cx="612.9" cy="274.9" r="3" fill="#4363d8"/>
-<circle cx="680.0" cy="300.8" r="3" fill="#4363d8"/>
-<circle cx="680.0" cy="300.8" r="4" fill="#4363d8" stroke="#fff"/>
+<text x="722" y="149" font-size="12" fill="#222">TRANSOGÁS</text>
+<text x="932" y="149" font-size="12" fill="#222" text-anchor="end">1,791</text>
+<path d="M64.0,213.7 H108.5 V216.7 H170.5 V204.6 H234.7 V201.5 H297.7 V195.4 H361.8 V222.8 H423.9 V235.0 H488.3 V247.2 H576.3 V265.4 H680.0 V283.7 H680.0 V283.7" fill="none" stroke="#4363d8" stroke-width="2"/>
+<circle cx="108.5" cy="216.7" r="3" fill="#4363d8"/>
+<circle cx="170.5" cy="204.6" r="3" fill="#4363d8"/>
+<circle cx="234.7" cy="201.5" r="3" fill="#4363d8"/>
+<circle cx="297.7" cy="195.4" r="3" fill="#4363d8"/>
+<circle cx="361.8" cy="222.8" r="3" fill="#4363d8"/>
+<circle cx="423.9" cy="235.0" r="3" fill="#4363d8"/>
+<circle cx="488.3" cy="247.2" r="3" fill="#4363d8"/>
+<circle cx="576.3" cy="265.4" r="3" fill="#4363d8"/>
+<circle cx="680.0" cy="283.7" r="3" fill="#4363d8"/>
+<circle cx="680.0" cy="283.7" r="4" fill="#4363d8" stroke="#fff"/>
 <line x1="696" y1="164" x2="716" y2="164" stroke="#4363d8" stroke-width="3"/>
-<text x="722" y="168" font-size="12" fill="#222">OZ Energia</text>
-<text x="932" y="168" font-size="12" fill="#222" text-anchor="end">1,874</text>
-<path d="M64.0,223.3 H109.1 V226.7 H171.9 V213.0 H237.0 V209.5 H300.8 V202.6 H365.8 V233.6 H428.6 V247.4 H493.9 V261.2 H583.0 V281.8 H680.0 V281.8" fill="none" stroke="#f58231" stroke-width="2"/>
-<circle cx="109.1" cy="226.7" r="3" fill="#f58231"/>
-<circle cx="171.9" cy="213.0" r="3" fill="#f58231"/>
-<circle cx="237.0" cy="209.5" r="3" fill="#f58231"/>
-<circle cx="300.8" cy="202.6" r="3" fill="#f58231"/>
-<circle cx="365.8" cy="233.6" r="3" fill="#f58231"/>
-<circle cx="428.6" cy="247.4" r="3" fill="#f58231"/>
-<circle cx="493.9" cy="261.2" r="3" fill="#f58231"/>
-<circle cx="583.0" cy="281.8" r="3" fill="#f58231"/>
-<circle cx="680.0" cy="281.8" r="4" fill="#f58231" stroke="#fff"/>
+<text x="722" y="168" font-size="12" fill="#222">INTERMARCHÉ</text>
+<text x="932" y="168" font-size="12" fill="#222" text-anchor="end">1,869</text>
+<path d="M64.0,190.9 H99.4 V193.9 H162.2 V183.3 H225.9 V181.7 H258.7 V187.8 H291.2 V183.3 H354.7 V209.1 H416.6 V216.7 H441.9 V227.4 H492.1 V241.1 H605.7 V259.3 H672.0 V282.2 H680.0 V282.2" fill="none" stroke="#f58231" stroke-width="2"/>
+<circle cx="99.4" cy="193.9" r="3" fill="#f58231"/>
+<circle cx="162.2" cy="183.3" r="3" fill="#f58231"/>
+<circle cx="225.9" cy="181.7" r="3" fill="#f58231"/>
+<circle cx="258.7" cy="187.8" r="3" fill="#f58231"/>
+<circle cx="291.2" cy="183.3" r="3" fill="#f58231"/>
+<circle cx="354.7" cy="209.1" r="3" fill="#f58231"/>
+<circle cx="416.6" cy="216.7" r="3" fill="#f58231"/>
+<circle cx="441.9" cy="227.4" r="3" fill="#f58231"/>
+<circle cx="492.1" cy="241.1" r="3" fill="#f58231"/>
+<circle cx="605.7" cy="259.3" r="3" fill="#f58231"/>
+<circle cx="672.0" cy="282.2" r="3" fill="#f58231"/>
+<circle cx="680.0" cy="282.2" r="4" fill="#f58231" stroke="#fff"/>
 <line x1="696" y1="183" x2="716" y2="183" stroke="#f58231" stroke-width="3"/>
-<text x="722" y="187" font-size="12" fill="#222">INTERMARCHÉ</text>
-<text x="932" y="187" font-size="12" fill="#222" text-anchor="end">1,929</text>
-<path d="M64.0,225.7 H114.9 V225.4 H173.1 V216.4 H278.3 V211.9 H283.1 V210.2 H303.6 V207.1 H365.8 V231.9 H431.1 V245.0 H493.9 V257.4 H573.1 V268.4 H629.8 V270.1 H680.0 V270.1" fill="none" stroke="#911eb4" stroke-width="2"/>
-<circle cx="114.9" cy="225.4" r="3" fill="#911eb4"/>
-<circle cx="173.1" cy="216.4" r="3" fill="#911eb4"/>
-<circle cx="278.3" cy="211.9" r="3" fill="#911eb4"/>
-<circle cx="283.1" cy="210.2" r="3" fill="#911eb4"/>
-<circle cx="303.6" cy="207.1" r="3" fill="#911eb4"/>
-<circle cx="365.8" cy="231.9" r="3" fill="#911eb4"/>
-<circle cx="431.1" cy="245.0" r="3" fill="#911eb4"/>
-<circle cx="493.9" cy="257.4" r="3" fill="#911eb4"/>
-<circle cx="573.1" cy="268.4" r="3" fill="#911eb4"/>
-<circle cx="629.8" cy="270.1" r="3" fill="#911eb4"/>
-<circle cx="680.0" cy="270.1" r="4" fill="#911eb4" stroke="#fff"/>
+<text x="722" y="187" font-size="12" fill="#222">OZ Energia</text>
+<text x="932" y="187" font-size="12" fill="#222" text-anchor="end">1,874</text>
+<path d="M64.0,215.8 H114.3 V215.5 H171.7 V207.6 H275.5 V203.6 H280.3 V202.1 H300.5 V199.4 H361.8 V221.3 H426.3 V232.9 H488.3 V243.8 H566.5 V253.6 H622.4 V255.1 H680.0 V272.7 H680.0 V272.7" fill="none" stroke="#911eb4" stroke-width="2"/>
+<circle cx="114.3" cy="215.5" r="3" fill="#911eb4"/>
+<circle cx="171.7" cy="207.6" r="3" fill="#911eb4"/>
+<circle cx="275.5" cy="203.6" r="3" fill="#911eb4"/>
+<circle cx="280.3" cy="202.1" r="3" fill="#911eb4"/>
+<circle cx="300.5" cy="199.4" r="3" fill="#911eb4"/>
+<circle cx="361.8" cy="221.3" r="3" fill="#911eb4"/>
+<circle cx="426.3" cy="232.9" r="3" fill="#911eb4"/>
+<circle cx="488.3" cy="243.8" r="3" fill="#911eb4"/>
+<circle cx="566.5" cy="253.6" r="3" fill="#911eb4"/>
+<circle cx="622.4" cy="255.1" r="3" fill="#911eb4"/>
+<circle cx="680.0" cy="272.7" r="3" fill="#911eb4"/>
+<circle cx="680.0" cy="272.7" r="4" fill="#911eb4" stroke="#fff"/>
 <line x1="696" y1="202" x2="716" y2="202" stroke="#911eb4" stroke-width="3"/>
 <text x="722" y="206" font-size="12" fill="#222">PINGO DOCE</text>
-<text x="932" y="206" font-size="12" fill="#222" text-anchor="end">1,963</text>
-<path d="M278.3,199.2 H362.7 V226.7 H428.6 V233.6 H493.9 V244.0 H565.1 V254.3 H680.0 V254.3" fill="none" stroke="#008080" stroke-width="2"/>
-<circle cx="362.7" cy="226.7" r="3" fill="#008080"/>
-<circle cx="428.6" cy="233.6" r="3" fill="#008080"/>
-<circle cx="493.9" cy="244.0" r="3" fill="#008080"/>
-<circle cx="565.1" cy="254.3" r="3" fill="#008080"/>
-<circle cx="680.0" cy="254.3" r="4" fill="#008080" stroke="#fff"/>
+<text x="932" y="206" font-size="12" fill="#222" text-anchor="end">1,905</text>
+<path d="M275.5,192.4 H358.8 V216.7 H423.9 V222.8 H488.3 V232.0 H558.6 V241.1 H680.0 V259.3 H680.0 V259.3" fill="none" stroke="#008080" stroke-width="2"/>
+<circle cx="358.8" cy="216.7" r="3" fill="#008080"/>
+<circle cx="423.9" cy="222.8" r="3" fill="#008080"/>
+<circle cx="488.3" cy="232.0" r="3" fill="#008080"/>
+<circle cx="558.6" cy="241.1" r="3" fill="#008080"/>
+<circle cx="680.0" cy="259.3" r="3" fill="#008080"/>
+<circle cx="680.0" cy="259.3" r="4" fill="#008080" stroke="#fff"/>
 <line x1="696" y1="221" x2="716" y2="221" stroke="#008080" stroke-width="3"/>
 <text x="722" y="225" font-size="12" fill="#222">INPAR ENERGY</text>
-<text x="932" y="225" font-size="12" fill="#222" text-anchor="end">2,009</text>
-<path d="M64.0,163.0 H109.1 V161.3 H163.5 V151.0 H228.1 V145.8 H294.2 V140.6 H358.5 V173.4 H365.8 V171.6 H421.2 V188.9 H431.1 V187.1 H485.4 V202.6 H549.1 V225.0 H558.6 V221.6 H680.0 V245.7 H680.0 V245.7" fill="none" stroke="#9a6324" stroke-width="2"/>
-<circle cx="109.1" cy="161.3" r="3" fill="#9a6324"/>
-<circle cx="163.5" cy="151.0" r="3" fill="#9a6324"/>
-<circle cx="228.1" cy="145.8" r="3" fill="#9a6324"/>
-<circle cx="294.2" cy="140.6" r="3" fill="#9a6324"/>
-<circle cx="358.5" cy="173.4" r="3" fill="#9a6324"/>
-<circle cx="365.8" cy="171.6" r="3" fill="#9a6324"/>
-<circle cx="421.2" cy="188.9" r="3" fill="#9a6324"/>
-<circle cx="431.1" cy="187.1" r="3" fill="#9a6324"/>
-<circle cx="485.4" cy="202.6" r="3" fill="#9a6324"/>
-<circle cx="549.1" cy="225.0" r="3" fill="#9a6324"/>
-<circle cx="558.6" cy="221.6" r="3" fill="#9a6324"/>
-<circle cx="680.0" cy="245.7" r="3" fill="#9a6324"/>
-<circle cx="680.0" cy="245.7" r="4" fill="#9a6324" stroke="#fff"/>
+<text x="932" y="225" font-size="12" fill="#222" text-anchor="end">1,949</text>
+<path d="M64.0,175.6 H105.9 V174.7 H168.4 V165.6 H230.9 V161.0 H294.9 V156.5 H358.8 V182.6 H419.9 V196.0 H483.7 V209.1 H552.1 V225.3 H614.3 V225.9 H680.0 V246.6 H680.0 V246.6" fill="none" stroke="#9a6324" stroke-width="2"/>
+<circle cx="105.9" cy="174.7" r="3" fill="#9a6324"/>
+<circle cx="168.4" cy="165.6" r="3" fill="#9a6324"/>
+<circle cx="230.9" cy="161.0" r="3" fill="#9a6324"/>
+<circle cx="294.9" cy="156.5" r="3" fill="#9a6324"/>
+<circle cx="358.8" cy="182.6" r="3" fill="#9a6324"/>
+<circle cx="419.9" cy="196.0" r="3" fill="#9a6324"/>
+<circle cx="483.7" cy="209.1" r="3" fill="#9a6324"/>
+<circle cx="552.1" cy="225.3" r="3" fill="#9a6324"/>
+<circle cx="614.3" cy="225.9" r="3" fill="#9a6324"/>
+<circle cx="680.0" cy="246.6" r="3" fill="#9a6324"/>
+<circle cx="680.0" cy="246.6" r="4" fill="#9a6324" stroke="#fff"/>
 <line x1="696" y1="240" x2="716" y2="240" stroke="#9a6324" stroke-width="3"/>
-<text x="722" y="244" font-size="12" fill="#222">BP (Embra)</text>
-<text x="932" y="244" font-size="12" fill="#222" text-anchor="end">2,034</text>
-<path d="M64.0,163.0 H109.1 V161.3 H163.5 V151.0 H228.1 V145.8 H294.2 V140.6 H358.5 V173.4 H365.8 V171.6 H421.2 V188.9 H431.1 V187.1 H485.4 V202.6 H549.1 V225.0 H558.6 V221.6 H680.0 V245.7 H680.0 V245.7" fill="none" stroke="#800000" stroke-width="2"/>
-<circle cx="109.1" cy="161.3" r="3" fill="#800000"/>
-<circle cx="163.5" cy="151.0" r="3" fill="#800000"/>
-<circle cx="228.1" cy="145.8" r="3" fill="#800000"/>
-<circle cx="294.2" cy="140.6" r="3" fill="#800000"/>
-<circle cx="358.5" cy="173.4" r="3" fill="#800000"/>
-<circle cx="365.8" cy="171.6" r="3" fill="#800000"/>
-<circle cx="421.2" cy="188.9" r="3" fill="#800000"/>
-<circle cx="431.1" cy="187.1" r="3" fill="#800000"/>
-<circle cx="485.4" cy="202.6" r="3" fill="#800000"/>
-<circle cx="549.1" cy="225.0" r="3" fill="#800000"/>
-<circle cx="558.6" cy="221.6" r="3" fill="#800000"/>
-<circle cx="680.0" cy="245.7" r="3" fill="#800000"/>
-<circle cx="680.0" cy="245.7" r="4" fill="#800000" stroke="#fff"/>
+<text x="722" y="244" font-size="12" fill="#222">ALVES BANDEIRA</text>
+<text x="932" y="244" font-size="12" fill="#222" text-anchor="end">1,991</text>
+<path d="M64.0,162.9 H86.2 V175.0 H105.9 V162.0 H157.7 V174.1 H168.4 V152.8 H215.1 V165.0 H234.7 V148.3 H280.3 V160.4 H297.7 V143.7 H340.3 V155.9 H358.8 V169.9 H401.8 V182.3 H423.9 V183.3 H469.6 V195.4 H488.3 V196.3 H492.1 V195.4 H531.8 V207.6 H552.1 V211.6 H597.0 V223.7 H614.3 V212.2 H661.0 V224.3 H680.0 V232.9 H680.0 V232.9" fill="none" stroke="#800000" stroke-width="2"/>
+<circle cx="86.2" cy="175.0" r="3" fill="#800000"/>
+<circle cx="105.9" cy="162.0" r="3" fill="#800000"/>
+<circle cx="157.7" cy="174.1" r="3" fill="#800000"/>
+<circle cx="168.4" cy="152.8" r="3" fill="#800000"/>
+<circle cx="215.1" cy="165.0" r="3" fill="#800000"/>
+<circle cx="234.7" cy="148.3" r="3" fill="#800000"/>
+<circle cx="280.3" cy="160.4" r="3" fill="#800000"/>
+<circle cx="297.7" cy="143.7" r="3" fill="#800000"/>
+<circle cx="340.3" cy="155.9" r="3" fill="#800000"/>
+<circle cx="358.8" cy="169.9" r="3" fill="#800000"/>
+<circle cx="401.8" cy="182.3" r="3" fill="#800000"/>
+<circle cx="423.9" cy="183.3" r="3" fill="#800000"/>
+<circle cx="469.6" cy="195.4" r="3" fill="#800000"/>
+<circle cx="488.3" cy="196.3" r="3" fill="#800000"/>
+<circle cx="492.1" cy="195.4" r="3" fill="#800000"/>
+<circle cx="531.8" cy="207.6" r="3" fill="#800000"/>
+<circle cx="552.1" cy="211.6" r="3" fill="#800000"/>
+<circle cx="597.0" cy="223.7" r="3" fill="#800000"/>
+<circle cx="614.3" cy="212.2" r="3" fill="#800000"/>
+<circle cx="661.0" cy="224.3" r="3" fill="#800000"/>
+<circle cx="680.0" cy="232.9" r="3" fill="#800000"/>
+<circle cx="680.0" cy="232.9" r="4" fill="#800000" stroke="#fff"/>
 <line x1="696" y1="259" x2="716" y2="259" stroke="#800000" stroke-width="3"/>
-<text x="722" y="263" font-size="12" fill="#222">BP (Marinha Grande)</text>
-<text x="932" y="263" font-size="12" fill="#222" text-anchor="end">2,034</text>
-<path d="M64.0,185.4 H72.9 V164.8 H118.1 V185.4 H136.8 V164.8 H163.5 V152.7 H182.1 V173.4 H200.3 V152.7 H228.1 V147.5 H246.8 V168.2 H300.8 V140.6 H310.7 V161.3 H329.4 V140.6 H358.5 V168.2 H376.8 V188.9 H392.9 V168.2 H428.6 V188.9 H431.1 V185.4 H440.2 V206.1 H483.5 V185.4 H485.4 V197.5 H511.8 V199.2 H521.9 V202.6 H549.1 V221.6 H583.0 V225.0 H589.0 V223.3 H612.9 V225.0 H639.2 V221.6 H662.9 V218.1 H680.0 V244.0 H680.0 V244.0" fill="none" stroke="#808000" stroke-width="2"/>
-<circle cx="72.9" cy="164.8" r="3" fill="#808000"/>
-<circle cx="118.1" cy="185.4" r="3" fill="#808000"/>
-<circle cx="136.8" cy="164.8" r="3" fill="#808000"/>
-<circle cx="163.5" cy="152.7" r="3" fill="#808000"/>
-<circle cx="182.1" cy="173.4" r="3" fill="#808000"/>
-<circle cx="200.3" cy="152.7" r="3" fill="#808000"/>
-<circle cx="228.1" cy="147.5" r="3" fill="#808000"/>
-<circle cx="246.8" cy="168.2" r="3" fill="#808000"/>
-<circle cx="300.8" cy="140.6" r="3" fill="#808000"/>
-<circle cx="310.7" cy="161.3" r="3" fill="#808000"/>
-<circle cx="329.4" cy="140.6" r="3" fill="#808000"/>
-<circle cx="358.5" cy="168.2" r="3" fill="#808000"/>
-<circle cx="376.8" cy="188.9" r="3" fill="#808000"/>
-<circle cx="392.9" cy="168.2" r="3" fill="#808000"/>
-<circle cx="428.6" cy="188.9" r="3" fill="#808000"/>
-<circle cx="431.1" cy="185.4" r="3" fill="#808000"/>
-<circle cx="440.2" cy="206.1" r="3" fill="#808000"/>
-<circle cx="483.5" cy="185.4" r="3" fill="#808000"/>
-<circle cx="485.4" cy="197.5" r="3" fill="#808000"/>
-<circle cx="511.8" cy="199.2" r="3" fill="#808000"/>
-<circle cx="521.9" cy="202.6" r="3" fill="#808000"/>
-<circle cx="549.1" cy="221.6" r="3" fill="#808000"/>
-<circle cx="583.0" cy="225.0" r="3" fill="#808000"/>
-<circle cx="589.0" cy="223.3" r="3" fill="#808000"/>
-<circle cx="612.9" cy="225.0" r="3" fill="#808000"/>
-<circle cx="639.2" cy="221.6" r="3" fill="#808000"/>
-<circle cx="662.9" cy="218.1" r="3" fill="#808000"/>
-<circle cx="680.0" cy="244.0" r="3" fill="#808000"/>
-<circle cx="680.0" cy="244.0" r="4" fill="#808000" stroke="#fff"/>
+<text x="722" y="263" font-size="12" fill="#222">GALP (Embra)</text>
+<text x="932" y="263" font-size="12" fill="#222" text-anchor="end">2,036</text>
+<path d="M64.0,162.9 H86.2 V175.0 H105.9 V162.0 H157.7 V174.1 H168.4 V152.8 H215.1 V189.3 H234.7 V148.3 H280.3 V160.4 H297.7 V143.7 H340.3 V155.9 H358.8 V169.9 H401.8 V182.0 H423.9 V183.3 H469.6 V195.4 H488.3 V196.3 H492.1 V195.4 H531.8 V207.6 H552.1 V211.6 H597.0 V223.7 H614.3 V212.2 H661.0 V224.3 H680.0 V232.9 H680.0 V232.9" fill="none" stroke="#808000" stroke-width="2"/>
+<circle cx="86.2" cy="175.0" r="3" fill="#808000"/>
+<circle cx="105.9" cy="162.0" r="3" fill="#808000"/>
+<circle cx="157.7" cy="174.1" r="3" fill="#808000"/>
+<circle cx="168.4" cy="152.8" r="3" fill="#808000"/>
+<circle cx="215.1" cy="189.3" r="3" fill="#808000"/>
+<circle cx="234.7" cy="148.3" r="3" fill="#808000"/>
+<circle cx="280.3" cy="160.4" r="3" fill="#808000"/>
+<circle cx="297.7" cy="143.7" r="3" fill="#808000"/>
+<circle cx="340.3" cy="155.9" r="3" fill="#808000"/>
+<circle cx="358.8" cy="169.9" r="3" fill="#808000"/>
+<circle cx="401.8" cy="182.0" r="3" fill="#808000"/>
+<circle cx="423.9" cy="183.3" r="3" fill="#808000"/>
+<circle cx="469.6" cy="195.4" r="3" fill="#808000"/>
+<circle cx="488.3" cy="196.3" r="3" fill="#808000"/>
+<circle cx="492.1" cy="195.4" r="3" fill="#808000"/>
+<circle cx="531.8" cy="207.6" r="3" fill="#808000"/>
+<circle cx="552.1" cy="211.6" r="3" fill="#808000"/>
+<circle cx="597.0" cy="223.7" r="3" fill="#808000"/>
+<circle cx="614.3" cy="212.2" r="3" fill="#808000"/>
+<circle cx="661.0" cy="224.3" r="3" fill="#808000"/>
+<circle cx="680.0" cy="232.9" r="3" fill="#808000"/>
+<circle cx="680.0" cy="232.9" r="4" fill="#808000" stroke="#fff"/>
 <line x1="696" y1="278" x2="716" y2="278" stroke="#808000" stroke-width="3"/>
-<text x="722" y="282" font-size="12" fill="#222">REPSOL (Albergaria)</text>
-<text x="932" y="282" font-size="12" fill="#222" text-anchor="end">2,039</text>
-<path d="M64.0,180.2 H106.5 V179.2 H169.8 V168.9 H233.1 V163.7 H297.9 V158.6 H362.7 V188.2 H424.5 V203.3 H489.3 V218.1 H558.6 V236.4 H621.5 V237.1 H680.0 V237.1" fill="none" stroke="#000075" stroke-width="2"/>
-<circle cx="106.5" cy="179.2" r="3" fill="#000075"/>
-<circle cx="169.8" cy="168.9" r="3" fill="#000075"/>
-<circle cx="233.1" cy="163.7" r="3" fill="#000075"/>
-<circle cx="297.9" cy="158.6" r="3" fill="#000075"/>
-<circle cx="362.7" cy="188.2" r="3" fill="#000075"/>
-<circle cx="424.5" cy="203.3" r="3" fill="#000075"/>
-<circle cx="489.3" cy="218.1" r="3" fill="#000075"/>
-<circle cx="558.6" cy="236.4" r="3" fill="#000075"/>
-<circle cx="621.5" cy="237.1" r="3" fill="#000075"/>
-<circle cx="680.0" cy="237.1" r="4" fill="#000075" stroke="#fff"/>
+<text x="722" y="282" font-size="12" fill="#222">GALP (Marinha Grande)</text>
+<text x="932" y="282" font-size="12" fill="#222" text-anchor="end">2,036</text>
+<path d="M64.0,160.4 H108.5 V158.9 H162.2 V149.8 H225.9 V145.2 H291.2 V140.6 H354.7 V169.6 H361.8 V168.0 H416.6 V183.3 H426.3 V181.7 H480.0 V195.4 H542.8 V215.2 H552.1 V212.2 H672.0 V233.5 H680.0 V232.0 H680.0 V232.0" fill="none" stroke="#000075" stroke-width="2"/>
+<circle cx="108.5" cy="158.9" r="3" fill="#000075"/>
+<circle cx="162.2" cy="149.8" r="3" fill="#000075"/>
+<circle cx="225.9" cy="145.2" r="3" fill="#000075"/>
+<circle cx="291.2" cy="140.6" r="3" fill="#000075"/>
+<circle cx="354.7" cy="169.6" r="3" fill="#000075"/>
+<circle cx="361.8" cy="168.0" r="3" fill="#000075"/>
+<circle cx="416.6" cy="183.3" r="3" fill="#000075"/>
+<circle cx="426.3" cy="181.7" r="3" fill="#000075"/>
+<circle cx="480.0" cy="195.4" r="3" fill="#000075"/>
+<circle cx="542.8" cy="215.2" r="3" fill="#000075"/>
+<circle cx="552.1" cy="212.2" r="3" fill="#000075"/>
+<circle cx="672.0" cy="233.5" r="3" fill="#000075"/>
+<circle cx="680.0" cy="232.0" r="3" fill="#000075"/>
+<circle cx="680.0" cy="232.0" r="4" fill="#000075" stroke="#fff"/>
 <line x1="696" y1="297" x2="716" y2="297" stroke="#000075" stroke-width="3"/>
-<text x="722" y="301" font-size="12" fill="#222">ALVES BANDEIRA</text>
-<text x="932" y="301" font-size="12" fill="#222" text-anchor="end">2,059</text>
-<path d="M64.0,165.8 H86.5 V179.6 H106.5 V164.8 H158.9 V178.5 H169.8 V154.4 H217.1 V168.2 H237.0 V149.3 H283.1 V163.0 H300.8 V144.1 H344.0 V157.9 H362.7 V173.7 H406.2 V187.8 H428.6 V188.9 H475.0 V202.6 H493.9 V203.7 H497.7 V202.6 H537.9 V216.4 H558.6 V220.9 H604.0 V234.7 H621.5 V221.6 H668.9 V235.3 H680.0 V235.3" fill="none" stroke="#d4a000" stroke-width="2"/>
-<circle cx="86.5" cy="179.6" r="3" fill="#d4a000"/>
-<circle cx="106.5" cy="164.8" r="3" fill="#d4a000"/>
-<circle cx="158.9" cy="178.5" r="3" fill="#d4a000"/>
-<circle cx="169.8" cy="154.4" r="3" fill="#d4a000"/>
-<circle cx="217.1" cy="168.2" r="3" fill="#d4a000"/>
-<circle cx="237.0" cy="149.3" r="3" fill="#d4a000"/>
-<circle cx="283.1" cy="163.0" r="3" fill="#d4a000"/>
-<circle cx="300.8" cy="144.1" r="3" fill="#d4a000"/>
-<circle cx="344.0" cy="157.9" r="3" fill="#d4a000"/>
-<circle cx="362.7" cy="173.7" r="3" fill="#d4a000"/>
-<circle cx="406.2" cy="187.8" r="3" fill="#d4a000"/>
-<circle cx="428.6" cy="188.9" r="3" fill="#d4a000"/>
-<circle cx="475.0" cy="202.6" r="3" fill="#d4a000"/>
-<circle cx="493.9" cy="203.7" r="3" fill="#d4a000"/>
-<circle cx="497.7" cy="202.6" r="3" fill="#d4a000"/>
-<circle cx="537.9" cy="216.4" r="3" fill="#d4a000"/>
-<circle cx="558.6" cy="220.9" r="3" fill="#d4a000"/>
-<circle cx="604.0" cy="234.7" r="3" fill="#d4a000"/>
-<circle cx="621.5" cy="221.6" r="3" fill="#d4a000"/>
-<circle cx="668.9" cy="235.3" r="3" fill="#d4a000"/>
-<circle cx="680.0" cy="235.3" r="4" fill="#d4a000" stroke="#fff"/>
+<text x="722" y="301" font-size="12" fill="#222">BP (Embra)</text>
+<text x="932" y="301" font-size="12" fill="#222" text-anchor="end">2,039</text>
+<path d="M64.0,160.4 H108.5 V158.9 H162.2 V149.8 H225.9 V145.2 H291.2 V140.6 H354.7 V169.6 H361.8 V168.0 H416.6 V183.3 H426.3 V181.7 H480.0 V195.4 H542.8 V215.2 H552.1 V212.2 H672.0 V233.5 H680.0 V232.0 H680.0 V232.0" fill="none" stroke="#d4a000" stroke-width="2"/>
+<circle cx="108.5" cy="158.9" r="3" fill="#d4a000"/>
+<circle cx="162.2" cy="149.8" r="3" fill="#d4a000"/>
+<circle cx="225.9" cy="145.2" r="3" fill="#d4a000"/>
+<circle cx="291.2" cy="140.6" r="3" fill="#d4a000"/>
+<circle cx="354.7" cy="169.6" r="3" fill="#d4a000"/>
+<circle cx="361.8" cy="168.0" r="3" fill="#d4a000"/>
+<circle cx="416.6" cy="183.3" r="3" fill="#d4a000"/>
+<circle cx="426.3" cy="181.7" r="3" fill="#d4a000"/>
+<circle cx="480.0" cy="195.4" r="3" fill="#d4a000"/>
+<circle cx="542.8" cy="215.2" r="3" fill="#d4a000"/>
+<circle cx="552.1" cy="212.2" r="3" fill="#d4a000"/>
+<circle cx="672.0" cy="233.5" r="3" fill="#d4a000"/>
+<circle cx="680.0" cy="232.0" r="3" fill="#d4a000"/>
+<circle cx="680.0" cy="232.0" r="4" fill="#d4a000" stroke="#fff"/>
 <line x1="696" y1="316" x2="716" y2="316" stroke="#d4a000" stroke-width="3"/>
-<text x="722" y="320" font-size="12" fill="#222">GALP (Embra)</text>
-<text x="932" y="320" font-size="12" fill="#222" text-anchor="end">2,064</text>
-<path d="M64.0,165.8 H86.5 V179.6 H106.5 V164.8 H158.9 V178.5 H169.8 V154.4 H217.1 V195.7 H237.0 V149.3 H283.1 V163.0 H300.8 V144.1 H344.0 V157.9 H362.7 V173.7 H406.2 V187.5 H428.6 V188.9 H475.0 V202.6 H493.9 V203.7 H497.7 V202.6 H537.9 V216.4 H558.6 V220.9 H604.0 V234.7 H621.5 V221.6 H668.9 V235.3 H680.0 V235.3" fill="none" stroke="#46a0c8" stroke-width="2"/>
-<circle cx="86.5" cy="179.6" r="3" fill="#46a0c8"/>
-<circle cx="106.5" cy="164.8" r="3" fill="#46a0c8"/>
-<circle cx="158.9" cy="178.5" r="3" fill="#46a0c8"/>
-<circle cx="169.8" cy="154.4" r="3" fill="#46a0c8"/>
-<circle cx="217.1" cy="195.7" r="3" fill="#46a0c8"/>
-<circle cx="237.0" cy="149.3" r="3" fill="#46a0c8"/>
-<circle cx="283.1" cy="163.0" r="3" fill="#46a0c8"/>
-<circle cx="300.8" cy="144.1" r="3" fill="#46a0c8"/>
-<circle cx="344.0" cy="157.9" r="3" fill="#46a0c8"/>
-<circle cx="362.7" cy="173.7" r="3" fill="#46a0c8"/>
-<circle cx="406.2" cy="187.5" r="3" fill="#46a0c8"/>
-<circle cx="428.6" cy="188.9" r="3" fill="#46a0c8"/>
-<circle cx="475.0" cy="202.6" r="3" fill="#46a0c8"/>
-<circle cx="493.9" cy="203.7" r="3" fill="#46a0c8"/>
-<circle cx="497.7" cy="202.6" r="3" fill="#46a0c8"/>
-<circle cx="537.9" cy="216.4" r="3" fill="#46a0c8"/>
-<circle cx="558.6" cy="220.9" r="3" fill="#46a0c8"/>
-<circle cx="604.0" cy="234.7" r="3" fill="#46a0c8"/>
-<circle cx="621.5" cy="221.6" r="3" fill="#46a0c8"/>
-<circle cx="668.9" cy="235.3" r="3" fill="#46a0c8"/>
-<circle cx="680.0" cy="235.3" r="4" fill="#46a0c8" stroke="#fff"/>
+<text x="722" y="320" font-size="12" fill="#222">BP (Marinha Grande)</text>
+<text x="932" y="320" font-size="12" fill="#222" text-anchor="end">2,039</text>
+<path d="M64.0,180.2 H72.8 V162.0 H117.4 V180.2 H135.9 V162.0 H162.2 V151.3 H180.6 V169.6 H198.5 V151.3 H225.9 V146.7 H244.5 V165.0 H297.7 V140.6 H307.5 V158.9 H326.0 V140.6 H354.7 V165.0 H372.7 V183.3 H388.6 V165.0 H423.9 V183.3 H426.3 V180.2 H435.3 V198.5 H478.1 V180.2 H480.0 V190.9 H505.9 V192.4 H516.0 V195.4 H542.8 V212.2 H576.3 V215.2 H582.1 V213.7 H605.7 V215.2 H631.7 V212.2 H655.1 V209.1 H672.0 V232.0 H680.0 V232.0" fill="none" stroke="#46a0c8" stroke-width="2"/>
+<circle cx="72.8" cy="162.0" r="3" fill="#46a0c8"/>
+<circle cx="117.4" cy="180.2" r="3" fill="#46a0c8"/>
+<circle cx="135.9" cy="162.0" r="3" fill="#46a0c8"/>
+<circle cx="162.2" cy="151.3" r="3" fill="#46a0c8"/>
+<circle cx="180.6" cy="169.6" r="3" fill="#46a0c8"/>
+<circle cx="198.5" cy="151.3" r="3" fill="#46a0c8"/>
+<circle cx="225.9" cy="146.7" r="3" fill="#46a0c8"/>
+<circle cx="244.5" cy="165.0" r="3" fill="#46a0c8"/>
+<circle cx="297.7" cy="140.6" r="3" fill="#46a0c8"/>
+<circle cx="307.5" cy="158.9" r="3" fill="#46a0c8"/>
+<circle cx="326.0" cy="140.6" r="3" fill="#46a0c8"/>
+<circle cx="354.7" cy="165.0" r="3" fill="#46a0c8"/>
+<circle cx="372.7" cy="183.3" r="3" fill="#46a0c8"/>
+<circle cx="388.6" cy="165.0" r="3" fill="#46a0c8"/>
+<circle cx="423.9" cy="183.3" r="3" fill="#46a0c8"/>
+<circle cx="426.3" cy="180.2" r="3" fill="#46a0c8"/>
+<circle cx="435.3" cy="198.5" r="3" fill="#46a0c8"/>
+<circle cx="478.1" cy="180.2" r="3" fill="#46a0c8"/>
+<circle cx="480.0" cy="190.9" r="3" fill="#46a0c8"/>
+<circle cx="505.9" cy="192.4" r="3" fill="#46a0c8"/>
+<circle cx="516.0" cy="195.4" r="3" fill="#46a0c8"/>
+<circle cx="542.8" cy="212.2" r="3" fill="#46a0c8"/>
+<circle cx="576.3" cy="215.2" r="3" fill="#46a0c8"/>
+<circle cx="582.1" cy="213.7" r="3" fill="#46a0c8"/>
+<circle cx="605.7" cy="215.2" r="3" fill="#46a0c8"/>
+<circle cx="631.7" cy="212.2" r="3" fill="#46a0c8"/>
+<circle cx="655.1" cy="209.1" r="3" fill="#46a0c8"/>
+<circle cx="672.0" cy="232.0" r="3" fill="#46a0c8"/>
+<circle cx="680.0" cy="232.0" r="4" fill="#46a0c8" stroke="#fff"/>
 <line x1="696" y1="335" x2="716" y2="335" stroke="#46a0c8" stroke-width="3"/>
-<text x="722" y="339" font-size="12" fill="#222">GALP (Marinha Grande)</text>
-<text x="932" y="339" font-size="12" fill="#222" text-anchor="end">2,064</text>
-<path d="M64.0,185.4 H72.9 V164.8 H118.1 V185.4 H136.8 V164.8 H163.5 V152.7 H182.1 V173.4 H200.3 V152.7 H228.1 V147.5 H249.7 V168.2 H278.3 V147.5 H297.9 V140.6 H310.7 V161.3 H329.4 V140.6 H362.7 V168.2 H376.8 V188.9 H392.9 V168.2 H424.5 V188.9 H434.9 V185.4 H443.9 V206.1 H458.1 V185.4 H489.3 V197.5 H504.3 V200.9 H531.3 V199.2 H553.0 V219.8 H583.0 V223.3 H589.0 V219.8 H612.9 V221.6 H644.0 V218.1 H680.0 V218.1" fill="none" stroke="#f032e6" stroke-width="2"/>
-<circle cx="72.9" cy="164.8" r="3" fill="#f032e6"/>
-<circle cx="118.1" cy="185.4" r="3" fill="#f032e6"/>
-<circle cx="136.8" cy="164.8" r="3" fill="#f032e6"/>
-<circle cx="163.5" cy="152.7" r="3" fill="#f032e6"/>
-<circle cx="182.1" cy="173.4" r="3" fill="#f032e6"/>
-<circle cx="200.3" cy="152.7" r="3" fill="#f032e6"/>
-<circle cx="228.1" cy="147.5" r="3" fill="#f032e6"/>
-<circle cx="249.7" cy="168.2" r="3" fill="#f032e6"/>
-<circle cx="278.3" cy="147.5" r="3" fill="#f032e6"/>
-<circle cx="297.9" cy="140.6" r="3" fill="#f032e6"/>
-<circle cx="310.7" cy="161.3" r="3" fill="#f032e6"/>
-<circle cx="329.4" cy="140.6" r="3" fill="#f032e6"/>
-<circle cx="362.7" cy="168.2" r="3" fill="#f032e6"/>
-<circle cx="376.8" cy="188.9" r="3" fill="#f032e6"/>
-<circle cx="392.9" cy="168.2" r="3" fill="#f032e6"/>
-<circle cx="424.5" cy="188.9" r="3" fill="#f032e6"/>
-<circle cx="434.9" cy="185.4" r="3" fill="#f032e6"/>
-<circle cx="443.9" cy="206.1" r="3" fill="#f032e6"/>
-<circle cx="458.1" cy="185.4" r="3" fill="#f032e6"/>
-<circle cx="489.3" cy="197.5" r="3" fill="#f032e6"/>
-<circle cx="504.3" cy="200.9" r="3" fill="#f032e6"/>
-<circle cx="531.3" cy="199.2" r="3" fill="#f032e6"/>
-<circle cx="553.0" cy="219.8" r="3" fill="#f032e6"/>
-<circle cx="583.0" cy="223.3" r="3" fill="#f032e6"/>
-<circle cx="589.0" cy="219.8" r="3" fill="#f032e6"/>
-<circle cx="612.9" cy="221.6" r="3" fill="#f032e6"/>
-<circle cx="644.0" cy="218.1" r="3" fill="#f032e6"/>
-<circle cx="680.0" cy="218.1" r="4" fill="#f032e6" stroke="#fff"/>
+<text x="722" y="339" font-size="12" fill="#222">REPSOL (Albergaria)</text>
+<text x="932" y="339" font-size="12" fill="#222" text-anchor="end">2,039</text>
+<path d="M64.0,180.2 H72.8 V162.0 H117.4 V180.2 H135.9 V162.0 H162.2 V151.3 H180.6 V169.6 H198.5 V151.3 H225.9 V146.7 H247.2 V165.0 H275.5 V146.7 H294.9 V140.6 H307.5 V158.9 H326.0 V140.6 H358.8 V165.0 H372.7 V183.3 H388.6 V165.0 H419.9 V183.3 H430.1 V180.2 H439.0 V198.5 H453.0 V180.2 H483.7 V190.9 H498.6 V193.9 H525.2 V192.4 H546.7 V210.7 H576.3 V213.7 H582.1 V210.7 H605.7 V212.2 H636.4 V209.1 H680.0 V228.9 H680.0 V228.9" fill="none" stroke="#f032e6" stroke-width="2"/>
+<circle cx="72.8" cy="162.0" r="3" fill="#f032e6"/>
+<circle cx="117.4" cy="180.2" r="3" fill="#f032e6"/>
+<circle cx="135.9" cy="162.0" r="3" fill="#f032e6"/>
+<circle cx="162.2" cy="151.3" r="3" fill="#f032e6"/>
+<circle cx="180.6" cy="169.6" r="3" fill="#f032e6"/>
+<circle cx="198.5" cy="151.3" r="3" fill="#f032e6"/>
+<circle cx="225.9" cy="146.7" r="3" fill="#f032e6"/>
+<circle cx="247.2" cy="165.0" r="3" fill="#f032e6"/>
+<circle cx="275.5" cy="146.7" r="3" fill="#f032e6"/>
+<circle cx="294.9" cy="140.6" r="3" fill="#f032e6"/>
+<circle cx="307.5" cy="158.9" r="3" fill="#f032e6"/>
+<circle cx="326.0" cy="140.6" r="3" fill="#f032e6"/>
+<circle cx="358.8" cy="165.0" r="3" fill="#f032e6"/>
+<circle cx="372.7" cy="183.3" r="3" fill="#f032e6"/>
+<circle cx="388.6" cy="165.0" r="3" fill="#f032e6"/>
+<circle cx="419.9" cy="183.3" r="3" fill="#f032e6"/>
+<circle cx="430.1" cy="180.2" r="3" fill="#f032e6"/>
+<circle cx="439.0" cy="198.5" r="3" fill="#f032e6"/>
+<circle cx="453.0" cy="180.2" r="3" fill="#f032e6"/>
+<circle cx="483.7" cy="190.9" r="3" fill="#f032e6"/>
+<circle cx="498.6" cy="193.9" r="3" fill="#f032e6"/>
+<circle cx="525.2" cy="192.4" r="3" fill="#f032e6"/>
+<circle cx="546.7" cy="210.7" r="3" fill="#f032e6"/>
+<circle cx="576.3" cy="213.7" r="3" fill="#f032e6"/>
+<circle cx="582.1" cy="210.7" r="3" fill="#f032e6"/>
+<circle cx="605.7" cy="212.2" r="3" fill="#f032e6"/>
+<circle cx="636.4" cy="209.1" r="3" fill="#f032e6"/>
+<circle cx="680.0" cy="228.9" r="3" fill="#f032e6"/>
+<circle cx="680.0" cy="228.9" r="4" fill="#f032e6" stroke="#fff"/>
 <line x1="696" y1="354" x2="716" y2="354" stroke="#f032e6" stroke-width="3"/>
 <text x="722" y="358" font-size="12" fill="#222">REPSOL (R. Mc)</text>
-<text x="932" y="358" font-size="12" fill="#222" text-anchor="end">2,114</text>
-<path d="M64.0,185.4 H72.9 V164.8 H118.1 V185.4 H136.8 V164.8 H163.5 V152.7 H182.1 V180.2 H200.3 V152.7 H228.1 V147.5 H246.8 V168.2 H278.3 V147.5 H294.2 V140.6 H316.8 V161.3 H329.4 V140.6 H358.5 V168.2 H376.8 V188.9 H392.9 V168.2 H421.2 V230.2 H431.1 V185.4 H443.9 V206.1 H458.1 V185.4 H485.4 V197.5 H504.3 V200.9 H525.2 V197.5 H528.7 V200.9 H531.3 V199.2 H549.1 V219.8 H583.0 V216.4 H589.0 V219.8 H612.9 V221.6 H644.0 V218.1 H680.0 V218.1" fill="none" stroke="#555555" stroke-width="2"/>
-<circle cx="72.9" cy="164.8" r="3" fill="#555555"/>
-<circle cx="118.1" cy="185.4" r="3" fill="#555555"/>
-<circle cx="136.8" cy="164.8" r="3" fill="#555555"/>
-<circle cx="163.5" cy="152.7" r="3" fill="#555555"/>
-<circle cx="182.1" cy="180.2" r="3" fill="#555555"/>
-<circle cx="200.3" cy="152.7" r="3" fill="#555555"/>
-<circle cx="228.1" cy="147.5" r="3" fill="#555555"/>
-<circle cx="246.8" cy="168.2" r="3" fill="#555555"/>
-<circle cx="278.3" cy="147.5" r="3" fill="#555555"/>
-<circle cx="294.2" cy="140.6" r="3" fill="#555555"/>
-<circle cx="316.8" cy="161.3" r="3" fill="#555555"/>
-<circle cx="329.4" cy="140.6" r="3" fill="#555555"/>
-<circle cx="358.5" cy="168.2" r="3" fill="#555555"/>
-<circle cx="376.8" cy="188.9" r="3" fill="#555555"/>
-<circle cx="392.9" cy="168.2" r="3" fill="#555555"/>
-<circle cx="421.2" cy="230.2" r="3" fill="#555555"/>
-<circle cx="431.1" cy="185.4" r="3" fill="#555555"/>
-<circle cx="443.9" cy="206.1" r="3" fill="#555555"/>
-<circle cx="458.1" cy="185.4" r="3" fill="#555555"/>
-<circle cx="485.4" cy="197.5" r="3" fill="#555555"/>
-<circle cx="504.3" cy="200.9" r="3" fill="#555555"/>
-<circle cx="525.2" cy="197.5" r="3" fill="#555555"/>
-<circle cx="528.7" cy="200.9" r="3" fill="#555555"/>
-<circle cx="531.3" cy="199.2" r="3" fill="#555555"/>
-<circle cx="549.1" cy="219.8" r="3" fill="#555555"/>
-<circle cx="583.0" cy="216.4" r="3" fill="#555555"/>
-<circle cx="589.0" cy="219.8" r="3" fill="#555555"/>
-<circle cx="612.9" cy="221.6" r="3" fill="#555555"/>
-<circle cx="644.0" cy="218.1" r="3" fill="#555555"/>
-<circle cx="680.0" cy="218.1" r="4" fill="#555555" stroke="#fff"/>
+<text x="932" y="358" font-size="12" fill="#222" text-anchor="end">2,049</text>
+<path d="M64.0,180.2 H72.8 V162.0 H117.4 V180.2 H135.9 V162.0 H162.2 V151.3 H180.6 V175.6 H198.5 V151.3 H225.9 V146.7 H244.5 V165.0 H275.5 V146.7 H291.2 V140.6 H313.5 V158.9 H326.0 V140.6 H354.7 V165.0 H372.7 V183.3 H388.6 V165.0 H416.6 V219.8 H426.3 V180.2 H439.0 V198.5 H453.0 V180.2 H480.0 V190.9 H498.6 V193.9 H519.2 V190.9 H522.7 V193.9 H525.2 V192.4 H542.8 V210.7 H576.3 V207.6 H582.1 V210.7 H605.7 V212.2 H636.4 V209.1 H680.0 V209.1" fill="none" stroke="#555555" stroke-width="2"/>
+<circle cx="72.8" cy="162.0" r="3" fill="#555555"/>
+<circle cx="117.4" cy="180.2" r="3" fill="#555555"/>
+<circle cx="135.9" cy="162.0" r="3" fill="#555555"/>
+<circle cx="162.2" cy="151.3" r="3" fill="#555555"/>
+<circle cx="180.6" cy="175.6" r="3" fill="#555555"/>
+<circle cx="198.5" cy="151.3" r="3" fill="#555555"/>
+<circle cx="225.9" cy="146.7" r="3" fill="#555555"/>
+<circle cx="244.5" cy="165.0" r="3" fill="#555555"/>
+<circle cx="275.5" cy="146.7" r="3" fill="#555555"/>
+<circle cx="291.2" cy="140.6" r="3" fill="#555555"/>
+<circle cx="313.5" cy="158.9" r="3" fill="#555555"/>
+<circle cx="326.0" cy="140.6" r="3" fill="#555555"/>
+<circle cx="354.7" cy="165.0" r="3" fill="#555555"/>
+<circle cx="372.7" cy="183.3" r="3" fill="#555555"/>
+<circle cx="388.6" cy="165.0" r="3" fill="#555555"/>
+<circle cx="416.6" cy="219.8" r="3" fill="#555555"/>
+<circle cx="426.3" cy="180.2" r="3" fill="#555555"/>
+<circle cx="439.0" cy="198.5" r="3" fill="#555555"/>
+<circle cx="453.0" cy="180.2" r="3" fill="#555555"/>
+<circle cx="480.0" cy="190.9" r="3" fill="#555555"/>
+<circle cx="498.6" cy="193.9" r="3" fill="#555555"/>
+<circle cx="519.2" cy="190.9" r="3" fill="#555555"/>
+<circle cx="522.7" cy="193.9" r="3" fill="#555555"/>
+<circle cx="525.2" cy="192.4" r="3" fill="#555555"/>
+<circle cx="542.8" cy="210.7" r="3" fill="#555555"/>
+<circle cx="576.3" cy="207.6" r="3" fill="#555555"/>
+<circle cx="582.1" cy="210.7" r="3" fill="#555555"/>
+<circle cx="605.7" cy="212.2" r="3" fill="#555555"/>
+<circle cx="636.4" cy="209.1" r="3" fill="#555555"/>
+<circle cx="680.0" cy="209.1" r="4" fill="#555555" stroke="#fff"/>
 <line x1="696" y1="373" x2="716" y2="373" stroke="#555555" stroke-width="3"/>
 <text x="722" y="377" font-size="12" fill="#222">REPSOL (R. Videiro)</text>
 <text x="932" y="377" font-size="12" fill="#222" text-anchor="end">2,114</text>
 <text x="64" y="420" font-size="16" font-weight="bold" fill="#222">Gasóleo especial / plus (€/litro)</text>
-<text x="64" y="438" font-size="12" fill="#666">Mais baixo: 1,831 € (TRANSOGÁS, 07/12) · Mais alto: 2,459 € (BP (Embra), 02/11)</text>
+<text x="64" y="438" font-size="12" fill="#666">Mais baixo: 1,759 € (PLENERGY, 15/12) · Mais alto: 2,459 € (PINGO DOCE, 03/11)</text>
 <line x1="64" y1="692.0" x2="680" y2="692.0" stroke="#e5e5e5"/>
-<text x="56" y="696.0" font-size="11" fill="#666" text-anchor="end">1,756</text>
+<text x="56" y="696.0" font-size="11" fill="#666" text-anchor="end">1,675</text>
 <line x1="64" y1="633.5" x2="680" y2="633.5" stroke="#e5e5e5"/>
-<text x="56" y="637.5" font-size="11" fill="#666" text-anchor="end">1,950</text>
+<text x="56" y="637.5" font-size="11" fill="#666" text-anchor="end">1,892</text>
 <line x1="64" y1="575.0" x2="680" y2="575.0" stroke="#e5e5e5"/>
-<text x="56" y="579.0" font-size="11" fill="#666" text-anchor="end">2,145</text>
+<text x="56" y="579.0" font-size="11" fill="#666" text-anchor="end">2,109</text>
 <line x1="64" y1="516.5" x2="680" y2="516.5" stroke="#e5e5e5"/>
-<text x="56" y="520.5" font-size="11" fill="#666" text-anchor="end">2,340</text>
+<text x="56" y="520.5" font-size="11" fill="#666" text-anchor="end">2,326</text>
 <line x1="64" y1="458.0" x2="680" y2="458.0" stroke="#e5e5e5"/>
-<text x="56" y="462.0" font-size="11" fill="#666" text-anchor="end">2,534</text>
+<text x="56" y="462.0" font-size="11" fill="#666" text-anchor="end">2,543</text>
 <line x1="64.0" y1="458" x2="64.0" y2="692" stroke="#f0f0f0"/>
 <text x="64.0" y="710" font-size="11" fill="#666" text-anchor="middle">08/10</text>
 <line x1="218.0" y1="458" x2="218.0" y2="692" stroke="#f0f0f0"/>
-<text x="218.0" y="710" font-size="11" fill="#666" text-anchor="middle">24/10</text>
+<text x="218.0" y="710" font-size="11" fill="#666" text-anchor="middle">25/10</text>
 <line x1="372.0" y1="458" x2="372.0" y2="692" stroke="#f0f0f0"/>
-<text x="372.0" y="710" font-size="11" fill="#666" text-anchor="middle">10/11</text>
+<text x="372.0" y="710" font-size="11" fill="#666" text-anchor="middle">11/11</text>
 <line x1="526.0" y1="458" x2="526.0" y2="692" stroke="#f0f0f0"/>
-<text x="526.0" y="710" font-size="11" fill="#666" text-anchor="middle">27/11</text>
+<text x="526.0" y="710" font-size="11" fill="#666" text-anchor="middle">28/11</text>
 <line x1="680.0" y1="458" x2="680.0" y2="692" stroke="#f0f0f0"/>
-<text x="680.0" y="710" font-size="11" fill="#666" text-anchor="middle">14/12</text>
+<text x="680.0" y="710" font-size="11" fill="#666" text-anchor="middle">15/12</text>
 <rect x="64" y="458" width="616" height="234" fill="none" stroke="#bbb"/>
-<path d="M64.0,603.8 H316.8 V618.9 H335.4 V627.9 H528.7 V651.3 H621.5 V669.4 H680.0 V669.4" fill="none" stroke="#e6194b" stroke-width="2"/>
-<circle cx="316.8" cy="618.9" r="3" fill="#e6194b"/>
-<circle cx="335.4" cy="627.9" r="3" fill="#e6194b"/>
-<circle cx="528.7" cy="651.3" r="3" fill="#e6194b"/>
-<circle cx="621.5" cy="669.4" r="3" fill="#e6194b"/>
+<path d="M64.0,599.3 H64.0 V585.8 H114.3 V593.9 H121.8 V599.3 H130.1 V604.7 H176.0 V583.1 H184.5 V588.5 H195.4 V593.9 H202.5 V596.6 H230.9 V585.8 H239.5 V580.4 H303.6 V575.0 H375.7 V583.1 H383.6 V591.2 H441.9 V596.6 H447.7 V602.0 H459.7 V607.4 H513.2 V618.1 H519.2 V626.2 H552.1 V638.1 H558.6 V648.9 H680.0 V669.4 H680.0 V669.4" fill="none" stroke="#e6194b" stroke-width="2"/>
+<circle cx="64.0" cy="585.8" r="3" fill="#e6194b"/>
+<circle cx="114.3" cy="593.9" r="3" fill="#e6194b"/>
+<circle cx="121.8" cy="599.3" r="3" fill="#e6194b"/>
+<circle cx="130.1" cy="604.7" r="3" fill="#e6194b"/>
+<circle cx="176.0" cy="583.1" r="3" fill="#e6194b"/>
+<circle cx="184.5" cy="588.5" r="3" fill="#e6194b"/>
+<circle cx="195.4" cy="593.9" r="3" fill="#e6194b"/>
+<circle cx="202.5" cy="596.6" r="3" fill="#e6194b"/>
+<circle cx="230.9" cy="585.8" r="3" fill="#e6194b"/>
+<circle cx="239.5" cy="580.4" r="3" fill="#e6194b"/>
+<circle cx="303.6" cy="575.0" r="3" fill="#e6194b"/>
+<circle cx="375.7" cy="583.1" r="3" fill="#e6194b"/>
+<circle cx="383.6" cy="591.2" r="3" fill="#e6194b"/>
+<circle cx="441.9" cy="596.6" r="3" fill="#e6194b"/>
+<circle cx="447.7" cy="602.0" r="3" fill="#e6194b"/>
+<circle cx="459.7" cy="607.4" r="3" fill="#e6194b"/>
+<circle cx="513.2" cy="618.1" r="3" fill="#e6194b"/>
+<circle cx="519.2" cy="626.2" r="3" fill="#e6194b"/>
+<circle cx="552.1" cy="638.1" r="3" fill="#e6194b"/>
+<circle cx="558.6" cy="648.9" r="3" fill="#e6194b"/>
+<circle cx="680.0" cy="669.4" r="3" fill="#e6194b"/>
 <circle cx="680.0" cy="669.4" r="4" fill="#e6194b" stroke="#fff"/>
 <line x1="696" y1="466" x2="716" y2="466" stroke="#e6194b" stroke-width="3"/>
-<text x="722" y="470" font-size="12" fill="#222">TRANSOGÁS</text>
-<text x="932" y="470" font-size="12" fill="#222" text-anchor="end">1,831</text>
-<path d="M64.0,612.9 H64.0 V597.8 H114.9 V606.9 H122.5 V612.9 H130.9 V618.9 H177.4 V594.8 H186.0 V600.8 H197.2 V606.9 H204.3 V609.9 H233.1 V597.8 H241.8 V591.8 H306.8 V585.8 H379.8 V594.8 H387.8 V603.8 H446.9 V609.9 H452.8 V615.9 H464.9 V621.9 H519.2 V633.9 H525.2 V642.9 H558.6 V656.1 H565.1 V668.2 H680.0 V668.2" fill="none" stroke="#3cb44b" stroke-width="2"/>
-<circle cx="64.0" cy="597.8" r="3" fill="#3cb44b"/>
-<circle cx="114.9" cy="606.9" r="3" fill="#3cb44b"/>
-<circle cx="122.5" cy="612.9" r="3" fill="#3cb44b"/>
-<circle cx="130.9" cy="618.9" r="3" fill="#3cb44b"/>
-<circle cx="177.4" cy="594.8" r="3" fill="#3cb44b"/>
-<circle cx="186.0" cy="600.8" r="3" fill="#3cb44b"/>
-<circle cx="197.2" cy="606.9" r="3" fill="#3cb44b"/>
-<circle cx="204.3" cy="609.9" r="3" fill="#3cb44b"/>
-<circle cx="233.1" cy="597.8" r="3" fill="#3cb44b"/>
-<circle cx="241.8" cy="591.8" r="3" fill="#3cb44b"/>
-<circle cx="306.8" cy="585.8" r="3" fill="#3cb44b"/>
-<circle cx="379.8" cy="594.8" r="3" fill="#3cb44b"/>
-<circle cx="387.8" cy="603.8" r="3" fill="#3cb44b"/>
-<circle cx="446.9" cy="609.9" r="3" fill="#3cb44b"/>
-<circle cx="452.8" cy="615.9" r="3" fill="#3cb44b"/>
-<circle cx="464.9" cy="621.9" r="3" fill="#3cb44b"/>
-<circle cx="519.2" cy="633.9" r="3" fill="#3cb44b"/>
-<circle cx="525.2" cy="642.9" r="3" fill="#3cb44b"/>
-<circle cx="558.6" cy="656.1" r="3" fill="#3cb44b"/>
-<circle cx="565.1" cy="668.2" r="3" fill="#3cb44b"/>
-<circle cx="680.0" cy="668.2" r="4" fill="#3cb44b" stroke="#fff"/>
+<text x="722" y="470" font-size="12" fill="#222">PLENERGY</text>
+<text x="932" y="470" font-size="12" fill="#222" text-anchor="end">1,759</text>
+<path d="M64.0,591.2 H313.5 V604.7 H331.8 V612.7 H522.7 V633.8 H614.3 V649.9 H680.0 V649.9" fill="none" stroke="#3cb44b" stroke-width="2"/>
+<circle cx="313.5" cy="604.7" r="3" fill="#3cb44b"/>
+<circle cx="331.8" cy="612.7" r="3" fill="#3cb44b"/>
+<circle cx="522.7" cy="633.8" r="3" fill="#3cb44b"/>
+<circle cx="614.3" cy="649.9" r="3" fill="#3cb44b"/>
+<circle cx="680.0" cy="649.9" r="4" fill="#3cb44b" stroke="#fff"/>
 <line x1="696" y1="485" x2="716" y2="485" stroke="#3cb44b" stroke-width="3"/>
-<text x="722" y="489" font-size="12" fill="#222">PLENERGY</text>
-<text x="932" y="489" font-size="12" fill="#222" text-anchor="end">1,835</text>
-<path d="M64.0,554.3 H99.8 V557.3 H163.5 V546.8 H228.1 V545.3 H261.3 V551.3 H294.2 V546.8 H358.5 V572.3 H421.2 V579.8 H446.9 V590.3 H497.7 V603.8 H612.9 V621.9 H680.0 V644.4 H680.0 V644.4" fill="none" stroke="#4363d8" stroke-width="2"/>
-<circle cx="99.8" cy="557.3" r="3" fill="#4363d8"/>
-<circle cx="163.5" cy="546.8" r="3" fill="#4363d8"/>
-<circle cx="228.1" cy="545.3" r="3" fill="#4363d8"/>
-<circle cx="261.3" cy="551.3" r="3" fill="#4363d8"/>
-<circle cx="294.2" cy="546.8" r="3" fill="#4363d8"/>
-<circle cx="358.5" cy="572.3" r="3" fill="#4363d8"/>
-<circle cx="421.2" cy="579.8" r="3" fill="#4363d8"/>
-<circle cx="446.9" cy="590.3" r="3" fill="#4363d8"/>
-<circle cx="497.7" cy="603.8" r="3" fill="#4363d8"/>
-<circle cx="612.9" cy="621.9" r="3" fill="#4363d8"/>
-<circle cx="680.0" cy="644.4" r="3" fill="#4363d8"/>
-<circle cx="680.0" cy="644.4" r="4" fill="#4363d8" stroke="#fff"/>
+<text x="722" y="489" font-size="12" fill="#222">TRANSOGÁS</text>
+<text x="932" y="489" font-size="12" fill="#222" text-anchor="end">1,831</text>
+<path d="M64.0,566.9 H170.5 V558.8 H234.7 V556.1 H297.7 V548.0 H361.8 V575.0 H423.9 V585.8 H488.3 V596.6 H576.3 V612.7 H680.0 V628.9 H680.0 V628.9" fill="none" stroke="#4363d8" stroke-width="2"/>
+<circle cx="170.5" cy="558.8" r="3" fill="#4363d8"/>
+<circle cx="234.7" cy="556.1" r="3" fill="#4363d8"/>
+<circle cx="297.7" cy="548.0" r="3" fill="#4363d8"/>
+<circle cx="361.8" cy="575.0" r="3" fill="#4363d8"/>
+<circle cx="423.9" cy="585.8" r="3" fill="#4363d8"/>
+<circle cx="488.3" cy="596.6" r="3" fill="#4363d8"/>
+<circle cx="576.3" cy="612.7" r="3" fill="#4363d8"/>
+<circle cx="680.0" cy="628.9" r="3" fill="#4363d8"/>
+<circle cx="680.0" cy="628.9" r="4" fill="#4363d8" stroke="#fff"/>
 <line x1="696" y1="504" x2="716" y2="504" stroke="#4363d8" stroke-width="3"/>
-<text x="722" y="508" font-size="12" fill="#222">OZ Energia</text>
-<text x="932" y="508" font-size="12" fill="#222" text-anchor="end">1,914</text>
-<path d="M64.0,576.8 H171.9 V567.8 H237.0 V564.8 H300.8 V555.8 H365.8 V585.8 H428.6 V597.8 H493.9 V609.9 H583.0 V627.9 H680.0 V627.9" fill="none" stroke="#f58231" stroke-width="2"/>
-<circle cx="171.9" cy="567.8" r="3" fill="#f58231"/>
-<circle cx="237.0" cy="564.8" r="3" fill="#f58231"/>
-<circle cx="300.8" cy="555.8" r="3" fill="#f58231"/>
-<circle cx="365.8" cy="585.8" r="3" fill="#f58231"/>
-<circle cx="428.6" cy="597.8" r="3" fill="#f58231"/>
-<circle cx="493.9" cy="609.9" r="3" fill="#f58231"/>
-<circle cx="583.0" cy="627.9" r="3" fill="#f58231"/>
-<circle cx="680.0" cy="627.9" r="4" fill="#f58231" stroke="#fff"/>
+<text x="722" y="508" font-size="12" fill="#222">INTERMARCHÉ</text>
+<text x="932" y="508" font-size="12" fill="#222" text-anchor="end">1,909</text>
+<path d="M64.0,546.7 H99.4 V549.4 H162.2 V540.0 H225.9 V538.6 H258.7 V544.0 H291.2 V540.0 H354.7 V562.9 H416.6 V569.6 H441.9 V579.0 H492.1 V591.2 H605.7 V607.4 H672.0 V627.6 H680.0 V627.6" fill="none" stroke="#f58231" stroke-width="2"/>
+<circle cx="99.4" cy="549.4" r="3" fill="#f58231"/>
+<circle cx="162.2" cy="540.0" r="3" fill="#f58231"/>
+<circle cx="225.9" cy="538.6" r="3" fill="#f58231"/>
+<circle cx="258.7" cy="544.0" r="3" fill="#f58231"/>
+<circle cx="291.2" cy="540.0" r="3" fill="#f58231"/>
+<circle cx="354.7" cy="562.9" r="3" fill="#f58231"/>
+<circle cx="416.6" cy="569.6" r="3" fill="#f58231"/>
+<circle cx="441.9" cy="579.0" r="3" fill="#f58231"/>
+<circle cx="492.1" cy="591.2" r="3" fill="#f58231"/>
+<circle cx="605.7" cy="607.4" r="3" fill="#f58231"/>
+<circle cx="672.0" cy="627.6" r="3" fill="#f58231"/>
+<circle cx="680.0" cy="627.6" r="4" fill="#f58231" stroke="#fff"/>
 <line x1="696" y1="523" x2="716" y2="523" stroke="#f58231" stroke-width="3"/>
-<text x="722" y="527" font-size="12" fill="#222">INTERMARCHÉ</text>
-<text x="932" y="527" font-size="12" fill="#222" text-anchor="end">1,969</text>
-<path d="M64.0,552.8 H64.0 V555.8 H99.8 V561.8 H163.5 V552.8 H228.1 V546.8 H294.2 V543.7 H358.5 V567.8 H421.2 V579.8 H485.4 V594.8 H549.1 V609.9 H680.0 V627.9 H680.0 V627.9" fill="none" stroke="#911eb4" stroke-width="2"/>
-<circle cx="64.0" cy="555.8" r="3" fill="#911eb4"/>
-<circle cx="99.8" cy="561.8" r="3" fill="#911eb4"/>
-<circle cx="163.5" cy="552.8" r="3" fill="#911eb4"/>
-<circle cx="228.1" cy="546.8" r="3" fill="#911eb4"/>
-<circle cx="294.2" cy="543.7" r="3" fill="#911eb4"/>
-<circle cx="358.5" cy="567.8" r="3" fill="#911eb4"/>
-<circle cx="421.2" cy="579.8" r="3" fill="#911eb4"/>
-<circle cx="485.4" cy="594.8" r="3" fill="#911eb4"/>
-<circle cx="549.1" cy="609.9" r="3" fill="#911eb4"/>
-<circle cx="680.0" cy="627.9" r="3" fill="#911eb4"/>
-<circle cx="680.0" cy="627.9" r="4" fill="#911eb4" stroke="#fff"/>
+<text x="722" y="527" font-size="12" fill="#222">OZ Energia</text>
+<text x="932" y="527" font-size="12" fill="#222" text-anchor="end">1,914</text>
+<path d="M275.5,553.4 H358.8 V575.0 H423.9 V580.4 H488.3 V588.5 H558.6 V607.4 H680.0 V612.7 H680.0 V612.7" fill="none" stroke="#911eb4" stroke-width="2"/>
+<circle cx="358.8" cy="575.0" r="3" fill="#911eb4"/>
+<circle cx="423.9" cy="580.4" r="3" fill="#911eb4"/>
+<circle cx="488.3" cy="588.5" r="3" fill="#911eb4"/>
+<circle cx="558.6" cy="607.4" r="3" fill="#911eb4"/>
+<circle cx="680.0" cy="612.7" r="3" fill="#911eb4"/>
+<circle cx="680.0" cy="612.7" r="4" fill="#911eb4" stroke="#fff"/>
 <line x1="696" y1="542" x2="716" y2="542" stroke="#911eb4" stroke-width="3"/>
-<text x="722" y="546" font-size="12" fill="#222">PRIO (Marinha Grande)</text>
+<text x="722" y="546" font-size="12" fill="#222">INPAR ENERGY</text>
 <text x="932" y="546" font-size="12" fill="#222" text-anchor="end">1,969</text>
-<path d="M64.0,575.3 H169.8 V564.8 H228.1 V560.3 H297.9 V555.8 H358.5 V579.8 H412.1 V593.3 H485.4 V606.9 H553.0 V621.9 H612.9 V623.4 H616.0 V621.9 H621.5 V623.4 H680.0 V623.4" fill="none" stroke="#008080" stroke-width="2"/>
-<circle cx="169.8" cy="564.8" r="3" fill="#008080"/>
-<circle cx="228.1" cy="560.3" r="3" fill="#008080"/>
-<circle cx="297.9" cy="555.8" r="3" fill="#008080"/>
-<circle cx="358.5" cy="579.8" r="3" fill="#008080"/>
-<circle cx="412.1" cy="593.3" r="3" fill="#008080"/>
-<circle cx="485.4" cy="606.9" r="3" fill="#008080"/>
-<circle cx="553.0" cy="621.9" r="3" fill="#008080"/>
-<circle cx="612.9" cy="623.4" r="3" fill="#008080"/>
-<circle cx="616.0" cy="621.9" r="3" fill="#008080"/>
-<circle cx="621.5" cy="623.4" r="3" fill="#008080"/>
-<circle cx="680.0" cy="623.4" r="4" fill="#008080" stroke="#fff"/>
+<path d="M64.0,545.3 H64.0 V548.0 H99.4 V553.4 H162.2 V545.3 H225.9 V540.0 H291.2 V537.3 H354.7 V558.8 H416.6 V569.6 H480.0 V583.1 H542.8 V596.6 H672.0 V612.7 H680.0 V612.7" fill="none" stroke="#008080" stroke-width="2"/>
+<circle cx="64.0" cy="548.0" r="3" fill="#008080"/>
+<circle cx="99.4" cy="553.4" r="3" fill="#008080"/>
+<circle cx="162.2" cy="545.3" r="3" fill="#008080"/>
+<circle cx="225.9" cy="540.0" r="3" fill="#008080"/>
+<circle cx="291.2" cy="537.3" r="3" fill="#008080"/>
+<circle cx="354.7" cy="558.8" r="3" fill="#008080"/>
+<circle cx="416.6" cy="569.6" r="3" fill="#008080"/>
+<circle cx="480.0" cy="583.1" r="3" fill="#008080"/>
+<circle cx="542.8" cy="596.6" r="3" fill="#008080"/>
+<circle cx="672.0" cy="612.7" r="3" fill="#008080"/>
+<circle cx="680.0" cy="612.7" r="4" fill="#008080" stroke="#fff"/>
 <line x1="696" y1="561" x2="716" y2="561" stroke="#008080" stroke-width="3"/>
-<text x="722" y="565" font-size="12" fill="#222">PRIO (Leiria)</text>
-<text x="932" y="565" font-size="12" fill="#222" text-anchor="end">1,984</text>
-<path d="M278.3,561.8 H362.7 V585.8 H428.6 V591.8 H493.9 V600.8 H565.1 V621.9 H680.0 V621.9" fill="none" stroke="#9a6324" stroke-width="2"/>
-<circle cx="362.7" cy="585.8" r="3" fill="#9a6324"/>
-<circle cx="428.6" cy="591.8" r="3" fill="#9a6324"/>
-<circle cx="493.9" cy="600.8" r="3" fill="#9a6324"/>
-<circle cx="565.1" cy="621.9" r="3" fill="#9a6324"/>
-<circle cx="680.0" cy="621.9" r="4" fill="#9a6324" stroke="#fff"/>
+<text x="722" y="565" font-size="12" fill="#222">PRIO (Marinha Grande)</text>
+<text x="932" y="565" font-size="12" fill="#222" text-anchor="end">1,969</text>
+<path d="M64.0,565.6 H168.4 V556.1 H225.9 V552.1 H294.9 V548.0 H354.7 V569.6 H407.5 V581.7 H480.0 V593.9 H546.7 V607.4 H605.7 V608.7 H608.8 V607.4 H614.3 V608.7 H680.0 V608.7" fill="none" stroke="#9a6324" stroke-width="2"/>
+<circle cx="168.4" cy="556.1" r="3" fill="#9a6324"/>
+<circle cx="225.9" cy="552.1" r="3" fill="#9a6324"/>
+<circle cx="294.9" cy="548.0" r="3" fill="#9a6324"/>
+<circle cx="354.7" cy="569.6" r="3" fill="#9a6324"/>
+<circle cx="407.5" cy="581.7" r="3" fill="#9a6324"/>
+<circle cx="480.0" cy="593.9" r="3" fill="#9a6324"/>
+<circle cx="546.7" cy="607.4" r="3" fill="#9a6324"/>
+<circle cx="605.7" cy="608.7" r="3" fill="#9a6324"/>
+<circle cx="608.8" cy="607.4" r="3" fill="#9a6324"/>
+<circle cx="614.3" cy="608.7" r="3" fill="#9a6324"/>
+<circle cx="680.0" cy="608.7" r="4" fill="#9a6324" stroke="#fff"/>
 <line x1="696" y1="580" x2="716" y2="580" stroke="#9a6324" stroke-width="3"/>
-<text x="722" y="584" font-size="12" fill="#222">INPAR ENERGY</text>
-<text x="932" y="584" font-size="12" fill="#222" text-anchor="end">1,989</text>
-<path d="M64.0,534.7 H72.9 V516.7 H118.1 V534.7 H136.8 V516.7 H163.5 V506.2 H182.1 V524.2 H200.3 V506.2 H228.1 V501.7 H246.8 V519.7 H278.3 V501.7 H300.8 V495.7 H310.7 V513.7 H329.4 V495.7 H358.5 V519.7 H376.8 V537.7 H392.9 V519.7 H428.6 V537.7 H431.1 V534.7 H440.2 V552.8 H483.5 V534.7 H485.4 V545.3 H511.8 V546.8 H521.9 V549.8 H549.1 V566.3 H583.0 V569.3 H589.0 V567.8 H612.9 V569.3 H639.2 V566.3 H662.9 V563.3 H680.0 V585.8 H680.0 V585.8" fill="none" stroke="#800000" stroke-width="2"/>
-<circle cx="72.9" cy="516.7" r="3" fill="#800000"/>
-<circle cx="118.1" cy="534.7" r="3" fill="#800000"/>
-<circle cx="136.8" cy="516.7" r="3" fill="#800000"/>
-<circle cx="163.5" cy="506.2" r="3" fill="#800000"/>
-<circle cx="182.1" cy="524.2" r="3" fill="#800000"/>
-<circle cx="200.3" cy="506.2" r="3" fill="#800000"/>
-<circle cx="228.1" cy="501.7" r="3" fill="#800000"/>
-<circle cx="246.8" cy="519.7" r="3" fill="#800000"/>
-<circle cx="278.3" cy="501.7" r="3" fill="#800000"/>
-<circle cx="300.8" cy="495.7" r="3" fill="#800000"/>
-<circle cx="310.7" cy="513.7" r="3" fill="#800000"/>
-<circle cx="329.4" cy="495.7" r="3" fill="#800000"/>
-<circle cx="358.5" cy="519.7" r="3" fill="#800000"/>
-<circle cx="376.8" cy="537.7" r="3" fill="#800000"/>
-<circle cx="392.9" cy="519.7" r="3" fill="#800000"/>
-<circle cx="428.6" cy="537.7" r="3" fill="#800000"/>
-<circle cx="431.1" cy="534.7" r="3" fill="#800000"/>
-<circle cx="440.2" cy="552.8" r="3" fill="#800000"/>
-<circle cx="483.5" cy="534.7" r="3" fill="#800000"/>
-<circle cx="485.4" cy="545.3" r="3" fill="#800000"/>
-<circle cx="511.8" cy="546.8" r="3" fill="#800000"/>
-<circle cx="521.9" cy="549.8" r="3" fill="#800000"/>
-<circle cx="549.1" cy="566.3" r="3" fill="#800000"/>
-<circle cx="583.0" cy="569.3" r="3" fill="#800000"/>
-<circle cx="589.0" cy="567.8" r="3" fill="#800000"/>
-<circle cx="612.9" cy="569.3" r="3" fill="#800000"/>
-<circle cx="639.2" cy="566.3" r="3" fill="#800000"/>
-<circle cx="662.9" cy="563.3" r="3" fill="#800000"/>
-<circle cx="680.0" cy="585.8" r="3" fill="#800000"/>
-<circle cx="680.0" cy="585.8" r="4" fill="#800000" stroke="#fff"/>
+<text x="722" y="584" font-size="12" fill="#222">PRIO (Leiria)</text>
+<text x="932" y="584" font-size="12" fill="#222" text-anchor="end">1,984</text>
+<path d="M64.0,519.2 H86.2 V530.0 H105.9 V518.4 H157.7 V529.2 H168.4 V510.3 H215.1 V521.1 H234.7 V506.3 H280.3 V517.0 H297.7 V502.2 H340.3 V513.0 H358.8 V525.4 H401.8 V536.2 H423.9 V537.3 H469.6 V548.0 H488.3 V548.9 H492.1 V548.0 H531.8 V558.8 H552.1 V562.3 H597.0 V573.1 H614.3 V562.9 H661.0 V573.7 H680.0 V581.2 H680.0 V581.2" fill="none" stroke="#800000" stroke-width="2"/>
+<circle cx="86.2" cy="530.0" r="3" fill="#800000"/>
+<circle cx="105.9" cy="518.4" r="3" fill="#800000"/>
+<circle cx="157.7" cy="529.2" r="3" fill="#800000"/>
+<circle cx="168.4" cy="510.3" r="3" fill="#800000"/>
+<circle cx="215.1" cy="521.1" r="3" fill="#800000"/>
+<circle cx="234.7" cy="506.3" r="3" fill="#800000"/>
+<circle cx="280.3" cy="517.0" r="3" fill="#800000"/>
+<circle cx="297.7" cy="502.2" r="3" fill="#800000"/>
+<circle cx="340.3" cy="513.0" r="3" fill="#800000"/>
+<circle cx="358.8" cy="525.4" r="3" fill="#800000"/>
+<circle cx="401.8" cy="536.2" r="3" fill="#800000"/>
+<circle cx="423.9" cy="537.3" r="3" fill="#800000"/>
+<circle cx="469.6" cy="548.0" r="3" fill="#800000"/>
+<circle cx="488.3" cy="548.9" r="3" fill="#800000"/>
+<circle cx="492.1" cy="548.0" r="3" fill="#800000"/>
+<circle cx="531.8" cy="558.8" r="3" fill="#800000"/>
+<circle cx="552.1" cy="562.3" r="3" fill="#800000"/>
+<circle cx="597.0" cy="573.1" r="3" fill="#800000"/>
+<circle cx="614.3" cy="562.9" r="3" fill="#800000"/>
+<circle cx="661.0" cy="573.7" r="3" fill="#800000"/>
+<circle cx="680.0" cy="581.2" r="3" fill="#800000"/>
+<circle cx="680.0" cy="581.2" r="4" fill="#800000" stroke="#fff"/>
 <line x1="696" y1="599" x2="716" y2="599" stroke="#800000" stroke-width="3"/>
-<text x="722" y="603" font-size="12" fill="#222">REPSOL (Albergaria)</text>
-<text x="932" y="603" font-size="12" fill="#222" text-anchor="end">2,109</text>
-<path d="M64.0,523.6 H86.5 V535.6 H106.5 V522.7 H158.9 V534.7 H169.8 V513.7 H217.1 V525.7 H237.0 V509.2 H283.1 V521.2 H300.8 V504.7 H344.0 V516.7 H362.7 V530.5 H406.2 V542.5 H428.6 V543.7 H475.0 V555.8 H493.9 V556.7 H497.7 V555.8 H537.9 V567.8 H558.6 V571.7 H604.0 V583.7 H621.5 V572.3 H668.9 V584.3 H680.0 V584.3" fill="none" stroke="#808000" stroke-width="2"/>
-<circle cx="86.5" cy="535.6" r="3" fill="#808000"/>
-<circle cx="106.5" cy="522.7" r="3" fill="#808000"/>
-<circle cx="158.9" cy="534.7" r="3" fill="#808000"/>
-<circle cx="169.8" cy="513.7" r="3" fill="#808000"/>
-<circle cx="217.1" cy="525.7" r="3" fill="#808000"/>
-<circle cx="237.0" cy="509.2" r="3" fill="#808000"/>
-<circle cx="283.1" cy="521.2" r="3" fill="#808000"/>
-<circle cx="300.8" cy="504.7" r="3" fill="#808000"/>
-<circle cx="344.0" cy="516.7" r="3" fill="#808000"/>
-<circle cx="362.7" cy="530.5" r="3" fill="#808000"/>
-<circle cx="406.2" cy="542.5" r="3" fill="#808000"/>
-<circle cx="428.6" cy="543.7" r="3" fill="#808000"/>
-<circle cx="475.0" cy="555.8" r="3" fill="#808000"/>
-<circle cx="493.9" cy="556.7" r="3" fill="#808000"/>
-<circle cx="497.7" cy="555.8" r="3" fill="#808000"/>
-<circle cx="537.9" cy="567.8" r="3" fill="#808000"/>
-<circle cx="558.6" cy="571.7" r="3" fill="#808000"/>
-<circle cx="604.0" cy="583.7" r="3" fill="#808000"/>
-<circle cx="621.5" cy="572.3" r="3" fill="#808000"/>
-<circle cx="668.9" cy="584.3" r="3" fill="#808000"/>
-<circle cx="680.0" cy="584.3" r="4" fill="#808000" stroke="#fff"/>
+<text x="722" y="603" font-size="12" fill="#222">GALP (Embra)</text>
+<text x="932" y="603" font-size="12" fill="#222" text-anchor="end">2,086</text>
+<path d="M64.0,519.2 H86.2 V530.0 H105.9 V518.4 H157.7 V529.2 H168.4 V510.3 H215.1 V521.1 H234.7 V506.3 H280.3 V517.0 H297.7 V502.2 H340.3 V513.0 H358.8 V525.4 H401.8 V536.2 H423.9 V537.3 H469.6 V548.0 H488.3 V548.9 H492.1 V548.0 H531.8 V558.8 H552.1 V562.3 H597.0 V573.1 H614.3 V562.9 H661.0 V573.7 H680.0 V581.2 H680.0 V581.2" fill="none" stroke="#808000" stroke-width="2"/>
+<circle cx="86.2" cy="530.0" r="3" fill="#808000"/>
+<circle cx="105.9" cy="518.4" r="3" fill="#808000"/>
+<circle cx="157.7" cy="529.2" r="3" fill="#808000"/>
+<circle cx="168.4" cy="510.3" r="3" fill="#808000"/>
+<circle cx="215.1" cy="521.1" r="3" fill="#808000"/>
+<circle cx="234.7" cy="506.3" r="3" fill="#808000"/>
+<circle cx="280.3" cy="517.0" r="3" fill="#808000"/>
+<circle cx="297.7" cy="502.2" r="3" fill="#808000"/>
+<circle cx="340.3" cy="513.0" r="3" fill="#808000"/>
+<circle cx="358.8" cy="525.4" r="3" fill="#808000"/>
+<circle cx="401.8" cy="536.2" r="3" fill="#808000"/>
+<circle cx="423.9" cy="537.3" r="3" fill="#808000"/>
+<circle cx="469.6" cy="548.0" r="3" fill="#808000"/>
+<circle cx="488.3" cy="548.9" r="3" fill="#808000"/>
+<circle cx="492.1" cy="548.0" r="3" fill="#808000"/>
+<circle cx="531.8" cy="558.8" r="3" fill="#808000"/>
+<circle cx="552.1" cy="562.3" r="3" fill="#808000"/>
+<circle cx="597.0" cy="573.1" r="3" fill="#808000"/>
+<circle cx="614.3" cy="562.9" r="3" fill="#808000"/>
+<circle cx="661.0" cy="573.7" r="3" fill="#808000"/>
+<circle cx="680.0" cy="581.2" r="3" fill="#808000"/>
+<circle cx="680.0" cy="581.2" r="4" fill="#808000" stroke="#fff"/>
 <line x1="696" y1="618" x2="716" y2="618" stroke="#808000" stroke-width="3"/>
-<text x="722" y="622" font-size="12" fill="#222">GALP (Embra)</text>
-<text x="932" y="622" font-size="12" fill="#222" text-anchor="end">2,114</text>
-<path d="M64.0,523.6 H86.5 V535.6 H106.5 V522.7 H158.9 V534.7 H169.8 V513.7 H217.1 V525.7 H237.0 V509.2 H283.1 V521.2 H300.8 V504.7 H344.0 V516.7 H362.7 V530.5 H406.2 V542.5 H428.6 V543.7 H475.0 V555.8 H493.9 V556.7 H497.7 V555.8 H537.9 V567.8 H558.6 V571.7 H604.0 V583.7 H621.5 V572.3 H668.9 V584.3 H680.0 V584.3" fill="none" stroke="#000075" stroke-width="2"/>
-<circle cx="86.5" cy="535.6" r="3" fill="#000075"/>
-<circle cx="106.5" cy="522.7" r="3" fill="#000075"/>
-<circle cx="158.9" cy="534.7" r="3" fill="#000075"/>
-<circle cx="169.8" cy="513.7" r="3" fill="#000075"/>
-<circle cx="217.1" cy="525.7" r="3" fill="#000075"/>
-<circle cx="237.0" cy="509.2" r="3" fill="#000075"/>
-<circle cx="283.1" cy="521.2" r="3" fill="#000075"/>
-<circle cx="300.8" cy="504.7" r="3" fill="#000075"/>
-<circle cx="344.0" cy="516.7" r="3" fill="#000075"/>
-<circle cx="362.7" cy="530.5" r="3" fill="#000075"/>
-<circle cx="406.2" cy="542.5" r="3" fill="#000075"/>
-<circle cx="428.6" cy="543.7" r="3" fill="#000075"/>
-<circle cx="475.0" cy="555.8" r="3" fill="#000075"/>
-<circle cx="493.9" cy="556.7" r="3" fill="#000075"/>
-<circle cx="497.7" cy="555.8" r="3" fill="#000075"/>
-<circle cx="537.9" cy="567.8" r="3" fill="#000075"/>
-<circle cx="558.6" cy="571.7" r="3" fill="#000075"/>
-<circle cx="604.0" cy="583.7" r="3" fill="#000075"/>
-<circle cx="621.5" cy="572.3" r="3" fill="#000075"/>
-<circle cx="668.9" cy="584.3" r="3" fill="#000075"/>
-<circle cx="680.0" cy="584.3" r="4" fill="#000075" stroke="#fff"/>
+<text x="722" y="622" font-size="12" fill="#222">GALP (Marinha Grande)</text>
+<text x="932" y="622" font-size="12" fill="#222" text-anchor="end">2,086</text>
+<path d="M64.0,529.2 H72.8 V513.0 H117.4 V529.2 H135.9 V513.0 H162.2 V503.6 H180.6 V519.7 H198.5 V503.6 H225.9 V499.5 H244.5 V515.7 H275.5 V499.5 H297.7 V494.1 H307.5 V510.3 H326.0 V494.1 H354.7 V515.7 H372.7 V531.9 H388.6 V515.7 H423.9 V531.9 H426.3 V529.2 H435.3 V545.3 H478.1 V529.2 H480.0 V538.6 H505.9 V540.0 H516.0 V542.6 H542.8 V557.5 H576.3 V560.2 H582.1 V558.8 H605.7 V560.2 H631.7 V557.5 H655.1 V554.8 H672.0 V575.0 H680.0 V575.0" fill="none" stroke="#000075" stroke-width="2"/>
+<circle cx="72.8" cy="513.0" r="3" fill="#000075"/>
+<circle cx="117.4" cy="529.2" r="3" fill="#000075"/>
+<circle cx="135.9" cy="513.0" r="3" fill="#000075"/>
+<circle cx="162.2" cy="503.6" r="3" fill="#000075"/>
+<circle cx="180.6" cy="519.7" r="3" fill="#000075"/>
+<circle cx="198.5" cy="503.6" r="3" fill="#000075"/>
+<circle cx="225.9" cy="499.5" r="3" fill="#000075"/>
+<circle cx="244.5" cy="515.7" r="3" fill="#000075"/>
+<circle cx="275.5" cy="499.5" r="3" fill="#000075"/>
+<circle cx="297.7" cy="494.1" r="3" fill="#000075"/>
+<circle cx="307.5" cy="510.3" r="3" fill="#000075"/>
+<circle cx="326.0" cy="494.1" r="3" fill="#000075"/>
+<circle cx="354.7" cy="515.7" r="3" fill="#000075"/>
+<circle cx="372.7" cy="531.9" r="3" fill="#000075"/>
+<circle cx="388.6" cy="515.7" r="3" fill="#000075"/>
+<circle cx="423.9" cy="531.9" r="3" fill="#000075"/>
+<circle cx="426.3" cy="529.2" r="3" fill="#000075"/>
+<circle cx="435.3" cy="545.3" r="3" fill="#000075"/>
+<circle cx="478.1" cy="529.2" r="3" fill="#000075"/>
+<circle cx="480.0" cy="538.6" r="3" fill="#000075"/>
+<circle cx="505.9" cy="540.0" r="3" fill="#000075"/>
+<circle cx="516.0" cy="542.6" r="3" fill="#000075"/>
+<circle cx="542.8" cy="557.5" r="3" fill="#000075"/>
+<circle cx="576.3" cy="560.2" r="3" fill="#000075"/>
+<circle cx="582.1" cy="558.8" r="3" fill="#000075"/>
+<circle cx="605.7" cy="560.2" r="3" fill="#000075"/>
+<circle cx="631.7" cy="557.5" r="3" fill="#000075"/>
+<circle cx="655.1" cy="554.8" r="3" fill="#000075"/>
+<circle cx="672.0" cy="575.0" r="3" fill="#000075"/>
+<circle cx="680.0" cy="575.0" r="4" fill="#000075" stroke="#fff"/>
 <line x1="696" y1="637" x2="716" y2="637" stroke="#000075" stroke-width="3"/>
-<text x="722" y="641" font-size="12" fill="#222">GALP (Marinha Grande)</text>
-<text x="932" y="641" font-size="12" fill="#222" text-anchor="end">2,114</text>
-<path d="M64.0,498.7 H163.5 V489.7 H228.1 V485.2 H294.2 V480.6 H358.5 V506.2 H365.8 V504.7 H421.2 V516.7 H431.1 V515.2 H485.4 V528.7 H549.1 V548.3 H558.6 V545.3 H680.0 V566.3 H680.0 V566.3" fill="none" stroke="#d4a000" stroke-width="2"/>
-<circle cx="163.5" cy="489.7" r="3" fill="#d4a000"/>
-<circle cx="228.1" cy="485.2" r="3" fill="#d4a000"/>
-<circle cx="294.2" cy="480.6" r="3" fill="#d4a000"/>
-<circle cx="358.5" cy="506.2" r="3" fill="#d4a000"/>
-<circle cx="365.8" cy="504.7" r="3" fill="#d4a000"/>
-<circle cx="421.2" cy="516.7" r="3" fill="#d4a000"/>
-<circle cx="431.1" cy="515.2" r="3" fill="#d4a000"/>
-<circle cx="485.4" cy="528.7" r="3" fill="#d4a000"/>
-<circle cx="549.1" cy="548.3" r="3" fill="#d4a000"/>
-<circle cx="558.6" cy="545.3" r="3" fill="#d4a000"/>
-<circle cx="680.0" cy="566.3" r="3" fill="#d4a000"/>
-<circle cx="680.0" cy="566.3" r="4" fill="#d4a000" stroke="#fff"/>
+<text x="722" y="641" font-size="12" fill="#222">REPSOL (Albergaria)</text>
+<text x="932" y="641" font-size="12" fill="#222" text-anchor="end">2,109</text>
+<path d="M64.0,529.2 H72.8 V513.0 H117.4 V529.2 H135.9 V513.0 H162.2 V503.6 H180.6 V519.7 H198.5 V503.6 H225.9 V499.5 H247.2 V515.7 H275.5 V499.5 H294.9 V494.1 H307.5 V510.3 H326.0 V494.1 H358.8 V515.7 H372.7 V531.9 H388.6 V515.7 H419.9 V531.9 H430.1 V529.2 H439.0 V545.3 H453.0 V529.2 H483.7 V538.6 H498.6 V541.3 H525.2 V540.0 H546.7 V556.1 H576.3 V558.8 H582.1 V556.1 H605.7 V557.5 H636.4 V554.8 H680.0 V572.3 H680.0 V572.3" fill="none" stroke="#d4a000" stroke-width="2"/>
+<circle cx="72.8" cy="513.0" r="3" fill="#d4a000"/>
+<circle cx="117.4" cy="529.2" r="3" fill="#d4a000"/>
+<circle cx="135.9" cy="513.0" r="3" fill="#d4a000"/>
+<circle cx="162.2" cy="503.6" r="3" fill="#d4a000"/>
+<circle cx="180.6" cy="519.7" r="3" fill="#d4a000"/>
+<circle cx="198.5" cy="503.6" r="3" fill="#d4a000"/>
+<circle cx="225.9" cy="499.5" r="3" fill="#d4a000"/>
+<circle cx="247.2" cy="515.7" r="3" fill="#d4a000"/>
+<circle cx="275.5" cy="499.5" r="3" fill="#d4a000"/>
+<circle cx="294.9" cy="494.1" r="3" fill="#d4a000"/>
+<circle cx="307.5" cy="510.3" r="3" fill="#d4a000"/>
+<circle cx="326.0" cy="494.1" r="3" fill="#d4a000"/>
+<circle cx="358.8" cy="515.7" r="3" fill="#d4a000"/>
+<circle cx="372.7" cy="531.9" r="3" fill="#d4a000"/>
+<circle cx="388.6" cy="515.7" r="3" fill="#d4a000"/>
+<circle cx="419.9" cy="531.9" r="3" fill="#d4a000"/>
+<circle cx="430.1" cy="529.2" r="3" fill="#d4a000"/>
+<circle cx="439.0" cy="545.3" r="3" fill="#d4a000"/>
+<circle cx="453.0" cy="529.2" r="3" fill="#d4a000"/>
+<circle cx="483.7" cy="538.6" r="3" fill="#d4a000"/>
+<circle cx="498.6" cy="541.3" r="3" fill="#d4a000"/>
+<circle cx="525.2" cy="540.0" r="3" fill="#d4a000"/>
+<circle cx="546.7" cy="556.1" r="3" fill="#d4a000"/>
+<circle cx="576.3" cy="558.8" r="3" fill="#d4a000"/>
+<circle cx="582.1" cy="556.1" r="3" fill="#d4a000"/>
+<circle cx="605.7" cy="557.5" r="3" fill="#d4a000"/>
+<circle cx="636.4" cy="554.8" r="3" fill="#d4a000"/>
+<circle cx="680.0" cy="572.3" r="3" fill="#d4a000"/>
+<circle cx="680.0" cy="572.3" r="4" fill="#d4a000" stroke="#fff"/>
 <line x1="696" y1="656" x2="716" y2="656" stroke="#d4a000" stroke-width="3"/>
-<text x="722" y="660" font-size="12" fill="#222">BP (Embra)</text>
-<text x="932" y="660" font-size="12" fill="#222" text-anchor="end">2,174</text>
-<path d="M64.0,498.7 H163.5 V489.7 H228.1 V485.2 H294.2 V480.6 H358.5 V506.2 H365.8 V504.7 H421.2 V516.7 H431.1 V515.2 H485.4 V528.7 H549.1 V548.3 H558.6 V545.3 H680.0 V566.3 H680.0 V566.3" fill="none" stroke="#46a0c8" stroke-width="2"/>
-<circle cx="163.5" cy="489.7" r="3" fill="#46a0c8"/>
-<circle cx="228.1" cy="485.2" r="3" fill="#46a0c8"/>
-<circle cx="294.2" cy="480.6" r="3" fill="#46a0c8"/>
-<circle cx="358.5" cy="506.2" r="3" fill="#46a0c8"/>
-<circle cx="365.8" cy="504.7" r="3" fill="#46a0c8"/>
-<circle cx="421.2" cy="516.7" r="3" fill="#46a0c8"/>
-<circle cx="431.1" cy="515.2" r="3" fill="#46a0c8"/>
-<circle cx="485.4" cy="528.7" r="3" fill="#46a0c8"/>
-<circle cx="549.1" cy="548.3" r="3" fill="#46a0c8"/>
-<circle cx="558.6" cy="545.3" r="3" fill="#46a0c8"/>
-<circle cx="680.0" cy="566.3" r="3" fill="#46a0c8"/>
-<circle cx="680.0" cy="566.3" r="4" fill="#46a0c8" stroke="#fff"/>
+<text x="722" y="660" font-size="12" fill="#222">REPSOL (R. Mc)</text>
+<text x="932" y="660" font-size="12" fill="#222" text-anchor="end">2,119</text>
+<path d="M64.0,496.8 H171.7 V488.7 H275.5 V484.7 H300.5 V480.6 H361.8 V503.6 H426.3 V513.0 H488.3 V523.8 H566.5 V541.3 H622.4 V538.6 H680.0 V557.5 H680.0 V557.5" fill="none" stroke="#46a0c8" stroke-width="2"/>
+<circle cx="171.7" cy="488.7" r="3" fill="#46a0c8"/>
+<circle cx="275.5" cy="484.7" r="3" fill="#46a0c8"/>
+<circle cx="300.5" cy="480.6" r="3" fill="#46a0c8"/>
+<circle cx="361.8" cy="503.6" r="3" fill="#46a0c8"/>
+<circle cx="426.3" cy="513.0" r="3" fill="#46a0c8"/>
+<circle cx="488.3" cy="523.8" r="3" fill="#46a0c8"/>
+<circle cx="566.5" cy="541.3" r="3" fill="#46a0c8"/>
+<circle cx="622.4" cy="538.6" r="3" fill="#46a0c8"/>
+<circle cx="680.0" cy="557.5" r="3" fill="#46a0c8"/>
+<circle cx="680.0" cy="557.5" r="4" fill="#46a0c8" stroke="#fff"/>
 <line x1="696" y1="675" x2="716" y2="675" stroke="#46a0c8" stroke-width="3"/>
-<text x="722" y="679" font-size="12" fill="#222">BP (Marinha Grande)</text>
+<text x="722" y="679" font-size="12" fill="#222">PINGO DOCE</text>
 <text x="932" y="679" font-size="12" fill="#222" text-anchor="end">2,174</text>
-<path d="M64.0,534.7 H72.9 V516.7 H118.1 V534.7 H136.8 V516.7 H163.5 V506.2 H182.1 V524.2 H200.3 V506.2 H228.1 V501.7 H249.7 V519.7 H278.3 V501.7 H297.9 V495.7 H310.7 V513.7 H329.4 V495.7 H362.7 V519.7 H376.8 V537.7 H392.9 V519.7 H424.5 V537.7 H434.9 V534.7 H443.9 V552.8 H458.1 V534.7 H489.3 V545.3 H504.3 V548.3 H531.3 V546.8 H553.0 V564.8 H583.0 V567.8 H589.0 V564.8 H612.9 V566.3 H644.0 V563.3 H680.0 V563.3" fill="none" stroke="#f032e6" stroke-width="2"/>
-<circle cx="72.9" cy="516.7" r="3" fill="#f032e6"/>
-<circle cx="118.1" cy="534.7" r="3" fill="#f032e6"/>
-<circle cx="136.8" cy="516.7" r="3" fill="#f032e6"/>
-<circle cx="163.5" cy="506.2" r="3" fill="#f032e6"/>
-<circle cx="182.1" cy="524.2" r="3" fill="#f032e6"/>
-<circle cx="200.3" cy="506.2" r="3" fill="#f032e6"/>
-<circle cx="228.1" cy="501.7" r="3" fill="#f032e6"/>
-<circle cx="249.7" cy="519.7" r="3" fill="#f032e6"/>
-<circle cx="278.3" cy="501.7" r="3" fill="#f032e6"/>
-<circle cx="297.9" cy="495.7" r="3" fill="#f032e6"/>
-<circle cx="310.7" cy="513.7" r="3" fill="#f032e6"/>
-<circle cx="329.4" cy="495.7" r="3" fill="#f032e6"/>
-<circle cx="362.7" cy="519.7" r="3" fill="#f032e6"/>
-<circle cx="376.8" cy="537.7" r="3" fill="#f032e6"/>
-<circle cx="392.9" cy="519.7" r="3" fill="#f032e6"/>
-<circle cx="424.5" cy="537.7" r="3" fill="#f032e6"/>
-<circle cx="434.9" cy="534.7" r="3" fill="#f032e6"/>
-<circle cx="443.9" cy="552.8" r="3" fill="#f032e6"/>
-<circle cx="458.1" cy="534.7" r="3" fill="#f032e6"/>
-<circle cx="489.3" cy="545.3" r="3" fill="#f032e6"/>
-<circle cx="504.3" cy="548.3" r="3" fill="#f032e6"/>
-<circle cx="531.3" cy="546.8" r="3" fill="#f032e6"/>
-<circle cx="553.0" cy="564.8" r="3" fill="#f032e6"/>
-<circle cx="583.0" cy="567.8" r="3" fill="#f032e6"/>
-<circle cx="589.0" cy="564.8" r="3" fill="#f032e6"/>
-<circle cx="612.9" cy="566.3" r="3" fill="#f032e6"/>
-<circle cx="644.0" cy="563.3" r="3" fill="#f032e6"/>
-<circle cx="680.0" cy="563.3" r="4" fill="#f032e6" stroke="#fff"/>
+<path d="M64.0,496.8 H162.2 V488.7 H225.9 V484.7 H291.2 V480.6 H354.7 V503.6 H361.8 V502.2 H416.6 V513.0 H426.3 V511.6 H480.0 V523.8 H542.8 V541.3 H552.1 V538.6 H672.0 V557.5 H680.0 V556.1 H680.0 V556.1" fill="none" stroke="#f032e6" stroke-width="2"/>
+<circle cx="162.2" cy="488.7" r="3" fill="#f032e6"/>
+<circle cx="225.9" cy="484.7" r="3" fill="#f032e6"/>
+<circle cx="291.2" cy="480.6" r="3" fill="#f032e6"/>
+<circle cx="354.7" cy="503.6" r="3" fill="#f032e6"/>
+<circle cx="361.8" cy="502.2" r="3" fill="#f032e6"/>
+<circle cx="416.6" cy="513.0" r="3" fill="#f032e6"/>
+<circle cx="426.3" cy="511.6" r="3" fill="#f032e6"/>
+<circle cx="480.0" cy="523.8" r="3" fill="#f032e6"/>
+<circle cx="542.8" cy="541.3" r="3" fill="#f032e6"/>
+<circle cx="552.1" cy="538.6" r="3" fill="#f032e6"/>
+<circle cx="672.0" cy="557.5" r="3" fill="#f032e6"/>
+<circle cx="680.0" cy="556.1" r="3" fill="#f032e6"/>
+<circle cx="680.0" cy="556.1" r="4" fill="#f032e6" stroke="#fff"/>
 <line x1="696" y1="694" x2="716" y2="694" stroke="#f032e6" stroke-width="3"/>
-<text x="722" y="698" font-size="12" fill="#222">REPSOL (R. Mc)</text>
-<text x="932" y="698" font-size="12" fill="#222" text-anchor="end">2,184</text>
-<path d="M64.0,534.7 H72.9 V516.7 H118.1 V534.7 H136.8 V516.7 H163.5 V506.2 H182.1 V524.2 H200.3 V506.2 H228.1 V501.7 H246.8 V519.7 H278.3 V501.7 H294.2 V495.7 H316.8 V513.7 H329.4 V495.7 H358.5 V519.7 H376.8 V537.7 H392.9 V519.7 H421.2 V540.4 H431.1 V534.7 H443.9 V552.8 H458.1 V534.7 H485.4 V545.3 H504.3 V548.3 H525.2 V545.3 H528.7 V548.3 H531.3 V546.8 H549.1 V564.8 H583.0 V561.8 H589.0 V564.8 H612.9 V566.3 H644.0 V563.3 H680.0 V563.3" fill="none" stroke="#555555" stroke-width="2"/>
-<circle cx="72.9" cy="516.7" r="3" fill="#555555"/>
-<circle cx="118.1" cy="534.7" r="3" fill="#555555"/>
-<circle cx="136.8" cy="516.7" r="3" fill="#555555"/>
-<circle cx="163.5" cy="506.2" r="3" fill="#555555"/>
-<circle cx="182.1" cy="524.2" r="3" fill="#555555"/>
-<circle cx="200.3" cy="506.2" r="3" fill="#555555"/>
-<circle cx="228.1" cy="501.7" r="3" fill="#555555"/>
-<circle cx="246.8" cy="519.7" r="3" fill="#555555"/>
-<circle cx="278.3" cy="501.7" r="3" fill="#555555"/>
-<circle cx="294.2" cy="495.7" r="3" fill="#555555"/>
-<circle cx="316.8" cy="513.7" r="3" fill="#555555"/>
-<circle cx="329.4" cy="495.7" r="3" fill="#555555"/>
-<circle cx="358.5" cy="519.7" r="3" fill="#555555"/>
-<circle cx="376.8" cy="537.7" r="3" fill="#555555"/>
-<circle cx="392.9" cy="519.7" r="3" fill="#555555"/>
-<circle cx="421.2" cy="540.4" r="3" fill="#555555"/>
-<circle cx="431.1" cy="534.7" r="3" fill="#555555"/>
-<circle cx="443.9" cy="552.8" r="3" fill="#555555"/>
-<circle cx="458.1" cy="534.7" r="3" fill="#555555"/>
-<circle cx="485.4" cy="545.3" r="3" fill="#555555"/>
-<circle cx="504.3" cy="548.3" r="3" fill="#555555"/>
-<circle cx="525.2" cy="545.3" r="3" fill="#555555"/>
-<circle cx="528.7" cy="548.3" r="3" fill="#555555"/>
-<circle cx="531.3" cy="546.8" r="3" fill="#555555"/>
-<circle cx="549.1" cy="564.8" r="3" fill="#555555"/>
-<circle cx="583.0" cy="561.8" r="3" fill="#555555"/>
-<circle cx="589.0" cy="564.8" r="3" fill="#555555"/>
-<circle cx="612.9" cy="566.3" r="3" fill="#555555"/>
-<circle cx="644.0" cy="563.3" r="3" fill="#555555"/>
-<circle cx="680.0" cy="563.3" r="4" fill="#555555" stroke="#fff"/>
+<text x="722" y="698" font-size="12" fill="#222">BP (Embra)</text>
+<text x="932" y="698" font-size="12" fill="#222" text-anchor="end">2,179</text>
+<path d="M64.0,496.8 H162.2 V488.7 H225.9 V484.7 H291.2 V480.6 H354.7 V503.6 H361.8 V502.2 H416.6 V513.0 H426.3 V511.6 H480.0 V523.8 H542.8 V541.3 H552.1 V538.6 H672.0 V557.5 H680.0 V556.1 H680.0 V556.1" fill="none" stroke="#555555" stroke-width="2"/>
+<circle cx="162.2" cy="488.7" r="3" fill="#555555"/>
+<circle cx="225.9" cy="484.7" r="3" fill="#555555"/>
+<circle cx="291.2" cy="480.6" r="3" fill="#555555"/>
+<circle cx="354.7" cy="503.6" r="3" fill="#555555"/>
+<circle cx="361.8" cy="502.2" r="3" fill="#555555"/>
+<circle cx="416.6" cy="513.0" r="3" fill="#555555"/>
+<circle cx="426.3" cy="511.6" r="3" fill="#555555"/>
+<circle cx="480.0" cy="523.8" r="3" fill="#555555"/>
+<circle cx="542.8" cy="541.3" r="3" fill="#555555"/>
+<circle cx="552.1" cy="538.6" r="3" fill="#555555"/>
+<circle cx="672.0" cy="557.5" r="3" fill="#555555"/>
+<circle cx="680.0" cy="556.1" r="3" fill="#555555"/>
+<circle cx="680.0" cy="556.1" r="4" fill="#555555" stroke="#fff"/>
 <line x1="696" y1="713" x2="716" y2="713" stroke="#555555" stroke-width="3"/>
-<text x="722" y="717" font-size="12" fill="#222">REPSOL (R. Videiro)</text>
-<text x="932" y="717" font-size="12" fill="#222" text-anchor="end">2,184</text>
-<path d="M64.0,498.7 H173.1 V489.7 H278.3 V485.2 H303.6 V480.6 H365.8 V506.2 H431.1 V516.7 H493.9 V528.7 H573.1 V548.3 H629.8 V545.3 H680.0 V545.3" fill="none" stroke="#2e8b57" stroke-width="2"/>
-<circle cx="173.1" cy="489.7" r="3" fill="#2e8b57"/>
-<circle cx="278.3" cy="485.2" r="3" fill="#2e8b57"/>
-<circle cx="303.6" cy="480.6" r="3" fill="#2e8b57"/>
-<circle cx="365.8" cy="506.2" r="3" fill="#2e8b57"/>
-<circle cx="431.1" cy="516.7" r="3" fill="#2e8b57"/>
-<circle cx="493.9" cy="528.7" r="3" fill="#2e8b57"/>
-<circle cx="573.1" cy="548.3" r="3" fill="#2e8b57"/>
-<circle cx="629.8" cy="545.3" r="3" fill="#2e8b57"/>
-<circle cx="680.0" cy="545.3" r="4" fill="#2e8b57" stroke="#fff"/>
+<text x="722" y="717" font-size="12" fill="#222">BP (Marinha Grande)</text>
+<text x="932" y="717" font-size="12" fill="#222" text-anchor="end">2,179</text>
+<path d="M64.0,529.2 H72.8 V513.0 H117.4 V529.2 H135.9 V513.0 H162.2 V503.6 H180.6 V519.7 H198.5 V503.6 H225.9 V499.5 H244.5 V515.7 H275.5 V499.5 H291.2 V494.1 H313.5 V510.3 H326.0 V494.1 H354.7 V515.7 H372.7 V531.9 H388.6 V515.7 H416.6 V534.3 H426.3 V529.2 H439.0 V545.3 H453.0 V529.2 H480.0 V538.6 H498.6 V541.3 H519.2 V538.6 H522.7 V541.3 H525.2 V540.0 H542.8 V556.1 H576.3 V553.4 H582.1 V556.1 H605.7 V557.5 H636.4 V554.8 H680.0 V554.8" fill="none" stroke="#2e8b57" stroke-width="2"/>
+<circle cx="72.8" cy="513.0" r="3" fill="#2e8b57"/>
+<circle cx="117.4" cy="529.2" r="3" fill="#2e8b57"/>
+<circle cx="135.9" cy="513.0" r="3" fill="#2e8b57"/>
+<circle cx="162.2" cy="503.6" r="3" fill="#2e8b57"/>
+<circle cx="180.6" cy="519.7" r="3" fill="#2e8b57"/>
+<circle cx="198.5" cy="503.6" r="3" fill="#2e8b57"/>
+<circle cx="225.9" cy="499.5" r="3" fill="#2e8b57"/>
+<circle cx="244.5" cy="515.7" r="3" fill="#2e8b57"/>
+<circle cx="275.5" cy="499.5" r="3" fill="#2e8b57"/>
+<circle cx="291.2" cy="494.1" r="3" fill="#2e8b57"/>
+<circle cx="313.5" cy="510.3" r="3" fill="#2e8b57"/>
+<circle cx="326.0" cy="494.1" r="3" fill="#2e8b57"/>
+<circle cx="354.7" cy="515.7" r="3" fill="#2e8b57"/>
+<circle cx="372.7" cy="531.9" r="3" fill="#2e8b57"/>
+<circle cx="388.6" cy="515.7" r="3" fill="#2e8b57"/>
+<circle cx="416.6" cy="534.3" r="3" fill="#2e8b57"/>
+<circle cx="426.3" cy="529.2" r="3" fill="#2e8b57"/>
+<circle cx="439.0" cy="545.3" r="3" fill="#2e8b57"/>
+<circle cx="453.0" cy="529.2" r="3" fill="#2e8b57"/>
+<circle cx="480.0" cy="538.6" r="3" fill="#2e8b57"/>
+<circle cx="498.6" cy="541.3" r="3" fill="#2e8b57"/>
+<circle cx="519.2" cy="538.6" r="3" fill="#2e8b57"/>
+<circle cx="522.7" cy="541.3" r="3" fill="#2e8b57"/>
+<circle cx="525.2" cy="540.0" r="3" fill="#2e8b57"/>
+<circle cx="542.8" cy="556.1" r="3" fill="#2e8b57"/>
+<circle cx="576.3" cy="553.4" r="3" fill="#2e8b57"/>
+<circle cx="582.1" cy="556.1" r="3" fill="#2e8b57"/>
+<circle cx="605.7" cy="557.5" r="3" fill="#2e8b57"/>
+<circle cx="636.4" cy="554.8" r="3" fill="#2e8b57"/>
+<circle cx="680.0" cy="554.8" r="4" fill="#2e8b57" stroke="#fff"/>
 <line x1="696" y1="732" x2="716" y2="732" stroke="#2e8b57" stroke-width="3"/>
-<text x="722" y="736" font-size="12" fill="#222">PINGO DOCE</text>
-<text x="932" y="736" font-size="12" fill="#222" text-anchor="end">2,244</text>
+<text x="722" y="736" font-size="12" fill="#222">REPSOL (R. Videiro)</text>
+<text x="932" y="736" font-size="12" fill="#222" text-anchor="end">2,184</text>
 </svg>
