@@ -240,6 +240,31 @@
   "lon": -8.816806,
   "morada": "R. Dr. João Soares, Fração APorto Moniz"
  },
+ "66596": {
+  "nome": "REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva)",
+  "aviso": "REPSOL (R. Mc)",
+  "precos": {
+   "Gasóleo simples": [
+    "2,044 €/litro",
+    "16-12-2026 00:00"
+   ],
+   "Gasóleo especial": [
+    "2,114 €/litro",
+    "16-12-2026 00:00"
+   ],
+   "Gasolina simples 95": [
+    "1,924 €/litro",
+    "16-12-2026 00:00"
+   ],
+   "Gasolina especial 95": [
+    "1,974 €/litro",
+    "16-12-2026 00:00"
+   ]
+  },
+  "lat": 39.73495,
+  "lon": -8.93242,
+  "morada": "EN 242 Km 13,7"
+ },
  "66582": {
   "nome": "REPSOL E.S. MAR. GRANDE - ROTUNDA (Marinha Grande)",
   "aviso": "REPSOL (R. Videiro)",
@@ -268,31 +293,6 @@
   "lat": 39.74714,
   "lon": -8.93429,
   "morada": "Praceta do Vidreiro nº 12"
- },
- "66596": {
-  "nome": "REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva)",
-  "aviso": "REPSOL (R. Mc)",
-  "precos": {
-   "Gasóleo simples": [
-    "2,044 €/litro",
-    "16-12-2026 00:00"
-   ],
-   "Gasóleo especial": [
-    "2,114 €/litro",
-    "16-12-2026 00:00"
-   ],
-   "Gasolina simples 95": [
-    "1,924 €/litro",
-    "16-12-2026 00:00"
-   ],
-   "Gasolina especial 95": [
-    "1,974 €/litro",
-    "16-12-2026 00:00"
-   ]
-  },
-  "lat": 39.73495,
-  "lon": -8.93242,
-  "morada": "EN 242 Km 13,7"
  },
  "65416": {
   "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",
@@ -425,7 +425,7 @@
  },
  "_meta": {
   "falhas": {},
-  "ultimo_resumo": "2026-12-13",
+  "ultimo_resumo": "2026-12-16",
   "isp_vistos": [
    "atualizacao isp | preco dos combustiveis na proxima semana (5 a 11 de outubro)",
    "preco dos combustiveis na proxima semana (12 a 18 de outubro)",
@@ -1185,7 +1185,6 @@
     }
    }
   },
-  "pagina_versao": "70f070d5",
-  "ultimo_grafico": "2026-12-16"
+  "pagina_versao": "70f070d5"
  }
 }
