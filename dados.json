@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17 16:37",
+ "atualizado": "2026-12-18 00:45",
  "grupos": {
   "Gasóleo simples": {
    "mais_barato": {
@@ -172,7 +172,7 @@
     "preco": 1.639,
     "preco_texto": "1,639"
    },
-   "media": 1.861,
+   "media": 1.863,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -221,18 +221,18 @@
     },
     {
      "posto": "REPSOL (Albergaria)",
-     "preco": 1.924,
-     "preco_texto": "1,924"
+     "preco": 1.934,
+     "preco_texto": "1,934"
     },
     {
      "posto": "REPSOL (R. Mc)",
-     "preco": 1.924,
-     "preco_texto": "1,924"
+     "preco": 1.934,
+     "preco_texto": "1,934"
     },
     {
      "posto": "REPSOL (R. Videiro)",
-     "preco": 1.924,
-     "preco_texto": "1,924"
+     "preco": 1.934,
+     "preco_texto": "1,934"
     },
     {
      "posto": "BP (Embra)",
@@ -262,7 +262,7 @@
     "preco": 1.679,
     "preco_texto": "1,679"
    },
-   "media": 1.91,
+   "media": 1.913,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -281,18 +281,18 @@
     },
     {
      "posto": "REPSOL (Albergaria)",
-     "preco": 1.974,
-     "preco_texto": "1,974"
+     "preco": 1.984,
+     "preco_texto": "1,984"
     },
     {
      "posto": "REPSOL (R. Mc)",
-     "preco": 1.974,
-     "preco_texto": "1,974"
+     "preco": 1.984,
+     "preco_texto": "1,984"
     },
     {
      "posto": "REPSOL (R. Videiro)",
-     "preco": 1.974,
-     "preco_texto": "1,974"
+     "preco": 1.984,
+     "preco_texto": "1,984"
     },
     {
      "posto": "GALP (Embra)",
@@ -312,7 +312,7 @@
     "preco": 1.959,
     "preco_texto": "1,959"
    },
-   "media": 2.101,
+   "media": 2.103,
    "postos": [
     {
      "posto": "INPAR ENERGY",
@@ -336,13 +336,13 @@
     },
     {
      "posto": "REPSOL (Albergaria)",
-     "preco": 2.144,
-     "preco_texto": "2,144"
+     "preco": 2.154,
+     "preco_texto": "2,154"
     },
     {
      "posto": "REPSOL (R. Videiro)",
-     "preco": 2.144,
-     "preco_texto": "2,144"
+     "preco": 2.154,
+     "preco_texto": "2,154"
     },
     {
      "posto": "PINGO DOCE",
