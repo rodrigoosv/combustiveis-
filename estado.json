@@ -5,19 +5,19 @@
   "precos": {
    "GPL Auto": [
     "0,930 €/litro",
-    "11-12-2026 19:30"
+    "18-12-2026 12:00"
    ],
    "Gasóleo simples": [
     "1,791 €/litro",
-    "11-12-2026 19:30"
+    "18-12-2026 12:00"
    ],
    "Gasóleo especial": [
     "1,831 €/litro",
-    "11-12-2026 19:30"
+    "18-12-2026 12:00"
    ],
    "Gasolina simples 95": [
     "1,651 €/litro",
-    "11-12-2026 19:30"
+    "18-12-2026 12:00"
    ]
   },
   "lat": 39.750379,
@@ -166,7 +166,7 @@
   "morada": "Av. José Gregório"
  },
  "78233": {
-  "nome": "PINGO DOCE PD LEIRIA MARRAZES (Marrazes - Rego de Água)",
+  "nome": "PINGO DOCE PD LEIRIA MARRAZES (Leiria)",
   "aviso": "PINGO DOCE",
   "precos": {
    "Gasóleo simples": [
@@ -188,7 +188,7 @@
   },
   "lat": 39.76125,
   "lon": -8.82138,
-  "morada": "Rua 25 de Abril"
+  "morada": "Rua 25 de Abril - Rego d' Água"
  },
  "95309": {
   "nome": "OZ ENERGIA - MARINHA GRANDE (Amieirinha)",
@@ -425,7 +425,7 @@
  },
  "_meta": {
   "falhas": {},
-  "ultimo_resumo": "2026-12-17",
+  "ultimo_resumo": "2026-12-18",
   "isp_vistos": [
    "atualizacao isp | preco dos combustiveis na proxima semana (5 a 11 de outubro)",
    "preco dos combustiveis na proxima semana (12 a 18 de outubro)",
@@ -448,7 +448,8 @@
    "preco dos combustiveis na proxima semana (7 a 13 de dezembro)",
    "atualizacao isp | preco dos combustiveis na proxima semana (7 a 13 de dezembro)",
    "preco dos combustiveis na proxima semana (14 a 20 de dezembro)",
-   "atualizacao isp | preco dos combustiveis na proxima semana (14 a 20 de dezembro)"
+   "atualizacao isp | preco dos combustiveis na proxima semana (14 a 20 de dezembro)",
+   "preco dos combustiveis na proxima semana (21 a 27 de dezembro)"
   ],
   "extremos_desde": "2026-10-09",
   "extremos": {
@@ -1185,6 +1186,7 @@
     }
    }
   },
-  "pagina_versao": "70f070d5"
+  "pagina_versao": "70f070d5",
+  "ultimo_grafico": "2026-12-18"
  }
 }
