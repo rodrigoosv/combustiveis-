@@ -449,7 +449,8 @@
    "atualizacao isp | preco dos combustiveis na proxima semana (7 a 13 de dezembro)",
    "preco dos combustiveis na proxima semana (14 a 20 de dezembro)",
    "atualizacao isp | preco dos combustiveis na proxima semana (14 a 20 de dezembro)",
-   "preco dos combustiveis na proxima semana (21 a 27 de dezembro)"
+   "preco dos combustiveis na proxima semana (21 a 27 de dezembro)",
+   "atualizacao isp | preco dos combustiveis na proxima semana (21 a 27 de dezembro)"
   ],
   "extremos_desde": "2026-10-09",
   "extremos": {
@@ -1186,6 +1187,7 @@
     }
    }
   },
-  "pagina_versao": "70f070d5"
+  "pagina_versao": "70f070d5",
+  "ultimo_grafico": "2026-12-19"
  }
 }
