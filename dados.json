@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19 02:13",
+ "atualizado": "2026-12-19 14:13",
  "grupos": {
   "Gasóleo simples": {
    "mais_barato": {
@@ -7,7 +7,7 @@
     "preco": 1.719,
     "preco_texto": "1,719"
    },
-   "media": 1.955,
+   "media": 1.949,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -46,13 +46,13 @@
     },
     {
      "posto": "GALP (Embra)",
-     "preco": 2.036,
-     "preco_texto": "2,036"
+     "preco": 1.996,
+     "preco_texto": "1,996"
     },
     {
      "posto": "GALP (Marinha Grande)",
-     "preco": 2.036,
-     "preco_texto": "2,036"
+     "preco": 1.996,
+     "preco_texto": "1,996"
     },
     {
      "posto": "BP (Embra)",
@@ -87,7 +87,7 @@
     "preco": 1.759,
     "preco_texto": "1,759"
    },
-   "media": 2.02,
+   "media": 2.015,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -126,13 +126,13 @@
     },
     {
      "posto": "GALP (Embra)",
-     "preco": 2.086,
-     "preco_texto": "2,086"
+     "preco": 2.046,
+     "preco_texto": "2,046"
     },
     {
      "posto": "GALP (Marinha Grande)",
-     "preco": 2.086,
-     "preco_texto": "2,086"
+     "preco": 2.046,
+     "preco_texto": "2,046"
     },
     {
      "posto": "REPSOL (Albergaria)",
@@ -172,7 +172,7 @@
     "preco": 1.639,
     "preco_texto": "1,639"
    },
-   "media": 1.862,
+   "media": 1.857,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -210,6 +210,16 @@
      "preco_texto": "1,884"
     },
     {
+     "posto": "GALP (Embra)",
+     "preco": 1.904,
+     "preco_texto": "1,904"
+    },
+    {
+     "posto": "GALP (Marinha Grande)",
+     "preco": 1.904,
+     "preco_texto": "1,904"
+    },
+    {
      "posto": "ALVES BANDEIRA",
      "preco": 1.909,
      "preco_texto": "1,909"
@@ -243,16 +253,6 @@
      "posto": "BP (Marinha Grande)",
      "preco": 1.944,
      "preco_texto": "1,944"
-    },
-    {
-     "posto": "GALP (Embra)",
-     "preco": 1.944,
-     "preco_texto": "1,944"
-    },
-    {
-     "posto": "GALP (Marinha Grande)",
-     "preco": 1.944,
-     "preco_texto": "1,944"
     }
    ]
   },
@@ -262,7 +262,7 @@
     "preco": 1.679,
     "preco_texto": "1,679"
    },
-   "media": 1.912,
+   "media": 1.902,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -280,6 +280,16 @@
      "preco_texto": "1,869"
     },
     {
+     "posto": "GALP (Embra)",
+     "preco": 1.954,
+     "preco_texto": "1,954"
+    },
+    {
+     "posto": "GALP (Marinha Grande)",
+     "preco": 1.954,
+     "preco_texto": "1,954"
+    },
+    {
      "posto": "REPSOL (R. Mc)",
      "preco": 1.979,
      "preco_texto": "1,979"
@@ -293,16 +303,6 @@
      "posto": "REPSOL (Albergaria)",
      "preco": 1.984,
      "preco_texto": "1,984"
-    },
-    {
-     "posto": "GALP (Embra)",
-     "preco": 1.994,
-     "preco_texto": "1,994"
-    },
-    {
-     "posto": "GALP (Marinha Grande)",
-     "preco": 1.994,
-     "preco_texto": "1,994"
     }
    ]
   },
@@ -312,7 +312,7 @@
     "preco": 1.959,
     "preco_texto": "1,959"
    },
-   "media": 2.103,
+   "media": 2.099,
    "postos": [
     {
      "posto": "INPAR ENERGY",
@@ -333,6 +333,11 @@
      "posto": "ALVES BANDEIRA",
      "preco": 2.079,
      "preco_texto": "2,079"
+    },
+    {
+     "posto": "GALP (Marinha Grande)",
+     "preco": 2.134,
+     "preco_texto": "2,134"
     },
     {
      "posto": "REPSOL (R. Videiro)",
@@ -356,11 +361,6 @@
     },
     {
      "posto": "BP (Marinha Grande)",
-     "preco": 2.174,
-     "preco_texto": "2,174"
-    },
-    {
-     "posto": "GALP (Marinha Grande)",
      "preco": 2.174,
      "preco_texto": "2,174"
     }

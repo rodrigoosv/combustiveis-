@@ -240,6 +240,60 @@
   "lon": -8.816806,
   "morada": "R. Dr. João Soares, Fração APorto Moniz"
  },
+ "65415": {
+  "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (1) (Embra)",
+  "aviso": "GALP (Embra)",
+  "precos": {
+   "Gasóleo simples": [
+    "1,996 €/litro",
+    "19-12-2026 12:10"
+   ],
+   "Gasóleo especial": [
+    "2,046 €/litro",
+    "19-12-2026 12:10"
+   ],
+   "Gasolina simples 95": [
+    "1,904 €/litro",
+    "19-12-2026 12:10"
+   ],
+   "Gasolina especial 95": [
+    "1,954 €/litro",
+    "19-12-2026 12:10"
+   ]
+  },
+  "lat": 39.74782,
+  "lon": -8.91122,
+  "morada": "EN 242 Km 10,4"
+ },
+ "65416": {
+  "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",
+  "aviso": "GALP (Marinha Grande)",
+  "precos": {
+   "Gasóleo simples": [
+    "1,996 €/litro",
+    "19-12-2026 12:10"
+   ],
+   "Gasóleo especial": [
+    "2,046 €/litro",
+    "19-12-2026 12:10"
+   ],
+   "Gasolina simples 95": [
+    "1,904 €/litro",
+    "19-12-2026 12:10"
+   ],
+   "Gasolina especial 95": [
+    "1,954 €/litro",
+    "19-12-2026 12:10"
+   ],
+   "Gasolina especial 98": [
+    "2,134 €/litro",
+    "19-12-2026 12:10"
+   ]
+  },
+  "lat": 39.74892,
+  "lon": -8.92391,
+  "morada": "EN 242 (Av. Vítor Galo) Km 11,5"
+ },
  "66596": {
   "nome": "REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva)",
   "aviso": "REPSOL (R. Mc)",
@@ -293,60 +347,6 @@
   "lat": 39.74714,
   "lon": -8.93429,
   "morada": "Praceta do Vidreiro nº 12"
- },
- "65416": {
-  "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",
-  "aviso": "GALP (Marinha Grande)",
-  "precos": {
-   "Gasóleo simples": [
-    "2,036 €/litro",
-    "14-12-2026 10:45"
-   ],
-   "Gasóleo especial": [
-    "2,086 €/litro",
-    "14-12-2026 10:45"
-   ],
-   "Gasolina simples 95": [
-    "1,944 €/litro",
-    "14-12-2026 10:45"
-   ],
-   "Gasolina especial 95": [
-    "1,994 €/litro",
-    "14-12-2026 10:45"
-   ],
-   "Gasolina especial 98": [
-    "2,174 €/litro",
-    "14-12-2026 10:45"
-   ]
-  },
-  "lat": 39.74892,
-  "lon": -8.92391,
-  "morada": "EN 242 (Av. Vítor Galo) Km 11,5"
- },
- "65415": {
-  "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (1) (Embra)",
-  "aviso": "GALP (Embra)",
-  "precos": {
-   "Gasóleo simples": [
-    "2,036 €/litro",
-    "14-12-2026 10:50"
-   ],
-   "Gasóleo especial": [
-    "2,086 €/litro",
-    "14-12-2026 10:50"
-   ],
-   "Gasolina simples 95": [
-    "1,944 €/litro",
-    "14-12-2026 10:50"
-   ],
-   "Gasolina especial 95": [
-    "1,994 €/litro",
-    "14-12-2026 10:50"
-   ]
-  },
-  "lat": 39.74782,
-  "lon": -8.91122,
-  "morada": "EN 242 Km 10,4"
  },
  "67868": {
   "nome": "BP Marinha Grande (Marinha Grande)",
@@ -425,7 +425,7 @@
  },
  "_meta": {
   "falhas": {},
-  "ultimo_resumo": "2026-12-18",
+  "ultimo_resumo": "2026-12-19",
   "isp_vistos": [
    "atualizacao isp | preco dos combustiveis na proxima semana (5 a 11 de outubro)",
    "preco dos combustiveis na proxima semana (12 a 18 de outubro)",
@@ -738,8 +738,8 @@
    "65416": {
     "Gasóleo simples": {
      "min": [
-      2.036,
-      "2026-12-14 10:45"
+      1.996,
+      "2026-12-19 12:10"
      ],
      "max": [
       2.329,
@@ -748,8 +748,8 @@
     },
     "Gasóleo especial": {
      "min": [
-      2.086,
-      "2026-12-14 10:45"
+      2.046,
+      "2026-12-19 12:10"
      ],
      "max": [
       2.379,
@@ -790,8 +790,8 @@
    "65415": {
     "Gasóleo simples": {
      "min": [
-      2.036,
-      "2026-12-14 10:50"
+      1.996,
+      "2026-12-19 12:10"
      ],
      "max": [
       2.329,
@@ -800,8 +800,8 @@
     },
     "Gasóleo especial": {
      "min": [
-      2.086,
-      "2026-12-14 10:50"
+      2.046,
+      "2026-12-19 12:10"
      ],
      "max": [
       2.379,
@@ -1186,6 +1186,7 @@
     }
    }
   },
-  "pagina_versao": "70f070d5"
+  "pagina_versao": "70f070d5",
+  "ultimo_grafico": "2026-12-19"
  }
 }
