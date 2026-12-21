@@ -1111,3 +1111,21 @@ data_hora,posto,combustivel,preco_anterior,preco_novo,variacao_cent,direcao,mini
 2026-12-19 14:13,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",Gasolina simples 95,1.944,1.904,-4.0,desceu,1.884,2026-12-05 19:40,2.195,2026-10-12 18:00
 2026-12-19 14:13,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",Gasolina especial 95,1.994,1.954,-4.0,desceu,1.934,2026-12-05 19:40,2.245,2026-10-12 18:00
 2026-12-19 14:13,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",Gasolina especial 98,2.174,2.134,-4.0,desceu,2.114,2026-12-05 19:40,2.425,2026-10-12 18:00
+2026-12-21 02:08,PRIO Marinha Grande (Pedreanes),Gasóleo especial,1.969,1.959,-1.0,desceu,1.959,2026-12-21 00:00,2.249,2026-11-02 00:00
+2026-12-21 02:08,OZ ENERGIA - MARINHA GRANDE (Amieirinha),Gasóleo simples,1.874,1.859,-1.5,desceu,1.859,2026-12-21 00:00,1.949,2026-12-07 00:00
+2026-12-21 02:08,OZ ENERGIA - MARINHA GRANDE (Amieirinha),Gasóleo especial,1.914,1.899,-1.5,desceu,1.899,2026-12-21 00:00,1.989,2026-12-07 00:00
+2026-12-21 02:08,OZ ENERGIA - MARINHA GRANDE (Amieirinha),Gasolina simples 95,1.794,1.784,-1.0,desceu,1.784,2026-12-21 00:00,1.809,2026-12-07 00:00
+2026-12-21 02:08,OZ ENERGIA - MARINHA GRANDE (Amieirinha),Gasolina 98,2.034,2.024,-1.0,desceu,2.024,2026-12-21 00:00,2.049,2026-12-07 00:00
+2026-12-21 02:08,PRIO Leiria Circular (Leiria),Gasóleo especial,1.924,1.884,-4.0,desceu,1.884,2026-12-21 00:05,2.209,2026-11-02 10:25
+2026-12-21 02:08,PRIO Leiria Circular (Leiria),Biodiesel B15,1.894,1.854,-4.0,desceu,1.854,2026-12-21 00:05,2.179,2026-11-02 10:25
+2026-12-21 02:08,PRIO Leiria Circular (Leiria),Gasolina especial 95,1.819,1.799,-2.0,desceu,1.799,2026-12-21 00:05,2.089,2026-10-12 00:30
+2026-12-21 02:08,REPSOL E.S. MAR. GRANDE - ROTUNDA (Marinha Grande),Gasóleo simples,2.039,2.034,-0.5,desceu,2.034,2026-12-21 00:00,2.339,2026-11-02 00:00
+2026-12-21 02:08,REPSOL E.S. MAR. GRANDE - ROTUNDA (Marinha Grande),Gasóleo especial,2.109,2.104,-0.5,desceu,2.104,2026-12-21 00:00,2.409,2026-11-02 00:00
+2026-12-21 02:08,BP Embra (Marinha Grande) (Embra),Gasóleo simples,2.039,2.029,-1.0,desceu,2.029,2026-12-21 00:00,2.339,2026-11-02 00:00
+2026-12-21 02:08,BP Embra (Marinha Grande) (Embra),Gasóleo especial,2.179,2.169,-1.0,desceu,2.169,2026-12-21 00:00,2.459,2026-11-02 00:00
+2026-12-21 02:08,BP Embra (Marinha Grande) (Embra),Gasolina simples 95,1.944,1.939,-0.5,desceu,1.919,2026-11-30 00:00,2.229,2026-10-12 00:00
+2026-12-21 02:08,BP Embra (Marinha Grande) (Embra),Gasolina especial 98,2.174,2.169,-0.5,desceu,2.149,2026-11-30 00:00,2.459,2026-10-12 00:00
+2026-12-21 02:08,BP Marinha Grande (Marinha Grande),Gasóleo simples,2.039,2.029,-1.0,desceu,2.029,2026-12-21 00:00,2.339,2026-11-02 00:00
+2026-12-21 02:08,BP Marinha Grande (Marinha Grande),Gasóleo especial,2.179,2.169,-1.0,desceu,2.169,2026-12-21 00:00,2.459,2026-11-02 00:00
+2026-12-21 02:08,BP Marinha Grande (Marinha Grande),Gasolina simples 95,1.944,1.939,-0.5,desceu,1.919,2026-11-30 00:00,2.229,2026-10-12 00:00
+2026-12-21 02:08,BP Marinha Grande (Marinha Grande),Gasolina especial 98,2.174,2.169,-0.5,desceu,2.149,2026-11-30 00:00,2.459,2026-10-12 00:00
