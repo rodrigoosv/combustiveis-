@@ -1129,3 +1129,9 @@ data_hora,posto,combustivel,preco_anterior,preco_novo,variacao_cent,direcao,mini
 2026-12-21 02:08,BP Marinha Grande (Marinha Grande),Gasóleo especial,2.179,2.169,-1.0,desceu,2.169,2026-12-21 00:00,2.459,2026-11-02 00:00
 2026-12-21 02:08,BP Marinha Grande (Marinha Grande),Gasolina simples 95,1.944,1.939,-0.5,desceu,1.919,2026-11-30 00:00,2.229,2026-10-12 00:00
 2026-12-21 02:08,BP Marinha Grande (Marinha Grande),Gasolina especial 98,2.174,2.169,-0.5,desceu,2.149,2026-11-30 00:00,2.459,2026-10-12 00:00
+2026-12-21 18:59,ALVES BANDEIRA Moita (Moita),Gasóleo simples,1.991,1.984,-0.7,desceu,1.984,2026-12-21 11:20,2.287,2026-11-02 10:50
+2026-12-21 18:59,ALVES BANDEIRA Moita (Moita),Gasóleo colorido,1.589,1.579,-1.0,desceu,1.579,2026-12-21 11:20,1.929,2026-11-02 10:50
+2026-12-21 18:59,ALVES BANDEIRA Moita (Moita),Gasolina simples 95,1.909,1.904,-0.5,desceu,1.889,2026-11-30 12:20,2.187,2026-10-12 15:35
+2026-12-21 18:59,ALVES BANDEIRA Moita (Moita),Gasolina 98,2.079,2.074,-0.5,desceu,2.059,2026-11-30 12:20,2.357,2026-10-12 15:35
+2026-12-21 18:59,REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva),Gasóleo simples,2.039,2.034,-0.5,desceu,2.034,2026-12-21 10:05,2.339,2026-11-02 09:30
+2026-12-21 18:59,REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva),Gasóleo especial,2.109,2.104,-0.5,desceu,2.104,2026-12-21 10:05,2.409,2026-11-02 09:30
