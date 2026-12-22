@@ -1,18 +1,18 @@
 {
- "atualizado": "2026-12-22 01:27",
+ "atualizado": "2026-12-22 16:48",
  "grupos": {
   "Gasóleo simples": {
    "mais_barato": {
     "posto": "PLENERGY",
-    "preco": 1.719,
-    "preco_texto": "1,719"
+    "preco": 1.699,
+    "preco_texto": "1,699"
    },
-   "media": 1.948,
+   "media": 1.947,
    "postos": [
     {
      "posto": "PLENERGY",
-     "preco": 1.719,
-     "preco_texto": "1,719"
+     "preco": 1.699,
+     "preco_texto": "1,699"
     },
     {
      "posto": "TRANSOGÁS",
@@ -84,15 +84,15 @@
   "Gasóleo especial / plus": {
    "mais_barato": {
     "posto": "PLENERGY",
-    "preco": 1.759,
-    "preco_texto": "1,759"
+    "preco": 1.739,
+    "preco_texto": "1,739"
    },
-   "media": 2.011,
+   "media": 2.01,
    "postos": [
     {
      "posto": "PLENERGY",
-     "preco": 1.759,
-     "preco_texto": "1,759"
+     "preco": 1.739,
+     "preco_texto": "1,739"
     },
     {
      "posto": "TRANSOGÁS",
@@ -369,15 +369,15 @@
   "GPL": {
    "mais_barato": {
     "posto": "TRANSOGÁS",
-    "preco": 0.93,
-    "preco_texto": "0,930"
+    "preco": 0.96,
+    "preco_texto": "0,960"
    },
-   "media": 1.019,
+   "media": 1.029,
    "postos": [
     {
      "posto": "TRANSOGÁS",
-     "preco": 0.93,
-     "preco_texto": "0,930"
+     "preco": 0.96,
+     "preco_texto": "0,960"
     },
     {
      "posto": "INPAR ENERGY",
