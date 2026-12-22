@@ -59,27 +59,27 @@
   "precos": {
    "GPL Auto": [
     "1,129 €/litro",
-    "18-12-2026 00:00"
+    "21-12-2026 20:35"
    ],
    "Gasóleo simples": [
-    "2,044 €/litro",
-    "18-12-2026 00:00"
+    "2,034 €/litro",
+    "21-12-2026 20:35"
    ],
    "Gasóleo especial": [
-    "2,104 €/litro",
-    "18-12-2026 00:00"
+    "2,094 €/litro",
+    "21-12-2026 20:35"
    ],
    "Gasolina simples 95": [
-    "1,934 €/litro",
-    "18-12-2026 00:00"
+    "1,979 €/litro",
+    "21-12-2026 20:35"
    ],
    "Gasolina especial 95": [
-    "1,984 €/litro",
-    "18-12-2026 00:00"
+    "1,974 €/litro",
+    "21-12-2026 20:35"
    ],
    "Gasolina especial 98": [
-    "2,154 €/litro",
-    "18-12-2026 00:00"
+    "2,149 €/litro",
+    "21-12-2026 20:35"
    ]
   },
   "lat": 39.7454,
@@ -145,20 +145,20 @@
   "aviso": "INTERMARCHÉ",
   "precos": {
    "Gasóleo simples": [
-    "1,869 €/litro",
-    "14-12-2026 21:05"
+    "1,859 €/litro",
+    "21-12-2026 21:00"
    ],
    "Gasóleo especial": [
-    "1,909 €/litro",
-    "14-12-2026 21:05"
+    "1,899 €/litro",
+    "21-12-2026 21:00"
    ],
    "Gasolina simples 95": [
     "1,779 €/litro",
-    "14-12-2026 21:05"
+    "21-12-2026 21:00"
    ],
    "Gasolina 98": [
     "1,959 €/litro",
-    "14-12-2026 21:05"
+    "21-12-2026 21:00"
    ]
   },
   "lat": 39.75694,
@@ -195,20 +195,20 @@
   "aviso": "PINGO DOCE",
   "precos": {
    "Gasóleo simples": [
-    "1,905 €/litro",
-    "15-12-2026 00:00"
+    "1,899 €/litro",
+    "22-12-2026 00:00"
    ],
    "Gasóleo especial": [
-    "2,174 €/litro",
-    "15-12-2026 00:00"
+    "2,169 €/litro",
+    "22-12-2026 00:00"
    ],
    "Gasolina simples 95": [
-    "1,793 €/litro",
-    "15-12-2026 00:00"
+    "1,787 €/litro",
+    "22-12-2026 00:00"
    ],
    "Gasolina especial 98": [
     "2,169 €/litro",
-    "15-12-2026 00:00"
+    "22-12-2026 00:00"
    ]
   },
   "lat": 39.76125,
@@ -239,60 +239,6 @@
   "lat": 39.73963,
   "lon": -8.816806,
   "morada": "R. Dr. João Soares, Fração APorto Moniz"
- },
- "65415": {
-  "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (1) (Embra)",
-  "aviso": "GALP (Embra)",
-  "precos": {
-   "Gasóleo simples": [
-    "1,996 €/litro",
-    "19-12-2026 12:10"
-   ],
-   "Gasóleo especial": [
-    "2,046 €/litro",
-    "19-12-2026 12:10"
-   ],
-   "Gasolina simples 95": [
-    "1,904 €/litro",
-    "19-12-2026 12:10"
-   ],
-   "Gasolina especial 95": [
-    "1,954 €/litro",
-    "19-12-2026 12:10"
-   ]
-  },
-  "lat": 39.74782,
-  "lon": -8.91122,
-  "morada": "EN 242 Km 10,4"
- },
- "65416": {
-  "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",
-  "aviso": "GALP (Marinha Grande)",
-  "precos": {
-   "Gasóleo simples": [
-    "1,996 €/litro",
-    "19-12-2026 12:10"
-   ],
-   "Gasóleo especial": [
-    "2,046 €/litro",
-    "19-12-2026 12:10"
-   ],
-   "Gasolina simples 95": [
-    "1,904 €/litro",
-    "19-12-2026 12:10"
-   ],
-   "Gasolina especial 95": [
-    "1,954 €/litro",
-    "19-12-2026 12:10"
-   ],
-   "Gasolina especial 98": [
-    "2,134 €/litro",
-    "19-12-2026 12:10"
-   ]
-  },
-  "lat": 39.74892,
-  "lon": -8.92391,
-  "morada": "EN 242 (Av. Vítor Galo) Km 11,5"
  },
  "66582": {
   "nome": "REPSOL E.S. MAR. GRANDE - ROTUNDA (Marinha Grande)",
@@ -348,6 +294,31 @@
   "lon": -8.93242,
   "morada": "EN 242 Km 13,7"
  },
+ "67868": {
+  "nome": "BP Marinha Grande (Marinha Grande)",
+  "aviso": "BP (Marinha Grande)",
+  "precos": {
+   "Gasóleo simples": [
+    "2,029 €/litro",
+    "21-12-2026 00:00"
+   ],
+   "Gasóleo especial": [
+    "2,169 €/litro",
+    "21-12-2026 00:00"
+   ],
+   "Gasolina simples 95": [
+    "1,939 €/litro",
+    "21-12-2026 00:00"
+   ],
+   "Gasolina especial 98": [
+    "2,169 €/litro",
+    "21-12-2026 00:00"
+   ]
+  },
+  "lat": 39.745975,
+  "lon": -8.934596,
+  "morada": "Av. Dr. José Henriques Vareda nº8"
+ },
  "93075": {
   "nome": "BP Embra (Marinha Grande) (Embra)",
   "aviso": "BP (Embra)",
@@ -373,30 +344,59 @@
   "lon": -8.904907,
   "morada": "E.N. 242, Km 9, Rua de Leiria, Embra"
  },
- "67868": {
-  "nome": "BP Marinha Grande (Marinha Grande)",
-  "aviso": "BP (Marinha Grande)",
+ "65416": {
+  "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",
+  "aviso": "GALP (Marinha Grande)",
   "precos": {
    "Gasóleo simples": [
     "2,029 €/litro",
-    "21-12-2026 00:00"
+    "21-12-2026 22:55"
    ],
    "Gasóleo especial": [
-    "2,169 €/litro",
-    "21-12-2026 00:00"
+    "2,079 €/litro",
+    "21-12-2026 22:55"
    ],
    "Gasolina simples 95": [
     "1,939 €/litro",
-    "21-12-2026 00:00"
+    "21-12-2026 22:55"
+   ],
+   "Gasolina especial 95": [
+    "1,989 €/litro",
+    "21-12-2026 22:55"
    ],
    "Gasolina especial 98": [
     "2,169 €/litro",
-    "21-12-2026 00:00"
+    "21-12-2026 22:55"
    ]
   },
-  "lat": 39.745975,
-  "lon": -8.934596,
-  "morada": "Av. Dr. José Henriques Vareda nº8"
+  "lat": 39.74892,
+  "lon": -8.92391,
+  "morada": "EN 242 (Av. Vítor Galo) Km 11,5"
+ },
+ "65415": {
+  "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (1) (Embra)",
+  "aviso": "GALP (Embra)",
+  "precos": {
+   "Gasóleo simples": [
+    "2,029 €/litro",
+    "21-12-2026 23:00"
+   ],
+   "Gasóleo especial": [
+    "2,079 €/litro",
+    "21-12-2026 23:00"
+   ],
+   "Gasolina simples 95": [
+    "1,939 €/litro",
+    "21-12-2026 23:00"
+   ],
+   "Gasolina especial 95": [
+    "1,989 €/litro",
+    "21-12-2026 23:00"
+   ]
+  },
+  "lat": 39.74782,
+  "lon": -8.91122,
+  "morada": "EN 242 Km 10,4"
  },
  "plenergy-404": {
   "nome": "PLENERGY (Marinha Grande)",
@@ -509,8 +509,8 @@
     },
     "Gasóleo simples": {
      "min": [
-      2.039,
-      "2026-12-14 00:00"
+      2.034,
+      "2026-12-21 20:35"
      ],
      "max": [
       2.339,
@@ -519,8 +519,8 @@
     },
     "Gasóleo especial": {
      "min": [
-      2.104,
-      "2026-12-16 00:00"
+      2.094,
+      "2026-12-21 20:35"
      ],
      "max": [
       2.409,
@@ -697,8 +697,8 @@
    "78233": {
     "Gasóleo simples": {
      "min": [
-      1.905,
-      "2026-12-15 00:00"
+      1.899,
+      "2026-12-22 00:00"
      ],
      "max": [
       2.146,
@@ -707,8 +707,8 @@
     },
     "Gasóleo especial": {
      "min": [
-      2.174,
-      "2026-12-15 00:00"
+      2.169,
+      "2026-12-22 00:00"
      ],
      "max": [
       2.459,
@@ -1105,8 +1105,8 @@
    "67331": {
     "Gasóleo simples": {
      "min": [
-      1.869,
-      "2026-12-14 21:05"
+      1.859,
+      "2026-12-21 21:00"
      ],
      "max": [
       1.929,
@@ -1115,8 +1115,8 @@
     },
     "Gasóleo especial": {
      "min": [
-      1.909,
-      "2026-12-14 21:05"
+      1.899,
+      "2026-12-21 21:00"
      ],
      "max": [
       1.969,
@@ -1188,6 +1188,6 @@
    }
   },
   "pagina_versao": "70f070d5",
-  "ultimo_grafico": "2026-12-21"
+  "ultimo_grafico": "2026-12-22"
  }
 }
