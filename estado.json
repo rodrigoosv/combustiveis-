@@ -270,24 +270,24 @@
   "aviso": "REPSOL (R. Videiro)",
   "precos": {
    "Gasóleo simples": [
-    "2,034 €/litro",
-    "21-12-2026 00:00"
+    "2,039 €/litro",
+    "23-12-2026 17:35"
    ],
    "Gasóleo especial": [
-    "2,104 €/litro",
-    "21-12-2026 00:00"
+    "2,109 €/litro",
+    "23-12-2026 17:35"
    ],
    "Gasolina simples 95": [
-    "1,929 €/litro",
-    "21-12-2026 00:00"
+    "1,919 €/litro",
+    "23-12-2026 17:35"
    ],
    "Gasolina especial 95": [
-    "1,979 €/litro",
-    "21-12-2026 00:00"
+    "1,969 €/litro",
+    "23-12-2026 17:35"
    ],
    "Gasolina especial 98": [
-    "2,149 €/litro",
-    "21-12-2026 00:00"
+    "2,139 €/litro",
+    "23-12-2026 17:35"
    ]
   },
   "lat": 39.74714,
@@ -450,7 +450,8 @@
    "preco dos combustiveis na proxima semana (14 a 20 de dezembro)",
    "atualizacao isp | preco dos combustiveis na proxima semana (14 a 20 de dezembro)",
    "preco dos combustiveis na proxima semana (21 a 27 de dezembro)",
-   "atualizacao isp | preco dos combustiveis na proxima semana (21 a 27 de dezembro)"
+   "atualizacao isp | preco dos combustiveis na proxima semana (21 a 27 de dezembro)",
+   "preco dos combustiveis na proxima semana (28 de dezembro a 3 de janeiro)"
   ],
   "extremos_desde": "2026-10-09",
   "extremos": {
