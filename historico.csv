@@ -1157,3 +1157,11 @@ data_hora,posto,combustivel,preco_anterior,preco_novo,variacao_cent,direcao,mini
 2026-12-22 16:48,Transforpel Combustíveis Marinha Grande (Marinha Grande),GPL Auto,0.930,0.960,+3.0,subiu,0.930,2026-10-02 16:30,0.960,2026-12-22 11:55
 2026-12-22 16:48,PLENERGY (Marinha Grande),Gasóleo simples,1.719,1.699,-2.0,desceu,1.699,2026-12-22 16:48,2.089,2026-10-13 17:01
 2026-12-22 16:48,PLENERGY (Marinha Grande),Gasóleo plus,1.759,1.739,-2.0,desceu,1.739,2026-12-22 16:48,2.109,2026-11-03 15:10
+2026-12-23 02:23,REPSOL E.S. ALBERGARIA (Albergaria),Gasóleo simples,2.034,2.029,-0.5,desceu,2.029,2026-12-23 00:00,2.339,2026-11-02 23:00
+2026-12-23 02:23,REPSOL E.S. ALBERGARIA (Albergaria),Gasóleo especial,2.094,2.099,+0.5,subiu,2.094,2026-12-21 20:35,2.409,2026-11-02 23:00
+2026-12-23 02:23,REPSOL E.S. ALBERGARIA (Albergaria),Gasolina simples 95,1.979,1.929,-5.0,desceu,1.914,2026-12-05 18:40,2.224,2026-10-13 00:00
+2026-12-23 02:23,REPSOL E.S. ALBERGARIA (Albergaria),Gasolina especial 95,1.974,1.979,+0.5,subiu,1.964,2026-12-05 18:40,2.294,2026-10-13 00:00
+2026-12-23 02:23,REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva),Gasóleo simples,2.034,2.039,+0.5,subiu,2.034,2026-12-21 10:05,2.339,2026-11-02 09:30
+2026-12-23 02:23,REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva),Gasóleo especial,2.104,2.109,+0.5,subiu,2.104,2026-12-21 10:05,2.409,2026-11-02 09:30
+2026-12-23 02:23,REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva),Gasolina simples 95,1.929,1.919,-1.0,desceu,1.904,2026-12-05 00:00,2.224,2026-10-13 00:00
+2026-12-23 02:23,REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva),Gasolina especial 95,1.979,1.969,-1.0,desceu,1.964,2026-12-05 00:00,2.294,2026-10-13 00:00

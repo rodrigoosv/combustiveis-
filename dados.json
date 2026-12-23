@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22 16:48",
+ "atualizado": "2026-12-23 02:23",
  "grupos": {
   "Gasóleo simples": {
    "mais_barato": {
@@ -66,18 +66,18 @@
     },
     {
      "posto": "REPSOL (Albergaria)",
-     "preco": 2.034,
-     "preco_texto": "2,034"
-    },
-    {
-     "posto": "REPSOL (R. Mc)",
-     "preco": 2.034,
-     "preco_texto": "2,034"
+     "preco": 2.029,
+     "preco_texto": "2,029"
     },
     {
      "posto": "REPSOL (R. Videiro)",
      "preco": 2.034,
      "preco_texto": "2,034"
+    },
+    {
+     "posto": "REPSOL (R. Mc)",
+     "preco": 2.039,
+     "preco_texto": "2,039"
     }
    ]
   },
@@ -136,18 +136,18 @@
     },
     {
      "posto": "REPSOL (Albergaria)",
-     "preco": 2.094,
-     "preco_texto": "2,094"
-    },
-    {
-     "posto": "REPSOL (R. Mc)",
-     "preco": 2.104,
-     "preco_texto": "2,104"
+     "preco": 2.099,
+     "preco_texto": "2,099"
     },
     {
      "posto": "REPSOL (R. Videiro)",
      "preco": 2.104,
      "preco_texto": "2,104"
+    },
+    {
+     "posto": "REPSOL (R. Mc)",
+     "preco": 2.109,
+     "preco_texto": "2,109"
     },
     {
      "posto": "BP (Embra)",
@@ -172,7 +172,7 @@
     "preco": 1.639,
     "preco_texto": "1,639"
    },
-   "media": 1.862,
+   "media": 1.859,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -221,6 +221,11 @@
     },
     {
      "posto": "REPSOL (R. Mc)",
+     "preco": 1.919,
+     "preco_texto": "1,919"
+    },
+    {
+     "posto": "REPSOL (Albergaria)",
      "preco": 1.929,
      "preco_texto": "1,929"
     },
@@ -248,11 +253,6 @@
      "posto": "GALP (Marinha Grande)",
      "preco": 1.939,
      "preco_texto": "1,939"
-    },
-    {
-     "posto": "REPSOL (Albergaria)",
-     "preco": 1.979,
-     "preco_texto": "1,979"
     }
    ]
   },
@@ -280,12 +280,12 @@
      "preco_texto": "1,869"
     },
     {
-     "posto": "REPSOL (Albergaria)",
-     "preco": 1.974,
-     "preco_texto": "1,974"
+     "posto": "REPSOL (R. Mc)",
+     "preco": 1.969,
+     "preco_texto": "1,969"
     },
     {
-     "posto": "REPSOL (R. Mc)",
+     "posto": "REPSOL (Albergaria)",
      "preco": 1.979,
      "preco_texto": "1,979"
     },
