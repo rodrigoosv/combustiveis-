@@ -30,23 +30,23 @@
   "precos": {
    "GPL Auto": [
     "0,999 €/litro",
-    "21-12-2026 12:15"
+    "28-12-2026 14:05"
    ],
    "Gasóleo simples": [
-    "1,949 €/litro",
-    "21-12-2026 12:15"
+    "1,959 €/litro",
+    "28-12-2026 14:05"
    ],
    "Gasóleo especial": [
-    "1,969 €/litro",
-    "21-12-2026 12:15"
+    "1,979 €/litro",
+    "28-12-2026 14:05"
    ],
    "Gasolina simples 95": [
-    "1,859 €/litro",
-    "21-12-2026 12:15"
+    "1,869 €/litro",
+    "28-12-2026 14:05"
    ],
    "Gasolina 98": [
-    "1,959 €/litro",
-    "21-12-2026 12:15"
+    "1,969 €/litro",
+    "28-12-2026 14:05"
    ]
   },
   "lat": 39.79048,
@@ -120,20 +120,20 @@
   "aviso": "ALVES BANDEIRA",
   "precos": {
    "Gasóleo simples": [
-    "1,984 €/litro",
-    "21-12-2026 11:20"
+    "1,994 €/litro",
+    "28-12-2026 10:30"
    ],
    "Gasóleo colorido": [
-    "1,579 €/litro",
-    "21-12-2026 11:20"
+    "1,594 €/litro",
+    "28-12-2026 10:30"
    ],
    "Gasolina simples 95": [
-    "1,904 €/litro",
-    "21-12-2026 11:20"
+    "1,914 €/litro",
+    "28-12-2026 10:30"
    ],
    "Gasolina 98": [
-    "2,074 €/litro",
-    "21-12-2026 11:20"
+    "2,084 €/litro",
+    "28-12-2026 10:30"
    ]
   },
   "lat": 39.697193,
@@ -240,59 +240,30 @@
   "lon": -8.816806,
   "morada": "R. Dr. João Soares, Fração APorto Moniz"
  },
- "65415": {
-  "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (1) (Embra)",
-  "aviso": "GALP (Embra)",
+ "66596": {
+  "nome": "REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva)",
+  "aviso": "REPSOL (R. Mc)",
   "precos": {
    "Gasóleo simples": [
-    "1,989 €/litro",
-    "26-12-2026 18:30"
+    "2,044 €/litro",
+    "28-12-2026 00:00"
    ],
    "Gasóleo especial": [
-    "2,039 €/litro",
-    "26-12-2026 18:30"
+    "2,114 €/litro",
+    "28-12-2026 00:00"
    ],
    "Gasolina simples 95": [
-    "1,899 €/litro",
-    "26-12-2026 18:30"
+    "1,939 €/litro",
+    "28-12-2026 00:00"
    ],
    "Gasolina especial 95": [
-    "2,129 €/litro",
-    "26-12-2026 18:30"
-   ]
-  },
-  "lat": 39.74782,
-  "lon": -8.91122,
-  "morada": "EN 242 Km 10,4"
- },
- "65416": {
-  "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",
-  "aviso": "GALP (Marinha Grande)",
-  "precos": {
-   "Gasóleo simples": [
     "1,989 €/litro",
-    "26-12-2026 18:30"
-   ],
-   "Gasóleo especial": [
-    "2,039 €/litro",
-    "26-12-2026 18:30"
-   ],
-   "Gasolina simples 95": [
-    "1,899 €/litro",
-    "26-12-2026 18:30"
-   ],
-   "Gasolina especial 95": [
-    "2,129 €/litro",
-    "26-12-2026 18:30"
-   ],
-   "Gasolina especial 98": [
-    "2,129 €/litro",
-    "26-12-2026 18:30"
+    "28-12-2026 00:00"
    ]
   },
-  "lat": 39.74892,
-  "lon": -8.92391,
-  "morada": "EN 242 (Av. Vítor Galo) Km 11,5"
+  "lat": 39.73495,
+  "lon": -8.93242,
+  "morada": "EN 242 Km 13,7"
  },
  "66582": {
   "nome": "REPSOL E.S. MAR. GRANDE - ROTUNDA (Marinha Grande)",
@@ -322,31 +293,6 @@
   "lat": 39.74714,
   "lon": -8.93429,
   "morada": "Praceta do Vidreiro nº 12"
- },
- "66596": {
-  "nome": "REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva)",
-  "aviso": "REPSOL (R. Mc)",
-  "precos": {
-   "Gasóleo simples": [
-    "2,044 €/litro",
-    "28-12-2026 00:00"
-   ],
-   "Gasóleo especial": [
-    "2,114 €/litro",
-    "28-12-2026 00:00"
-   ],
-   "Gasolina simples 95": [
-    "1,939 €/litro",
-    "28-12-2026 00:00"
-   ],
-   "Gasolina especial 95": [
-    "1,989 €/litro",
-    "28-12-2026 00:00"
-   ]
-  },
-  "lat": 39.73495,
-  "lon": -8.93242,
-  "morada": "EN 242 Km 13,7"
  },
  "67868": {
   "nome": "BP Marinha Grande (Marinha Grande)",
@@ -398,6 +344,60 @@
   "lon": -8.904907,
   "morada": "E.N. 242, Km 9, Rua de Leiria, Embra"
  },
+ "65416": {
+  "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",
+  "aviso": "GALP (Marinha Grande)",
+  "precos": {
+   "Gasóleo simples": [
+    "2,039 €/litro",
+    "28-12-2026 16:55"
+   ],
+   "Gasóleo especial": [
+    "2,089 €/litro",
+    "28-12-2026 16:55"
+   ],
+   "Gasolina simples 95": [
+    "1,949 €/litro",
+    "28-12-2026 16:55"
+   ],
+   "Gasolina especial 95": [
+    "1,999 €/litro",
+    "28-12-2026 16:55"
+   ],
+   "Gasolina especial 98": [
+    "2,179 €/litro",
+    "28-12-2026 16:55"
+   ]
+  },
+  "lat": 39.74892,
+  "lon": -8.92391,
+  "morada": "EN 242 (Av. Vítor Galo) Km 11,5"
+ },
+ "65415": {
+  "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (1) (Embra)",
+  "aviso": "GALP (Embra)",
+  "precos": {
+   "Gasóleo simples": [
+    "2,039 €/litro",
+    "28-12-2026 17:00"
+   ],
+   "Gasóleo especial": [
+    "2,089 €/litro",
+    "28-12-2026 17:00"
+   ],
+   "Gasolina simples 95": [
+    "1,949 €/litro",
+    "28-12-2026 17:00"
+   ],
+   "Gasolina especial 95": [
+    "1,999 €/litro",
+    "28-12-2026 17:00"
+   ]
+  },
+  "lat": 39.74782,
+  "lon": -8.91122,
+  "morada": "EN 242 Km 10,4"
+ },
  "plenergy-404": {
   "nome": "PLENERGY (Marinha Grande)",
   "aviso": "PLENERGY",
@@ -411,11 +411,11 @@
     ""
    ],
    "Gasolina 95 simples": [
-    "1,639 €/litro",
+    "1,655 €/litro",
     ""
    ],
    "Gasolina 95 plus": [
-    "1,679 €/litro",
+    "1,695 €/litro",
     ""
    ]
   },
@@ -1189,6 +1189,7 @@
     }
    }
   },
-  "pagina_versao": "70f070d5"
+  "pagina_versao": "70f070d5",
+  "ultimo_grafico": "2026-12-28"
  }
 }
