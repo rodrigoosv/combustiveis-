@@ -140,31 +140,6 @@
   "lon": -8.953862,
   "morada": "ESTRADA NACIONAL Nº242, km 18"
  },
- "95309": {
-  "nome": "OZ ENERGIA - MARINHA GRANDE (Amieirinha)",
-  "aviso": "OZ Energia",
-  "precos": {
-   "Gasóleo simples": [
-    "1,859 €/litro",
-    "21-12-2026 11:35"
-   ],
-   "Gasóleo especial": [
-    "1,899 €/litro",
-    "21-12-2026 11:35"
-   ],
-   "Gasolina simples 95": [
-    "1,784 €/litro",
-    "21-12-2026 11:35"
-   ],
-   "Gasolina 98": [
-    "2,024 €/litro",
-    "21-12-2026 11:35"
-   ]
-  },
-  "lat": 39.72187,
-  "lon": -8.926169,
-  "morada": "Estrada do Guilherme"
- },
  "67331": {
   "nome": "Intermarché da Marinha Grande (Marinha Grande)",
   "aviso": "INTERMARCHÉ",
@@ -215,6 +190,31 @@
   "lon": -8.82138,
   "morada": "Rua 25 de Abril - Rego d' Água"
  },
+ "95309": {
+  "nome": "OZ ENERGIA - MARINHA GRANDE (Amieirinha)",
+  "aviso": "OZ Energia",
+  "precos": {
+   "Gasóleo simples": [
+    "1,874 €/litro",
+    "29-12-2026 12:05"
+   ],
+   "Gasóleo especial": [
+    "1,914 €/litro",
+    "29-12-2026 12:05"
+   ],
+   "Gasolina simples 95": [
+    "1,799 €/litro",
+    "29-12-2026 12:05"
+   ],
+   "Gasolina 98": [
+    "2,039 €/litro",
+    "29-12-2026 12:05"
+   ]
+  },
+  "lat": 39.72187,
+  "lon": -8.926169,
+  "morada": "Estrada do Guilherme"
+ },
  "91178": {
   "nome": "PRIO Leiria Circular (Leiria)",
   "aviso": "PRIO (Leiria)",
@@ -239,31 +239,6 @@
   "lat": 39.73963,
   "lon": -8.816806,
   "morada": "R. Dr. João Soares, Fração APorto Moniz"
- },
- "66596": {
-  "nome": "REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva)",
-  "aviso": "REPSOL (R. Mc)",
-  "precos": {
-   "Gasóleo simples": [
-    "2,044 €/litro",
-    "28-12-2026 00:00"
-   ],
-   "Gasóleo especial": [
-    "2,114 €/litro",
-    "28-12-2026 00:00"
-   ],
-   "Gasolina simples 95": [
-    "1,939 €/litro",
-    "28-12-2026 00:00"
-   ],
-   "Gasolina especial 95": [
-    "1,989 €/litro",
-    "28-12-2026 00:00"
-   ]
-  },
-  "lat": 39.73495,
-  "lon": -8.93242,
-  "morada": "EN 242 Km 13,7"
  },
  "66582": {
   "nome": "REPSOL E.S. MAR. GRANDE - ROTUNDA (Marinha Grande)",
@@ -293,6 +268,31 @@
   "lat": 39.74714,
   "lon": -8.93429,
   "morada": "Praceta do Vidreiro nº 12"
+ },
+ "66596": {
+  "nome": "REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva)",
+  "aviso": "REPSOL (R. Mc)",
+  "precos": {
+   "Gasóleo simples": [
+    "2,044 €/litro",
+    "28-12-2026 00:00"
+   ],
+   "Gasóleo especial": [
+    "2,114 €/litro",
+    "28-12-2026 00:00"
+   ],
+   "Gasolina simples 95": [
+    "1,939 €/litro",
+    "28-12-2026 00:00"
+   ],
+   "Gasolina especial 95": [
+    "1,989 €/litro",
+    "28-12-2026 00:00"
+   ]
+  },
+  "lat": 39.73495,
+  "lon": -8.93242,
+  "morada": "EN 242 Km 13,7"
  },
  "65416": {
   "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",
@@ -424,9 +424,7 @@
   "morada": "Avenida Dr. José Henriques Vareda, nº 32"
  },
  "_meta": {
-  "falhas": {
-   "Contas Poupança (site)": 1
-  },
+  "falhas": {},
   "ultimo_resumo": "2026-12-29",
   "isp_vistos": [
    "atualizacao isp | preco dos combustiveis na proxima semana (5 a 11 de outubro)",
@@ -1191,6 +1189,7 @@
     }
    }
   },
-  "pagina_versao": "70f070d5"
+  "pagina_versao": "70f070d5",
+  "ultimo_grafico": "2026-12-29"
  }
 }
