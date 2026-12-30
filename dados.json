@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30 00:40",
+ "atualizado": "2026-12-30 16:33",
  "grupos": {
   "Gasóleo simples": {
    "mais_barato": {
@@ -172,7 +172,7 @@
     "preco": 1.651,
     "preco_texto": "1,651"
    },
-   "media": 1.868,
+   "media": 1.866,
    "postos": [
     {
      "posto": "TRANSOGÁS",
@@ -235,22 +235,22 @@
      "preco_texto": "1,929"
     },
     {
+     "posto": "GALP (Embra)",
+     "preco": 1.939,
+     "preco_texto": "1,939"
+    },
+    {
+     "posto": "GALP (Marinha Grande)",
+     "preco": 1.939,
+     "preco_texto": "1,939"
+    },
+    {
      "posto": "BP (Embra)",
      "preco": 1.949,
      "preco_texto": "1,949"
     },
     {
      "posto": "BP (Marinha Grande)",
-     "preco": 1.949,
-     "preco_texto": "1,949"
-    },
-    {
-     "posto": "GALP (Embra)",
-     "preco": 1.949,
-     "preco_texto": "1,949"
-    },
-    {
-     "posto": "GALP (Marinha Grande)",
      "preco": 1.949,
      "preco_texto": "1,949"
     }
@@ -262,7 +262,7 @@
     "preco": 1.695,
     "preco_texto": "1,695"
    },
-   "media": 1.915,
+   "media": 1.912,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -296,13 +296,13 @@
     },
     {
      "posto": "GALP (Embra)",
-     "preco": 1.999,
-     "preco_texto": "1,999"
+     "preco": 1.989,
+     "preco_texto": "1,989"
     },
     {
      "posto": "GALP (Marinha Grande)",
-     "preco": 1.999,
-     "preco_texto": "1,999"
+     "preco": 1.989,
+     "preco_texto": "1,989"
     }
    ]
   },
@@ -345,17 +345,17 @@
      "preco_texto": "2,149"
     },
     {
+     "posto": "GALP (Marinha Grande)",
+     "preco": 2.169,
+     "preco_texto": "2,169"
+    },
+    {
      "posto": "BP (Embra)",
      "preco": 2.179,
      "preco_texto": "2,179"
     },
     {
      "posto": "BP (Marinha Grande)",
-     "preco": 2.179,
-     "preco_texto": "2,179"
-    },
-    {
-     "posto": "GALP (Marinha Grande)",
      "preco": 2.179,
      "preco_texto": "2,179"
     },

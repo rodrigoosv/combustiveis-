@@ -1269,3 +1269,8 @@ data_hora,posto,combustivel,preco_anterior,preco_novo,variacao_cent,direcao,mini
 2026-12-30 00:40,REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva),Gasóleo especial,2.114,2.104,-1.0,desceu,2.099,2026-12-25 00:00,2.409,2026-11-02 09:30
 2026-12-30 00:40,REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva),Gasolina simples 95,1.939,1.929,-1.0,desceu,1.904,2026-12-05 00:00,2.224,2026-10-13 00:00
 2026-12-30 00:40,REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva),Gasolina especial 95,1.989,1.979,-1.0,desceu,1.964,2026-12-05 00:00,2.294,2026-10-13 00:00
+2026-12-30 16:33,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",Gasolina simples 95,1.949,1.939,-1.0,desceu,1.884,2026-12-05 19:40,2.195,2026-10-12 18:00
+2026-12-30 16:33,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",Gasolina especial 95,1.999,1.989,-1.0,desceu,1.934,2026-12-05 19:40,2.245,2026-10-12 18:00
+2026-12-30 16:33,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",Gasolina especial 98,2.179,2.169,-1.0,desceu,2.114,2026-12-05 19:40,2.425,2026-10-12 18:00
+2026-12-30 16:33,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (1) (Embra)",Gasolina simples 95,1.949,1.939,-1.0,desceu,1.884,2026-12-05 19:40,2.195,2026-10-12 18:00
+2026-12-30 16:33,"GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (1) (Embra)",Gasolina especial 95,1.999,1.989,-1.0,desceu,1.934,2026-12-05 19:40,2.245,2026-10-12 18:00
