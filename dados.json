@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30 16:33",
+ "atualizado": "2026-12-31 02:44",
  "grupos": {
   "Gasóleo simples": {
    "mais_barato": {
@@ -7,7 +7,7 @@
     "preco": 1.699,
     "preco_texto": "1,699"
    },
-   "media": 1.955,
+   "media": 1.971,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -71,13 +71,13 @@
     },
     {
      "posto": "BP (Embra)",
-     "preco": 2.044,
-     "preco_texto": "2,044"
+     "preco": 2.159,
+     "preco_texto": "2,159"
     },
     {
      "posto": "BP (Marinha Grande)",
-     "preco": 2.044,
-     "preco_texto": "2,044"
+     "preco": 2.159,
+     "preco_texto": "2,159"
     }
    ]
   },
@@ -87,7 +87,7 @@
     "preco": 1.739,
     "preco_texto": "1,739"
    },
-   "media": 2.019,
+   "media": 2.042,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -98,11 +98,6 @@
      "posto": "TRANSOGÁS",
      "preco": 1.831,
      "preco_texto": "1,831"
-    },
-    {
-     "posto": "PRIO (Leiria)",
-     "preco": 1.899,
-     "preco_texto": "1,899"
     },
     {
      "posto": "INTERMARCHÉ",
@@ -123,6 +118,11 @@
      "posto": "INPAR ENERGY",
      "preco": 1.979,
      "preco_texto": "1,979"
+    },
+    {
+     "posto": "PRIO (Leiria)",
+     "preco": 2.014,
+     "preco_texto": "2,014"
     },
     {
      "posto": "GALP (Embra)",
@@ -150,19 +150,19 @@
      "preco_texto": "2,109"
     },
     {
-     "posto": "BP (Embra)",
-     "preco": 2.184,
-     "preco_texto": "2,184"
-    },
-    {
-     "posto": "BP (Marinha Grande)",
-     "preco": 2.184,
-     "preco_texto": "2,184"
-    },
-    {
      "posto": "PINGO DOCE",
      "preco": 2.184,
      "preco_texto": "2,184"
+    },
+    {
+     "posto": "BP (Embra)",
+     "preco": 2.299,
+     "preco_texto": "2,299"
+    },
+    {
+     "posto": "BP (Marinha Grande)",
+     "preco": 2.299,
+     "preco_texto": "2,299"
     }
    ]
   },
@@ -172,7 +172,7 @@
     "preco": 1.651,
     "preco_texto": "1,651"
    },
-   "media": 1.866,
+   "media": 1.899,
    "postos": [
     {
      "posto": "TRANSOGÁS",
@@ -203,11 +203,6 @@
      "posto": "INPAR ENERGY",
      "preco": 1.869,
      "preco_texto": "1,869"
-    },
-    {
-     "posto": "PRIO (Leiria)",
-     "preco": 1.894,
-     "preco_texto": "1,894"
     },
     {
      "posto": "ALVES BANDEIRA",
@@ -245,14 +240,19 @@
      "preco_texto": "1,939"
     },
     {
+     "posto": "PRIO (Leiria)",
+     "preco": 2.069,
+     "preco_texto": "2,069"
+    },
+    {
      "posto": "BP (Embra)",
-     "preco": 1.949,
-     "preco_texto": "1,949"
+     "preco": 2.124,
+     "preco_texto": "2,124"
     },
     {
      "posto": "BP (Marinha Grande)",
-     "preco": 1.949,
-     "preco_texto": "1,949"
+     "preco": 2.124,
+     "preco_texto": "2,124"
     }
    ]
   },
@@ -262,17 +262,12 @@
     "preco": 1.695,
     "preco_texto": "1,695"
    },
-   "media": 1.912,
+   "media": 1.934,
    "postos": [
     {
      "posto": "PLENERGY",
      "preco": 1.695,
      "preco_texto": "1,695"
-    },
-    {
-     "posto": "PRIO (Leiria)",
-     "preco": 1.809,
-     "preco_texto": "1,809"
     },
     {
      "posto": "PRIO (Marinha Grande)",
@@ -295,6 +290,11 @@
      "preco_texto": "1,979"
     },
     {
+     "posto": "PRIO (Leiria)",
+     "preco": 1.984,
+     "preco_texto": "1,984"
+    },
+    {
      "posto": "GALP (Embra)",
      "preco": 1.989,
      "preco_texto": "1,989"
@@ -312,7 +312,7 @@
     "preco": 1.969,
     "preco_texto": "1,969"
    },
-   "media": 2.107,
+   "media": 2.141,
    "postos": [
     {
      "posto": "INPAR ENERGY",
@@ -350,19 +350,19 @@
      "preco_texto": "2,169"
     },
     {
-     "posto": "BP (Embra)",
-     "preco": 2.179,
-     "preco_texto": "2,179"
-    },
-    {
-     "posto": "BP (Marinha Grande)",
-     "preco": 2.179,
-     "preco_texto": "2,179"
-    },
-    {
      "posto": "PINGO DOCE",
      "preco": 2.179,
      "preco_texto": "2,179"
+    },
+    {
+     "posto": "BP (Embra)",
+     "preco": 2.354,
+     "preco_texto": "2,354"
+    },
+    {
+     "posto": "BP (Marinha Grande)",
+     "preco": 2.354,
+     "preco_texto": "2,354"
     }
    ]
   },

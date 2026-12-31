@@ -215,56 +215,6 @@
   "lon": -8.926169,
   "morada": "Estrada do Guilherme"
  },
- "91178": {
-  "nome": "PRIO Leiria Circular (Leiria)",
-  "aviso": "PRIO (Leiria)",
-  "precos": {
-   "Gasóleo especial": [
-    "1,899 €/litro",
-    "28-12-2026 00:05"
-   ],
-   "Biodiesel B15": [
-    "1,869 €/litro",
-    "28-12-2026 00:05"
-   ],
-   "Gasolina simples 95": [
-    "1,894 €/litro",
-    "28-12-2026 00:05"
-   ],
-   "Gasolina especial 95": [
-    "1,809 €/litro",
-    "28-12-2026 00:05"
-   ]
-  },
-  "lat": 39.73963,
-  "lon": -8.816806,
-  "morada": "R. Dr. João Soares, Fração APorto Moniz"
- },
- "66596": {
-  "nome": "REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva)",
-  "aviso": "REPSOL (R. Mc)",
-  "precos": {
-   "Gasóleo simples": [
-    "2,034 €/litro",
-    "30-12-2026 00:00"
-   ],
-   "Gasóleo especial": [
-    "2,104 €/litro",
-    "30-12-2026 00:00"
-   ],
-   "Gasolina simples 95": [
-    "1,929 €/litro",
-    "30-12-2026 00:00"
-   ],
-   "Gasolina especial 95": [
-    "1,979 €/litro",
-    "30-12-2026 00:00"
-   ]
-  },
-  "lat": 39.73495,
-  "lon": -8.93242,
-  "morada": "EN 242 Km 13,7"
- },
  "66582": {
   "nome": "REPSOL E.S. MAR. GRANDE - ROTUNDA (Marinha Grande)",
   "aviso": "REPSOL (R. Videiro)",
@@ -293,6 +243,56 @@
   "lat": 39.74714,
   "lon": -8.93429,
   "morada": "Praceta do Vidreiro nº 12"
+ },
+ "66596": {
+  "nome": "REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva)",
+  "aviso": "REPSOL (R. Mc)",
+  "precos": {
+   "Gasóleo simples": [
+    "2,034 €/litro",
+    "30-12-2026 00:00"
+   ],
+   "Gasóleo especial": [
+    "2,104 €/litro",
+    "30-12-2026 00:00"
+   ],
+   "Gasolina simples 95": [
+    "1,929 €/litro",
+    "30-12-2026 00:00"
+   ],
+   "Gasolina especial 95": [
+    "1,979 €/litro",
+    "30-12-2026 00:00"
+   ]
+  },
+  "lat": 39.73495,
+  "lon": -8.93242,
+  "morada": "EN 242 Km 13,7"
+ },
+ "65415": {
+  "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (1) (Embra)",
+  "aviso": "GALP (Embra)",
+  "precos": {
+   "Gasóleo simples": [
+    "2,039 €/litro",
+    "30-12-2026 10:55"
+   ],
+   "Gasóleo especial": [
+    "2,089 €/litro",
+    "30-12-2026 10:55"
+   ],
+   "Gasolina simples 95": [
+    "1,939 €/litro",
+    "30-12-2026 10:55"
+   ],
+   "Gasolina especial 95": [
+    "1,989 €/litro",
+    "30-12-2026 10:55"
+   ]
+  },
+  "lat": 39.74782,
+  "lon": -8.91122,
+  "morada": "EN 242 Km 10,4"
  },
  "65416": {
   "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",
@@ -323,80 +323,80 @@
   "lon": -8.92391,
   "morada": "EN 242 (Av. Vítor Galo) Km 11,5"
  },
- "65415": {
-  "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (1) (Embra)",
-  "aviso": "GALP (Embra)",
+ "91178": {
+  "nome": "PRIO Leiria Circular (Leiria)",
+  "aviso": "PRIO (Leiria)",
   "precos": {
-   "Gasóleo simples": [
-    "2,039 €/litro",
-    "30-12-2026 10:55"
-   ],
    "Gasóleo especial": [
-    "2,089 €/litro",
-    "30-12-2026 10:55"
+    "2,014 €/litro",
+    "31-12-2026 01:20"
+   ],
+   "Biodiesel B15": [
+    "1,984 €/litro",
+    "31-12-2026 01:20"
    ],
    "Gasolina simples 95": [
-    "1,939 €/litro",
-    "30-12-2026 10:55"
+    "2,069 €/litro",
+    "31-12-2026 01:20"
    ],
    "Gasolina especial 95": [
-    "1,989 €/litro",
-    "30-12-2026 10:55"
+    "1,984 €/litro",
+    "31-12-2026 01:20"
    ]
   },
-  "lat": 39.74782,
-  "lon": -8.91122,
-  "morada": "EN 242 Km 10,4"
- },
- "93075": {
-  "nome": "BP Embra (Marinha Grande) (Embra)",
-  "aviso": "BP (Embra)",
-  "precos": {
-   "Gasóleo simples": [
-    "2,044 €/litro",
-    "30-12-2026 00:00"
-   ],
-   "Gasóleo especial": [
-    "2,184 €/litro",
-    "30-12-2026 00:00"
-   ],
-   "Gasolina simples 95": [
-    "1,949 €/litro",
-    "30-12-2026 00:00"
-   ],
-   "Gasolina especial 98": [
-    "2,179 €/litro",
-    "30-12-2026 00:00"
-   ]
-  },
-  "lat": 39.74759,
-  "lon": -8.904907,
-  "morada": "E.N. 242, Km 9, Rua de Leiria, Embra"
+  "lat": 39.73963,
+  "lon": -8.816806,
+  "morada": "R. Dr. João Soares, Fração APorto Moniz"
  },
  "67868": {
   "nome": "BP Marinha Grande (Marinha Grande)",
   "aviso": "BP (Marinha Grande)",
   "precos": {
    "Gasóleo simples": [
-    "2,044 €/litro",
-    "30-12-2026 00:00"
+    "2,159 €/litro",
+    "31-12-2026 02:30"
    ],
    "Gasóleo especial": [
-    "2,184 €/litro",
-    "30-12-2026 00:00"
+    "2,299 €/litro",
+    "31-12-2026 02:30"
    ],
    "Gasolina simples 95": [
-    "1,949 €/litro",
-    "30-12-2026 00:00"
+    "2,124 €/litro",
+    "31-12-2026 02:30"
    ],
    "Gasolina especial 98": [
-    "2,179 €/litro",
-    "30-12-2026 00:00"
+    "2,354 €/litro",
+    "31-12-2026 02:30"
    ]
   },
   "lat": 39.745975,
   "lon": -8.934596,
   "morada": "Av. Dr. José Henriques Vareda nº8"
+ },
+ "93075": {
+  "nome": "BP Embra (Marinha Grande) (Embra)",
+  "aviso": "BP (Embra)",
+  "precos": {
+   "Gasóleo simples": [
+    "2,159 €/litro",
+    "31-12-2026 02:30"
+   ],
+   "Gasóleo especial": [
+    "2,299 €/litro",
+    "31-12-2026 02:30"
+   ],
+   "Gasolina simples 95": [
+    "2,124 €/litro",
+    "31-12-2026 02:30"
+   ],
+   "Gasolina especial 98": [
+    "2,354 €/litro",
+    "31-12-2026 02:30"
+   ]
+  },
+  "lat": 39.74759,
+  "lon": -8.904907,
+  "morada": "E.N. 242, Km 9, Rua de Leiria, Embra"
  },
  "plenergy-404": {
   "nome": "PLENERGY (Marinha Grande)",
@@ -1190,6 +1190,7 @@
     }
    }
   },
-  "pagina_versao": "70f070d5"
+  "pagina_versao": "70f070d5",
+  "ultimo_grafico": "2026-12-31"
  }
 }
