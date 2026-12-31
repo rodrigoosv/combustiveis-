@@ -1,18 +1,18 @@
 {
- "atualizado": "2026-12-31 10:59",
+ "atualizado": "2026-12-31 18:47",
  "grupos": {
   "Gasóleo simples": {
    "mais_barato": {
     "posto": "PLENERGY",
-    "preco": 1.699,
-    "preco_texto": "1,699"
+    "preco": 1.789,
+    "preco_texto": "1,789"
    },
-   "media": 2.004,
+   "media": 2.019,
    "postos": [
     {
      "posto": "PLENERGY",
-     "preco": 1.699,
-     "preco_texto": "1,699"
+     "preco": 1.789,
+     "preco_texto": "1,789"
     },
     {
      "posto": "TRANSOGÁS",
@@ -45,11 +45,6 @@
      "preco_texto": "1,994"
     },
     {
-     "posto": "REPSOL (Albergaria)",
-     "preco": 2.039,
-     "preco_texto": "2,039"
-    },
-    {
      "posto": "REPSOL (R. Mc)",
      "preco": 2.15,
      "preco_texto": "2,150"
@@ -70,6 +65,11 @@
      "preco_texto": "2,155"
     },
     {
+     "posto": "REPSOL (Albergaria)",
+     "preco": 2.155,
+     "preco_texto": "2,155"
+    },
+    {
      "posto": "BP (Embra)",
      "preco": 2.159,
      "preco_texto": "2,159"
@@ -84,15 +84,15 @@
   "Gasóleo especial / plus": {
    "mais_barato": {
     "posto": "PLENERGY",
-    "preco": 1.739,
-    "preco_texto": "1,739"
+    "preco": 1.829,
+    "preco_texto": "1,829"
    },
-   "media": 2.081,
+   "media": 2.095,
    "postos": [
     {
      "posto": "PLENERGY",
-     "preco": 1.739,
-     "preco_texto": "1,739"
+     "preco": 1.829,
+     "preco_texto": "1,829"
     },
     {
      "posto": "TRANSOGÁS",
@@ -125,11 +125,6 @@
      "preco_texto": "2,089"
     },
     {
-     "posto": "REPSOL (Albergaria)",
-     "preco": 2.109,
-     "preco_texto": "2,109"
-    },
-    {
      "posto": "PINGO DOCE",
      "preco": 2.184,
      "preco_texto": "2,184"
@@ -155,6 +150,11 @@
      "preco_texto": "2,220"
     },
     {
+     "posto": "REPSOL (Albergaria)",
+     "preco": 2.225,
+     "preco_texto": "2,225"
+    },
+    {
      "posto": "BP (Embra)",
      "preco": 2.299,
      "preco_texto": "2,299"
@@ -172,7 +172,7 @@
     "preco": 1.651,
     "preco_texto": "1,651"
    },
-   "media": 1.954,
+   "media": 1.972,
    "postos": [
     {
      "posto": "TRANSOGÁS",
@@ -181,8 +181,8 @@
     },
     {
      "posto": "PLENERGY",
-     "preco": 1.655,
-     "preco_texto": "1,655"
+     "preco": 1.765,
+     "preco_texto": "1,765"
     },
     {
      "posto": "INTERMARCHÉ",
@@ -210,14 +210,14 @@
      "preco_texto": "1,914"
     },
     {
-     "posto": "REPSOL (Albergaria)",
-     "preco": 1.929,
-     "preco_texto": "1,929"
-    },
-    {
      "posto": "PRIO (Leiria)",
      "preco": 2.069,
      "preco_texto": "2,069"
+    },
+    {
+     "posto": "REPSOL (Albergaria)",
+     "preco": 2.104,
+     "preco_texto": "2,104"
     },
     {
      "posto": "REPSOL (R. Mc)",
@@ -259,20 +259,15 @@
   "Gasolina 95 especial / plus": {
    "mais_barato": {
     "posto": "PLENERGY",
-    "preco": 1.695,
-    "preco_texto": "1,695"
+    "preco": 1.805,
+    "preco_texto": "1,805"
    },
-   "media": 2.044,
+   "media": 2.08,
    "postos": [
     {
      "posto": "PLENERGY",
-     "preco": 1.695,
-     "preco_texto": "1,695"
-    },
-    {
-     "posto": "REPSOL (Albergaria)",
-     "preco": 1.979,
-     "preco_texto": "1,979"
+     "preco": 1.805,
+     "preco_texto": "1,805"
     },
     {
      "posto": "PRIO (Leiria)",
@@ -283,6 +278,11 @@
      "posto": "PRIO (Marinha Grande)",
      "preco": 2.059,
      "preco_texto": "2,059"
+    },
+    {
+     "posto": "REPSOL (Albergaria)",
+     "preco": 2.154,
+     "preco_texto": "2,154"
     },
     {
      "posto": "REPSOL (R. Mc)",
@@ -312,7 +312,7 @@
     "preco": 1.969,
     "preco_texto": "1,969"
    },
-   "media": 2.176,
+   "media": 2.194,
    "postos": [
     {
      "posto": "INPAR ENERGY",
@@ -335,14 +335,14 @@
      "preco_texto": "2,084"
     },
     {
-     "posto": "REPSOL (Albergaria)",
-     "preco": 2.149,
-     "preco_texto": "2,149"
-    },
-    {
      "posto": "PINGO DOCE",
      "preco": 2.179,
      "preco_texto": "2,179"
+    },
+    {
+     "posto": "REPSOL (Albergaria)",
+     "preco": 2.324,
+     "preco_texto": "2,324"
     },
     {
      "posto": "REPSOL (R. Videiro)",

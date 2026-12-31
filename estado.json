@@ -59,27 +59,27 @@
   "precos": {
    "GPL Auto": [
     "1,129 €/litro",
-    "30-12-2026 00:00"
+    "31-12-2026 16:25"
    ],
    "Gasóleo simples": [
-    "2,039 €/litro",
-    "30-12-2026 00:00"
+    "2,155 €/litro",
+    "31-12-2026 16:25"
    ],
    "Gasóleo especial": [
-    "2,109 €/litro",
-    "30-12-2026 00:00"
+    "2,225 €/litro",
+    "31-12-2026 16:25"
    ],
    "Gasolina simples 95": [
-    "1,929 €/litro",
-    "30-12-2026 00:00"
+    "2,104 €/litro",
+    "31-12-2026 16:25"
    ],
    "Gasolina especial 95": [
-    "1,979 €/litro",
-    "30-12-2026 00:00"
+    "2,154 €/litro",
+    "31-12-2026 16:25"
    ],
    "Gasolina especial 98": [
-    "2,149 €/litro",
-    "30-12-2026 00:00"
+    "2,324 €/litro",
+    "31-12-2026 16:25"
    ]
   },
   "lat": 39.7454,
@@ -403,19 +403,19 @@
   "aviso": "PLENERGY",
   "precos": {
    "Gasóleo simples": [
-    "1,699 €/litro",
+    "1,789 €/litro",
     ""
    ],
    "Gasóleo plus": [
-    "1,739 €/litro",
+    "1,829 €/litro",
     ""
    ],
    "Gasolina 95 simples": [
-    "1,655 €/litro",
+    "1,765 €/litro",
     ""
    ],
    "Gasolina 95 plus": [
-    "1,695 €/litro",
+    "1,805 €/litro",
     ""
    ]
   },
