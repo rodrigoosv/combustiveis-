@@ -5,19 +5,19 @@
   "precos": {
    "GPL Auto": [
     "0,960 €/litro",
-    "24-12-2026 10:30"
+    "31-12-2026 10:45"
    ],
    "Gasóleo simples": [
     "1,791 €/litro",
-    "24-12-2026 10:30"
+    "31-12-2026 10:45"
    ],
    "Gasóleo especial": [
     "1,831 €/litro",
-    "24-12-2026 10:30"
+    "31-12-2026 10:45"
    ],
    "Gasolina simples 95": [
     "1,651 €/litro",
-    "24-12-2026 10:30"
+    "31-12-2026 10:45"
    ]
   },
   "lat": 39.750379,
@@ -91,24 +91,24 @@
   "aviso": "PRIO (Marinha Grande)",
   "precos": {
    "Gasóleo especial": [
-    "1,969 €/litro",
-    "28-12-2026 00:00"
+    "2,089 €/litro",
+    "31-12-2026 10:50"
    ],
    "Biodiesel B15": [
-    "1,999 €/litro",
-    "28-12-2026 00:00"
+    "2,129 €/litro",
+    "31-12-2026 10:50"
    ],
    "Gasóleo colorido": [
     "1,549 €/litro",
-    "28-12-2026 00:00"
+    "31-12-2026 10:50"
    ],
    "Gasolina simples 95": [
-    "1,929 €/litro",
-    "28-12-2026 00:00"
+    "2,109 €/litro",
+    "31-12-2026 10:50"
    ],
    "Gasolina especial 95": [
-    "1,879 €/litro",
-    "28-12-2026 00:00"
+    "2,059 €/litro",
+    "31-12-2026 10:50"
    ]
   },
   "lat": 39.765953,
@@ -215,114 +215,6 @@
   "lon": -8.926169,
   "morada": "Estrada do Guilherme"
  },
- "66582": {
-  "nome": "REPSOL E.S. MAR. GRANDE - ROTUNDA (Marinha Grande)",
-  "aviso": "REPSOL (R. Videiro)",
-  "precos": {
-   "Gasóleo simples": [
-    "2,034 €/litro",
-    "30-12-2026 00:00"
-   ],
-   "Gasóleo especial": [
-    "2,104 €/litro",
-    "30-12-2026 00:00"
-   ],
-   "Gasolina simples 95": [
-    "1,929 €/litro",
-    "30-12-2026 00:00"
-   ],
-   "Gasolina especial 95": [
-    "1,979 €/litro",
-    "30-12-2026 00:00"
-   ],
-   "Gasolina especial 98": [
-    "2,149 €/litro",
-    "30-12-2026 00:00"
-   ]
-  },
-  "lat": 39.74714,
-  "lon": -8.93429,
-  "morada": "Praceta do Vidreiro nº 12"
- },
- "66596": {
-  "nome": "REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva)",
-  "aviso": "REPSOL (R. Mc)",
-  "precos": {
-   "Gasóleo simples": [
-    "2,034 €/litro",
-    "30-12-2026 00:00"
-   ],
-   "Gasóleo especial": [
-    "2,104 €/litro",
-    "30-12-2026 00:00"
-   ],
-   "Gasolina simples 95": [
-    "1,929 €/litro",
-    "30-12-2026 00:00"
-   ],
-   "Gasolina especial 95": [
-    "1,979 €/litro",
-    "30-12-2026 00:00"
-   ]
-  },
-  "lat": 39.73495,
-  "lon": -8.93242,
-  "morada": "EN 242 Km 13,7"
- },
- "65415": {
-  "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (1) (Embra)",
-  "aviso": "GALP (Embra)",
-  "precos": {
-   "Gasóleo simples": [
-    "2,039 €/litro",
-    "30-12-2026 10:55"
-   ],
-   "Gasóleo especial": [
-    "2,089 €/litro",
-    "30-12-2026 10:55"
-   ],
-   "Gasolina simples 95": [
-    "1,939 €/litro",
-    "30-12-2026 10:55"
-   ],
-   "Gasolina especial 95": [
-    "1,989 €/litro",
-    "30-12-2026 10:55"
-   ]
-  },
-  "lat": 39.74782,
-  "lon": -8.91122,
-  "morada": "EN 242 Km 10,4"
- },
- "65416": {
-  "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",
-  "aviso": "GALP (Marinha Grande)",
-  "precos": {
-   "Gasóleo simples": [
-    "2,039 €/litro",
-    "30-12-2026 10:55"
-   ],
-   "Gasóleo especial": [
-    "2,089 €/litro",
-    "30-12-2026 10:55"
-   ],
-   "Gasolina simples 95": [
-    "1,939 €/litro",
-    "30-12-2026 10:55"
-   ],
-   "Gasolina especial 95": [
-    "1,989 €/litro",
-    "30-12-2026 10:55"
-   ],
-   "Gasolina especial 98": [
-    "2,169 €/litro",
-    "30-12-2026 10:55"
-   ]
-  },
-  "lat": 39.74892,
-  "lon": -8.92391,
-  "morada": "EN 242 (Av. Vítor Galo) Km 11,5"
- },
  "91178": {
   "nome": "PRIO Leiria Circular (Leiria)",
   "aviso": "PRIO (Leiria)",
@@ -347,6 +239,114 @@
   "lat": 39.73963,
   "lon": -8.816806,
   "morada": "R. Dr. João Soares, Fração APorto Moniz"
+ },
+ "66582": {
+  "nome": "REPSOL E.S. MAR. GRANDE - ROTUNDA (Marinha Grande)",
+  "aviso": "REPSOL (R. Videiro)",
+  "precos": {
+   "Gasóleo simples": [
+    "2,150 €/litro",
+    "31-12-2026 07:45"
+   ],
+   "Gasóleo especial": [
+    "2,220 €/litro",
+    "31-12-2026 07:45"
+   ],
+   "Gasolina simples 95": [
+    "2,104 €/litro",
+    "31-12-2026 07:45"
+   ],
+   "Gasolina especial 95": [
+    "2,154 €/litro",
+    "31-12-2026 07:45"
+   ],
+   "Gasolina especial 98": [
+    "2,324 €/litro",
+    "31-12-2026 07:45"
+   ]
+  },
+  "lat": 39.74714,
+  "lon": -8.93429,
+  "morada": "Praceta do Vidreiro nº 12"
+ },
+ "66596": {
+  "nome": "REPSOL E.S. MARINHA GRANDE (Rotunda. Z. Desportiva)",
+  "aviso": "REPSOL (R. Mc)",
+  "precos": {
+   "Gasóleo simples": [
+    "2,150 €/litro",
+    "31-12-2026 10:30"
+   ],
+   "Gasóleo especial": [
+    "2,220 €/litro",
+    "31-12-2026 10:30"
+   ],
+   "Gasolina simples 95": [
+    "2,104 €/litro",
+    "31-12-2026 10:30"
+   ],
+   "Gasolina especial 95": [
+    "2,154 €/litro",
+    "31-12-2026 10:30"
+   ]
+  },
+  "lat": 39.73495,
+  "lon": -8.93242,
+  "morada": "EN 242 Km 13,7"
+ },
+ "65416": {
+  "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (2) (Marinha Grande)",
+  "aviso": "GALP (Marinha Grande)",
+  "precos": {
+   "Gasóleo simples": [
+    "2,155 €/litro",
+    "31-12-2026 09:50"
+   ],
+   "Gasóleo especial": [
+    "2,205 €/litro",
+    "31-12-2026 09:50"
+   ],
+   "Gasolina simples 95": [
+    "2,114 €/litro",
+    "31-12-2026 09:50"
+   ],
+   "Gasolina especial 95": [
+    "2,164 €/litro",
+    "31-12-2026 09:50"
+   ],
+   "Gasolina especial 98": [
+    "2,344 €/litro",
+    "31-12-2026 09:50"
+   ]
+  },
+  "lat": 39.74892,
+  "lon": -8.92391,
+  "morada": "EN 242 (Av. Vítor Galo) Km 11,5"
+ },
+ "65415": {
+  "nome": "GALP GASOGASGEST - GESTÃO DE P.A.'s, LDA. (1) (Embra)",
+  "aviso": "GALP (Embra)",
+  "precos": {
+   "Gasóleo simples": [
+    "2,155 €/litro",
+    "31-12-2026 09:55"
+   ],
+   "Gasóleo especial": [
+    "2,205 €/litro",
+    "31-12-2026 09:55"
+   ],
+   "Gasolina simples 95": [
+    "2,114 €/litro",
+    "31-12-2026 09:55"
+   ],
+   "Gasolina especial 95": [
+    "2,164 €/litro",
+    "31-12-2026 09:55"
+   ]
+  },
+  "lat": 39.74782,
+  "lon": -8.91122,
+  "morada": "EN 242 Km 10,4"
  },
  "67868": {
   "nome": "BP Marinha Grande (Marinha Grande)",
@@ -425,7 +425,7 @@
  },
  "_meta": {
   "falhas": {},
-  "ultimo_resumo": "2026-12-30",
+  "ultimo_resumo": "2026-12-31",
   "isp_vistos": [
    "atualizacao isp | preco dos combustiveis na proxima semana (5 a 11 de outubro)",
    "preco dos combustiveis na proxima semana (12 a 18 de outubro)",
