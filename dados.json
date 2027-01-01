@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01 00:38",
+ "atualizado": "2027-01-01 17:27",
  "grupos": {
   "Gasóleo simples": {
    "mais_barato": {
@@ -7,7 +7,7 @@
     "preco": 1.789,
     "preco_texto": "1,789"
    },
-   "media": 1.989,
+   "media": 1.992,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -41,8 +41,8 @@
     },
     {
      "posto": "ALVES BANDEIRA",
-     "preco": 1.994,
-     "preco_texto": "1,994"
+     "preco": 2.035,
+     "preco_texto": "2,035"
     },
     {
      "posto": "BP (Embra)",
@@ -172,7 +172,7 @@
     "preco": 1.651,
     "preco_texto": "1,651"
    },
-   "media": 1.91,
+   "media": 1.911,
    "postos": [
     {
      "posto": "TRANSOGÁS",
@@ -205,14 +205,14 @@
      "preco_texto": "1,869"
     },
     {
-     "posto": "ALVES BANDEIRA",
-     "preco": 1.914,
-     "preco_texto": "1,914"
-    },
-    {
      "posto": "PRIO (Leiria)",
      "preco": 1.929,
      "preco_texto": "1,929"
+    },
+    {
+     "posto": "ALVES BANDEIRA",
+     "preco": 1.942,
+     "preco_texto": "1,942"
     },
     {
      "posto": "BP (Embra)",
@@ -312,7 +312,7 @@
     "preco": 1.969,
     "preco_texto": "1,969"
    },
-   "media": 2.154,
+   "media": 2.157,
    "postos": [
     {
      "posto": "INPAR ENERGY",
@@ -331,8 +331,8 @@
     },
     {
      "posto": "ALVES BANDEIRA",
-     "preco": 2.084,
-     "preco_texto": "2,084"
+     "preco": 2.112,
+     "preco_texto": "2,112"
     },
     {
      "posto": "BP (Embra)",
