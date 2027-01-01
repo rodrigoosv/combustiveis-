@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01 17:27",
+ "atualizado": "2027-01-01 23:40",
  "grupos": {
   "Gasóleo simples": {
    "mais_barato": {
@@ -7,7 +7,7 @@
     "preco": 1.789,
     "preco_texto": "1,789"
    },
-   "media": 1.992,
+   "media": 1.981,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -65,19 +65,19 @@
      "preco_texto": "2,079"
     },
     {
-     "posto": "REPSOL (Albergaria)",
-     "preco": 2.084,
-     "preco_texto": "2,084"
-    },
-    {
      "posto": "GALP (Embra)",
-     "preco": 2.155,
-     "preco_texto": "2,155"
+     "preco": 2.08,
+     "preco_texto": "2,080"
     },
     {
      "posto": "GALP (Marinha Grande)",
-     "preco": 2.155,
-     "preco_texto": "2,155"
+     "preco": 2.08,
+     "preco_texto": "2,080"
+    },
+    {
+     "posto": "REPSOL (Albergaria)",
+     "preco": 2.084,
+     "preco_texto": "2,084"
     }
    ]
   },
@@ -87,7 +87,7 @@
     "preco": 1.829,
     "preco_texto": "1,829"
    },
-   "media": 2.071,
+   "media": 2.061,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -125,6 +125,16 @@
      "preco_texto": "2,109"
     },
     {
+     "posto": "GALP (Embra)",
+     "preco": 2.13,
+     "preco_texto": "2,130"
+    },
+    {
+     "posto": "GALP (Marinha Grande)",
+     "preco": 2.13,
+     "preco_texto": "2,130"
+    },
+    {
      "posto": "REPSOL (R. Mc)",
      "preco": 2.149,
      "preco_texto": "2,149"
@@ -150,16 +160,6 @@
      "preco_texto": "2,192"
     },
     {
-     "posto": "GALP (Embra)",
-     "preco": 2.205,
-     "preco_texto": "2,205"
-    },
-    {
-     "posto": "GALP (Marinha Grande)",
-     "preco": 2.205,
-     "preco_texto": "2,205"
-    },
-    {
      "posto": "PINGO DOCE",
      "preco": 2.299,
      "preco_texto": "2,299"
@@ -172,7 +172,7 @@
     "preco": 1.651,
     "preco_texto": "1,651"
    },
-   "media": 1.911,
+   "media": 1.893,
    "postos": [
     {
      "posto": "TRANSOGÁS",
@@ -225,6 +225,16 @@
      "preco_texto": "1,951"
     },
     {
+     "posto": "GALP (Embra)",
+     "preco": 1.967,
+     "preco_texto": "1,967"
+    },
+    {
+     "posto": "GALP (Marinha Grande)",
+     "preco": 1.967,
+     "preco_texto": "1,967"
+    },
+    {
      "posto": "PRIO (Marinha Grande)",
      "preco": 1.969,
      "preco_texto": "1,969"
@@ -243,16 +253,6 @@
      "posto": "REPSOL (R. Videiro)",
      "preco": 1.979,
      "preco_texto": "1,979"
-    },
-    {
-     "posto": "GALP (Embra)",
-     "preco": 2.114,
-     "preco_texto": "2,114"
-    },
-    {
-     "posto": "GALP (Marinha Grande)",
-     "preco": 2.114,
-     "preco_texto": "2,114"
     }
    ]
   },
@@ -262,7 +262,7 @@
     "preco": 1.805,
     "preco_texto": "1,805"
    },
-   "media": 1.998,
+   "media": 1.961,
    "postos": [
     {
      "posto": "PLENERGY",
@@ -280,6 +280,16 @@
      "preco_texto": "1,919"
     },
     {
+     "posto": "GALP (Embra)",
+     "preco": 2.017,
+     "preco_texto": "2,017"
+    },
+    {
+     "posto": "GALP (Marinha Grande)",
+     "preco": 2.017,
+     "preco_texto": "2,017"
+    },
+    {
      "posto": "REPSOL (Albergaria)",
      "preco": 2.029,
      "preco_texto": "2,029"
@@ -293,16 +303,6 @@
      "posto": "REPSOL (R. Videiro)",
      "preco": 2.029,
      "preco_texto": "2,029"
-    },
-    {
-     "posto": "GALP (Embra)",
-     "preco": 2.164,
-     "preco_texto": "2,164"
-    },
-    {
-     "posto": "GALP (Marinha Grande)",
-     "preco": 2.164,
-     "preco_texto": "2,164"
     }
    ]
   },
@@ -312,7 +312,7 @@
     "preco": 1.969,
     "preco_texto": "1,969"
    },
-   "media": 2.157,
+   "media": 2.142,
    "postos": [
     {
      "posto": "INPAR ENERGY",
@@ -345,6 +345,11 @@
      "preco_texto": "2,181"
     },
     {
+     "posto": "GALP (Marinha Grande)",
+     "preco": 2.197,
+     "preco_texto": "2,197"
+    },
+    {
      "posto": "REPSOL (Albergaria)",
      "preco": 2.209,
      "preco_texto": "2,209"
@@ -353,11 +358,6 @@
      "posto": "REPSOL (R. Videiro)",
      "preco": 2.209,
      "preco_texto": "2,209"
-    },
-    {
-     "posto": "GALP (Marinha Grande)",
-     "preco": 2.344,
-     "preco_texto": "2,344"
     },
     {
      "posto": "PINGO DOCE",
